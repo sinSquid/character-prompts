@@ -1067,6 +1067,8 @@ Nano Banana Pro · @Ai_aylinfc · [原帖](https://x.com/Ai_aylinfc/status/20216
 
 </details>
 
+[绿裙佳人时尚大片 · 本库生成记录](../images/glam/NB_18624/prompt.md)
+
 <a id="gi2_00836"></a>
 
 ## 粉蓝运动奢华时尚大片
@@ -1777,6 +1779,8 @@ Nano Banana Pro · @Flora_Janer8 · [原帖](https://x.com/Flora_Janer8/status/2
 ```
 
 </details>
+
+[金发红裙时尚肖像 · 本库生成记录](../images/glam/NB_01628/prompt.md)
 
 <a id="nb_03161"></a>
 

@@ -1128,6 +1128,8 @@ Nano Banana Pro · @Just_sharon7 · [原帖](https://x.com/Just_sharon7/status/2
 
 </details>
 
+[橙园金色梦境 · 本库生成记录](../images/fashion/NB_01578/prompt.md)
+
 <a id="nb_02231"></a>
 
 ## 柔光肖像

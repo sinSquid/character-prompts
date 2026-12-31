@@ -308,6 +308,8 @@ Nano Banana Pro · @Maercihh · [原帖](https://x.com/Maercihh/status/202400347
 
 </details>
 
+[都市夜魅时尚人像 · 本库生成记录](../images/night/NB_06842/prompt.md)
+
 <a id="nb_06845"></a>
 
 ## 苹果夜景人像
@@ -1537,6 +1539,8 @@ Ultra-high resolution, 8K image, Highly detailed, realistic, PNG format. A photo
 ```
 
 </details>
+
+[阳台夜景，优雅时光 · 本库生成记录](../images/night/NB_11914/prompt.md)
 
 <a id="nb_15650"></a>
 

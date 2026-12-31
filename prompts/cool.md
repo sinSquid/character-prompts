@@ -73,6 +73,8 @@ GPT Image 2 · @MissDelulu9 · [原帖](https://x.com/MissDelulu9/status/2069971
 
 </details>
 
+[网球场清冷时尚写真 · 本库生成记录](../images/cool/GI2_11947/prompt.md)
+
 <a id="nb_03525"></a>
 
 ## 红发雀斑冷感美人
@@ -207,6 +209,8 @@ low quality, blurry, extra fingers, bad anatomy, distorted face, overexposed, ov
 ```
 
 </details>
+
+[霓虹酒吧忧郁肖像 · 本库生成记录](../images/cool/GI2_02256/prompt.md)
 
 <a id="gi2_20480"></a>
 

@@ -854,6 +854,8 @@ Nano Banana Pro · @mizq06 · [原帖](https://x.com/mizq06/status/2027420527564
 
 </details>
 
+[复古红发女郎肖像 · 本库生成记录](../images/retro/NB_05017/prompt.md)
+
 <a id="nb_06327"></a>
 
 ## 复古棕调俏皮肖像

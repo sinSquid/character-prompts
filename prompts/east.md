@@ -1,6 +1,6 @@
 # 古风与传统服饰
 
-[返回分类](../README.md)
+[返回分类](../README.md) · [仙侠与国风双版本](#xianxia)
 
 - [粉色传统服饰人像](#nb_02488) · Nano Banana Pro
 - [孔雀新娘梦幻肖像](#nb_06159) · Nano Banana Pro
@@ -319,3 +319,25 @@ Nano Banana Pro · @rorschachvibes · [原帖](https://x.com/rorschachvibes/stat
 ```text
 Create a cinematic, high-intensity portrait of a young woman with dark wavy hair, wearing a black sequined traditional saree and ornate silver Jhumka earrings. She has a small black bindi and a focused, soulful expression, looking slightly over her shoulder. The lighting is dramatic Chiaroscuro style, with deep shadows on one side of her face and a warm, golden-yellow glow illuminating the other. The background is a solid, moody ochre yellow, creating a bold color-blocking effect. Shot with a 50mm lens, shallow depth of field, high grain, and sharp focus on the eyes.
 ```
+
+<a id="xianxia"></a>
+
+## 仙侠与国风双版本
+
+以下四组为独立创作，原版与清凉版的提示词和成图保存在同一份生成记录中。
+
+<a id="xianxia-01"></a>
+
+- [竹林水榭](../images/east/01-竹林水榭/prompt.md) · [原版](../images/east/01-竹林水榭/prompt.md#v001) · [清凉版](../images/east/01-竹林水榭/prompt.md#v002)
+
+<a id="xianxia-02"></a>
+
+- [敦煌飞天](../images/east/02-敦煌飞天/prompt.md) · [原版](../images/east/02-敦煌飞天/prompt.md#v001) · [清凉版](../images/east/02-敦煌飞天/prompt.md#v002)
+
+<a id="xianxia-03"></a>
+
+- [月下寒潭](../images/east/03-月下寒潭/prompt.md) · [原版](../images/east/03-月下寒潭/prompt.md#v001) · [清凉版](../images/east/03-月下寒潭/prompt.md#v002)
+
+<a id="xianxia-04"></a>
+
+- [桃溪花灯](../images/east/04-桃溪花灯/prompt.md) · [原版](../images/east/04-桃溪花灯/prompt.md#v001) · [清凉版](../images/east/04-桃溪花灯/prompt.md#v002)

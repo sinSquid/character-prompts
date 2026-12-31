@@ -896,6 +896,8 @@ Professional fashion photography, photorealistic 8K, ultra detailed, sharp focus
 
 </details>
 
+[游艇时尚写真 · 本库生成记录](../images/outdoors/NB_12845/prompt.md)
+
 <a id="nb_13075"></a>
 
 ## 雪林超写实人像
@@ -1386,6 +1388,8 @@ Photorealistic tropical resort portrait of a smiling blonde woman seated on an o
 ```
 
 </details>
+
+[热带度假美人眨眼 · 本库生成记录](../images/outdoors/NB_07826/prompt.md)
 
 <a id="nb_08320"></a>
 
