@@ -364,6 +364,8 @@ Nano Banana Pro · @monicamoonx · [原帖](https://x.com/monicamoonx/status/200
 Ethereal winter goddess portrait, beautiful young woman with long straight platinum blonde hair covered in frost and snow particles, eyes gently closed, serene and meditative expression, pale flawless skin with subtle frost dusting, wearing an enormous elaborate crown made of jagged ice crystals and sharp frozen spikes radiating outward like a massive icy sunburst halo, delicate translucent white veil and flowing sheer white gown with snowflakes drifting around, soft dramatic low-key lighting from below highlighting the face, dark starry night background with falling snow, magical and mystical atmosphere, high contrast, cinematic, ultra detailed.
 ```
 
+[冬日冰霜女神 · 本库生成记录](../images/cool/NB_09714/prompt.md)
+
 <a id="nb_10624"></a>
 
 ## 暗黑时尚女郎
