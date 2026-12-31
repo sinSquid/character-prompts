@@ -2,24 +2,26 @@
 
 [返回提示词库](../README.md)
 
-目前收录 **0 张**。仅收录已明确确认满意的成图，保留原文件、分辨率和格式，跳过废稿和中间版本。
+目前收录 **6 张**。仅收录已明确确认满意的成图，保留原文件、分辨率和格式，跳过废稿和中间版本。
 
 ## 分类与预览
+
+点击缩略图查看生成记录和原图。
 
 | 风格 | 图片目录 | 已收录 | 预览与生成记录 |
 | --- | --- | ---: | --- |
 | [古风与传统服饰](../prompts/east.md) | [east](east/) | 0 | — |
 | [日韩写真](../prompts/jk.md) | [jk](jk/) | 0 | — |
 | [复古与胶片](../prompts/retro.md) | [retro](retro/) | 0 | — |
-| [清冷与暗调](../prompts/cool.md) | [cool](cool/) | 0 | [冬日冰霜女神 · 待收录](cool/NB_09714/prompt.md) |
+| [清冷与暗调](../prompts/cool.md) | [cool](cool/) | 1 | [<img src="cool/NB_09714/001.png" width="96" alt="冬日冰霜女神">](cool/NB_09714/prompt.md) |
 | [清纯与甜美](../prompts/sweet.md) | [sweet](sweet/) | 0 | — |
-| [明艳与轻熟](../prompts/glam.md) | [glam](glam/) | 0 | — |
-| [夜景与霓虹](../prompts/night.md) | [night](night/) | 0 | — |
+| [明艳与轻熟](../prompts/glam.md) | [glam](glam/) | 3 | [<img src="glam/GI2_20439/001.png" width="96" alt="奢华时尚女总裁">](glam/GI2_20439/prompt.md) [<img src="glam/NB_07168/001.png" width="96" alt="巴黎夕阳红裙模特">](glam/NB_07168/prompt.md) [<img src="glam/NB_05350/001.png" width="96" alt="红发名媛夜车写真">](glam/NB_05350/prompt.md) |
+| [夜景与霓虹](../prompts/night.md) | [night](night/) | 1 | [<img src="night/NB_00750/001.png" width="96" alt="霓虹夜生活时尚">](night/NB_00750/prompt.md) |
 | [海岸与户外](../prompts/outdoors.md) | [outdoors](outdoors/) | 0 | — |
 | [生活与自拍](../prompts/daily.md) | [daily](daily/) | 0 | — |
 | [街拍与都市](../prompts/city.md) | [city](city/) | 0 | — |
 | [妆容与特写](../prompts/detail.md) | [detail](detail/) | 0 | — |
-| [时装与创意肖像](../prompts/fashion.md) | [fashion](fashion/) | 0 | — |
+| [时装与创意肖像](../prompts/fashion.md) | [fashion](fashion/) | 1 | [<img src="fashion/NB_09315/001.png" width="96" alt="超写实奇幻女神肖像">](fashion/NB_09315/prompt.md) |
 
 ## 收录方法
 

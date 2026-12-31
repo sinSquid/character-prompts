@@ -2798,6 +2798,8 @@ Ultra-high resolution, hyper-realistic, photographic quality, fashion editorial 
 
 </details>
 
+[超写实奇幻女神肖像 · 本库生成记录](../images/fashion/NB_09315/prompt.md)
+
 <a id="nb_10413"></a>
 
 ## 水中神女遗迹凝视

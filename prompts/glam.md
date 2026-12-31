@@ -532,6 +532,8 @@ Quality: Hyper-realistic, photorealistic, ultra-detailed skin texture, natural h
 
 </details>
 
+[奢华时尚女总裁 · 本库生成记录](../images/glam/GI2_20439/prompt.md)
+
 <a id="nb_00093"></a>
 
 ## 红唇雀斑女子肖像
@@ -1878,6 +1880,8 @@ Ultra-realistic editorial portrait of a glamorous red-haired woman reclining in 
 
 </details>
 
+[红发名媛夜车写真 · 本库生成记录](../images/glam/NB_05350/prompt.md)
+
 <a id="nb_05921"></a>
 
 ## 奢华时尚肖像
@@ -1966,6 +1970,8 @@ Full-body portrait of a stunning female model, athletic build, wearing a flowing
 ```
 
 </details>
+
+[巴黎夕阳红裙模特 · 本库生成记录](../images/glam/NB_07168/prompt.md)
 
 <a id="nb_07904"></a>
 
