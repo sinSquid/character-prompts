@@ -818,6 +818,8 @@ Nano Banana Pro · @iamsofiaijaz · [原帖](https://x.com/iamsofiaijaz/status/2
 A Cinematic fashion portrait of an elegant young woman in a beautiful veteran dress, soft draped fabric, short tousled brown hair, glowing skin, dramatic makeup, warm golden lighting, standing in a dark moody studio. Motion blur ghost figures moving around her creating a surreal double-exposure effect, dreamy atmosphere, long exposure photography, shallow depth of field, high fashion editorial style, soft shadows, luxury aesthetic, film photography look, 85mm lens, ultra detailed, volumetric light, Vogue photoshoot style.
 ```
 
+[复古幻梦时尚大片 · 本库生成记录](../images/retro/NB_04376/prompt.md)
+
 <a id="nb_05017"></a>
 
 ## 复古红发女郎肖像

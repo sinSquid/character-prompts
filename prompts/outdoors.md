@@ -1972,6 +1972,8 @@ A cinematic, high-end fashion editorial photograph of a {argument name="subject"
 
 </details>
 
+[湖畔落日时尚大片 · 本库生成记录](../images/outdoors/NB_07650/prompt.md)
+
 <a id="nb_08577"></a>
 
 ## 雪村茶韵

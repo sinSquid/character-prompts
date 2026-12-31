@@ -740,6 +740,8 @@ Create a luxury magazine cover portrait titled "{argument name="title" default="
 
 </details>
 
+[黑金奢颜特写 · 本库生成记录](../images/detail/GI2_09923/prompt.md)
+
 <a id="nb_00177"></a>
 
 ## 湿发超模特写大片

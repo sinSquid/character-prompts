@@ -127,6 +127,8 @@ Hyperrealistic portrait of a young beautiful woman with {argument name="hair sty
 
 </details>
 
+[时尚街头美颜写真 · 本库生成记录](../images/city/GI2_04729/prompt.md)
+
 <a id="gi2_14503"></a>
 
 ## 街拍女神斑马线漫步

@@ -763,6 +763,8 @@ Highly detailed cat fur, individual hair strands visible, realistic whiskers and
 
 </details>
 
+[低角度人猫趣味自拍 · 本库生成记录](../images/daily/GI2_20862/prompt.md)
+
 <a id="gi2_21492"></a>
 
 ## 咖啡馆红衣佳人
