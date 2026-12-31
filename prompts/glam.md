@@ -2123,6 +2123,8 @@ ultra-luxury fashion editorial portrait, full-body shot of a woman sitting regal
 
 </details>
 
+[奢华钢琴女郎 · 本库生成记录](../images/glam/NB_11720/prompt.md)
+
 <a id="nb_16451"></a>
 
 ## 镜中佳人晚宴自拍
@@ -2158,3 +2160,5 @@ Nano Banana Pro · @xIrissy · [原帖](https://x.com/xIrissy/status/20110852187
 ```
 
 </details>
+
+[热带街拍红裙女 · 本库生成记录](../images/glam/NB_21276/prompt.md)

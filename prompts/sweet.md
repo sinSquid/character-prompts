@@ -264,6 +264,8 @@ Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/20201620444
 
 </details>
 
+[白金女神优雅肖像 · 本库生成记录](../images/sweet/NB_16995/prompt.md)
+
 <a id="nb_21166"></a>
 
 ## 马背上的优雅时光

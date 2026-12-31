@@ -1014,6 +1014,8 @@ Photography style: Photorealistic, Rockstar Games visual quality, ultra-detailed
 
 </details>
 
+[午夜车库辣妹与改装车 · 本库生成记录](../images/night/NB_07670/prompt.md)
+
 <a id="nb_08695"></a>
 
 ## 霓虹涂鸦质感肖像

@@ -1405,6 +1405,8 @@ Ultra-realistic beach portrait of a {argument name="subject" default="young blon
 
 </details>
 
+[夕阳海滩写真 · 本库生成记录](../images/outdoors/NB_08320/prompt.md)
+
 <a id="nb_09818"></a>
 
 ## 雪中粉黛佳人
