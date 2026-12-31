@@ -6,25 +6,25 @@
 - [韩系玻璃肌美人](#gi2_02008) · GPT Image 2
 - [钴蓝 executive 时尚大片](#gi2_02126) · GPT Image 2
 - [紫调魅影：韩风时尚肖像](#gi2_03003) · GPT Image 2
-- [韩系暖阳美人肖像](#gi2_04850) · GPT Image 2
+- [韩系暖阳美人肖像](#gi2_04850) · GPT Image 2 · 清凉版
 - [首尔日落咖啡自拍](#gi2_14341) · GPT Image 2
 - [韩式街头夜景人像](#gi2_20546) · GPT Image 2
 - [韩式极简肖像](#nb_08404) · Nano Banana Pro
-- [东京街头叛逆女孩](#nb_11473) · Nano Banana Pro
+- [东京街头叛逆女孩](#nb_11473) · Nano Banana Pro · 清凉版
 - [韩式温馨自习夜景](#gi2_00771) · GPT Image 2
 - [韩系极简时尚写真](#gi2_01896) · GPT Image 2
 - [超市红发收银员](#gi2_05498) · GPT Image 2
 - [韩食美人蒸汽氤氲](#nb_12140) · Nano Banana Pro
-- [窗边香水美人](#gi2_03002) · GPT Image 2
+- [窗边香水美人](#gi2_03002) · GPT Image 2 · 清凉版
 - [红底白衣时尚大片](#gi2_03537) · GPT Image 2
-- [极简韩式时尚肖像](#gi2_04992) · GPT Image 2
+- [极简韩式时尚肖像](#gi2_04992) · GPT Image 2 · 清凉版
 - [东京蓝调时尚大片](#gi2_05168) · GPT Image 2
 - [奥地利小镇漫步之旅](#gi2_05840) · GPT Image 2
 - [韩式居家美女人像](#gi2_08755) · GPT Image 2
 - [韩系高定写真](#gi2_14887) · GPT Image 2
-- [韩裔高定时尚大片](#gi2_20489) · GPT Image 2
+- [韩裔高定时尚大片](#gi2_20489) · GPT Image 2 · 清凉版
 - [雨后日本街头回眸](#gi2_21161) · GPT Image 2
-- [韩系极简时尚](#gi2_02559) · GPT Image 2
+- [韩系极简时尚](#gi2_02559) · GPT Image 2 · 清凉版
 - [深夜韩系温柔回眸](#gi2_12318) · GPT Image 2
 
 <a id="gi2_01262"></a>
@@ -322,9 +322,9 @@ Young Korean woman, black bucket hat, black turtleneck sweater, long black hair 
 GPT Image 2 · @ZephyraLeigh · [原帖](https://x.com/ZephyraLeigh/status/2061901174199210420) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_04850_0.jpg) · GI2_04850
 
 ```text
-Create an ultra-realistic Korean beauty lifestyle portrait of a charming young woman in a cozy sunlit room. She has long, silky dark brown wavy hair cascading over her shoulders, flawless porcelain skin, large expressive eyes, naturally defined brows, soft rosy blush, subtle winged eyeliner, and glossy peach-pink lips.
+Create an ultra-realistic Korean beauty lifestyle portrait of a charming young adult woman in a cozy sunlit room. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has long, silky dark brown wavy hair cascading over her shoulders, flawless porcelain skin, large expressive eyes, naturally defined brows, soft rosy blush, subtle winged eyeliner, and glossy peach-pink lips.
 
-She wears an oversized off-shoulder knitted sweater with brown and cream horizontal stripes, exposing one shoulder for a relaxed feminine look. Stylish black sunglasses rest casually on top of her head. Her expression is warm, confident, and effortlessly beautiful, looking directly at the camera.
+She wears an lightweight cropped off-shoulder knit top with brown and cream horizontal stripes, exposing one shoulder for a relaxed feminine look. Stylish black sunglasses rest casually on top of her head. Her expression is warm, confident, and effortlessly beautiful, looking directly at the camera.
 
 Golden-hour sunlight streams through a nearby window, casting soft warm highlights and delicate shadows across her face and hair. The room features pastel pink walls, creating a dreamy romantic atmosphere.
 
@@ -472,7 +472,8 @@ Shot as instant film photography with an 85mm lens at f/2.8, moderately shallow 
 Nano Banana Pro · @Laz252 · [原帖](https://x.com/Laz252/status/2007657107483496737) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_11473_0.jpg) · NB_11473
 
 ```text
-A stylish young East Asian woman with long straight light brown hair parted in the middle, multiple facial and ear piercings including eyebrow and helix, subtle makeup with sharp winged eyeliner and glossy lips, cool confident expression gazing slightly upward while exhaling a thick cloud of vapor from a black vape device held in her right hand adorned with multiple silver skull and band rings, intricate full-sleeve colorful Japanese-style irezumi tattoos covering both arms featuring traditional motifs like koi fish dragons waves and kanji characters, wearing an oversized loose white cotton T-shirt with bold red “U” graphic and cartoonish blue character design, frayed black high-waisted denim shorts, white low-top canvas sneakers with red ankle socks, standing with legs apart in a narrow sunlit urban Japanese alleyway street filled with vibrant colorful shop signs banners and advertisements in kanji and hiragana overhead tangled power lines and distant blurred pedestrians, professional photograph taken with Canon EOS R5 full-frame DSLR, 35mm prime lens at f/2.0, shallow depth of field, beautiful creamy bokeh softly blurring the bustling background signs and structures, bright harsh natural midday sunlight casting strong shadows and highlights on skin hair vapor cloud and tattoo details, sharp focus on subject, intricate texture details on tousled hair strands reflective vape metal intricate tattoo ink skin sheen cotton fabric and distressed denim edges, dramatic low-angle worm’s-eye view composition emphasizing power and attitude, edgy rebellious urban street style mood with authentic Tokyo backstreet vibe, highly detailed, ultra sharp, 8K resolution
+Figure: a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
+A stylish young adult East Asian woman with long straight light brown hair parted in the middle, multiple facial and ear piercings including eyebrow and helix, subtle makeup with sharp winged eyeliner and glossy lips, cool confident expression gazing slightly upward while exhaling a thick cloud of vapor from a black vape device held in her right hand adorned with multiple silver skull and band rings, intricate full-sleeve colorful Japanese-style irezumi tattoos covering both arms featuring traditional motifs like koi fish dragons waves and kanji characters, wearing an cropped white cotton tee with a wide scoop neckline with bold red “U” graphic and cartoonish blue character design, frayed black high-waisted denim shorts, white low-top canvas sneakers with red ankle socks, standing with legs apart in a narrow sunlit urban Japanese alleyway street filled with vibrant colorful shop signs banners and advertisements in kanji and hiragana overhead tangled power lines and distant blurred pedestrians, professional photograph taken with Canon EOS R5 full-frame DSLR, 35mm prime lens at f/2.0, shallow depth of field, beautiful creamy bokeh softly blurring the bustling background signs and structures, bright harsh natural midday sunlight casting strong shadows and highlights on skin hair vapor cloud and tattoo details, sharp focus on subject, intricate texture details on tousled hair strands reflective vape metal intricate tattoo ink skin sheen cotton fabric and distressed denim edges, dramatic low-angle worm’s-eye view composition emphasizing power and attitude, edgy rebellious urban street style mood with authentic Tokyo backstreet vibe, highly detailed, ultra sharp, 8K resolution
 ```
 
 <details><summary>原始模板</summary>
@@ -582,11 +583,11 @@ The aesthetic channels Annie Leibovitz's intimate portraiture style with film ph
 GPT Image 2 · @AI_money_club · [原帖](https://x.com/AI_money_club/status/2068823778973614207) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_03002_0.jpg) · GI2_03002
 
 ```text
-Ultra-realistic color portrait of a Japanese woman in her early 20s, photographed in soft natural window light. The image has a calm, intimate fashion-editorial mood, elegant and understated. She is shown from the upper body in a close 3/4 angle, with her head slightly lowered and her gaze softly directed downward. One hand gently holds a small glass perfume bottle, while a fine mist catches the light in the air.
+Ultra-realistic color portrait of an adult Japanese woman in her early 20s, photographed in soft natural window light. The image has a calm, intimate fashion-editorial mood, elegant and understated. She is shown from the upper body in a close 3/4 angle, with her head slightly lowered and her gaze softly directed downward. One hand gently holds a small glass perfume bottle, while a fine mist catches the light in the air.
 
 Her face has a soft rounded oval shape, a petite and delicate appearance, warm brown eyes, gentle under-eye softness, a natural subtle smile with a slightly charming unevenness, and fresh realistic skin. She has dark brown medium-length hair with a slightly damp texture, with a few fine strands falling naturally around her face, creating a fresh and lifelike impression.
 
-She wears an ivory off-white delicate lace-trimmed camisole-style fashion top, layered naturally with light soft fabric details. The outfit feels refined, feminine, and elegant, with subtle fabric texture, fine lace accents, soft folds, and a gentle natural fit. Her figure is softly curvy and balanced, with a naturally fuller upper silhouette, softly rounded feminine shape, and realistic body proportions. The overall styling should look like a tasteful beauty and fragrance editorial, not a glamour shoot.
+She wears an ivory off-white low-cut camisole with delicate lace trim, layered naturally with light soft fabric details. The outfit feels refined, feminine, and elegant, with subtle fabric texture, fine lace accents, soft folds, and a gentle natural fit. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. The overall styling should look like a tasteful beauty and fragrance editorial, not a glamour shoot.
 
 Composition: close upper-body portrait, 3/4 angle, elegant downward gaze, one hand holding a perfume bottle near the body, visible perfume mist illuminated by soft light, natural hand anatomy, relaxed shoulders, realistic posture, tasteful framing.
 
@@ -648,7 +649,7 @@ A minimalist high-fashion studio portrait of a {argument name="subject" default=
 GPT Image 2 · @ChillaiKalan__ · [原帖](https://x.com/ChillaiKalan__/status/2062218796459524142) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_04992_0.jpg) · GI2_04992
 
 ```text
-Ultra-realistic full-body fashion portrait of a young woman standing confidently in a minimalist beige studio backdrop, wearing a fitted black off-shoulder top, high-waisted oversized gray-and-white pinstripe wide-leg trousers with dramatic volume, round black eyeglasses, delicate silver pendant necklace, long wavy dark hair flowing naturally over her shoulders, carrying a small black leather handbag in one hand, relaxed elegant pose with one hand in pocket, soft neutral expression, Korean fashion aesthetic, luxury editorial styling, clean composition, muted color palette, soft diffused studio lighting, high-end fashion campaign photography, sharp focus, realistic skin texture, natural proportions, subtle shadows on floor, Vogue magazine style, premium clothing catalog shoot, 85mm lens, f/2.8, ultra detailed, photorealistic, 8K quality.
+Ultra-realistic full-body fashion portrait of a young adult woman standing confidently in a minimalist beige studio backdrop, wearing a fitted black off-shoulder crop top, high-waisted oversized gray-and-white pinstripe wide-leg trousers with dramatic volume, round black eyeglasses, delicate silver pendant necklace, long wavy dark hair flowing naturally over her shoulders, carrying a small black leather handbag in one hand, relaxed elegant pose with one hand in pocket, soft neutral expression, Korean fashion aesthetic, luxury editorial styling, clean composition, muted color palette, soft diffused studio lighting, high-end fashion campaign photography, sharp focus, realistic skin texture, natural proportions, subtle shadows on floor, Vogue magazine style, premium clothing catalog shoot, 85mm lens, f/2.8, ultra detailed, photorealistic, 8K quality. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
 ```
 
 <details><summary>原始模板</summary>
@@ -730,7 +731,7 @@ GPT Image 2 · @doctorwasif · [原帖](https://x.com/doctorwasif/status/2056756
 GPT Image 2 · @john_my07 · [原帖](https://x.com/john_my07/status/2074887121878557113) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/4/GI2_20489_0.jpg) · GI2_20489
 
 ```text
-A stunning young Korean woman in a high-end fashion studio photoshoot, standing confidently against a seamless dark charcoal backdrop. She wears an elegant couture evening gown crafted from luxurious satin and silk, perfectly tailored with sophisticated details, flowing silhouette, and refined textures. Minimalist studio environment with no distracting props, all attention directed toward her beauty, posture, and presence.
+A stunning young adult Korean woman in a high-end fashion studio photoshoot, standing confidently against a seamless dark charcoal backdrop. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She wears an elegant strapless couture evening gown with a low sweetheart neckline crafted from luxurious satin and silk, perfectly tailored with sophisticated details, flowing silhouette, and refined textures. Minimalist studio environment with no distracting props, all attention directed toward her beauty, posture, and presence.
 Cinematic low-key lighting setup with a single large softbox creating soft highlights across her face and outfit, subtle rim light separating her from the background, deep shadows, dramatic contrast, and moody editorial atmosphere. Natural skin texture, flawless makeup, glossy hair styled elegantly, captivating expression, graceful pose, fashion magazine cover quality.
 Ultra-realistic DSLR photography, premium luxury fashion editorial, shallow depth of field, 85mm lens, f/1.8, tack-sharp focus on the model, background fading into darkness, exceptional fabric detail, realistic lighting falloff, rich tonal depth, cinematic color grading, Vogue-style photoshoot, masterpiece composition, photorealistic, RAW photo quality, 8K resolution, highly detailed, professional studio fashion campaign.
 ```
@@ -772,7 +773,7 @@ dutch angle, stray cat tail --ar 9:16
 GPT Image 2 · @ChillaiKalan__ · [原帖](https://x.com/ChillaiKalan__/status/2060667419098755338) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_02559_0.jpg) · GI2_02559
 
 ```text
-A polished photorealistic vertical full-body fashion portrait of an adult woman standing calmly in a minimalist sunlit room. She has long straight black hair with a soft center part, fair chok-chok skin, gentle hazel-gray eyes, soft pink lips, and a quiet composed expression with chok-chok skin. She wears a fitted white short-sleeve T-shirt under a sheer beige mesh slip dress with delicate seam details, layered over relaxed faded blue ripped jeans and cream platform sneakers. A small silver necklace adds subtle detail. The room has warm ivory walls, a large window with sheer curtains, pale carpet, and soft morning sunlight casting long shadows. Clean Korean editorial fashion mood, natural skin texture, fine hair detail, airy negative space, muted beige palette, cinematic composition
+A polished photorealistic vertical full-body fashion portrait of an adult woman standing calmly in a minimalist sunlit room. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has long straight black hair with a soft center part, fair chok-chok skin, gentle hazel-gray eyes, soft pink lips, and a quiet composed expression with chok-chok skin. She wears a fitted white scoop-neck camisole under a sheer beige mesh slip dress with delicate seam details, layered over relaxed faded blue ripped jeans and cream platform sneakers. A small silver necklace adds subtle detail. The room has warm ivory walls, a large window with sheer curtains, pale carpet, and soft morning sunlight casting long shadows. Clean Korean editorial fashion mood, natural skin texture, fine hair detail, airy negative space, muted beige palette, cinematic composition
 ```
 
 <details><summary>原始模板</summary>

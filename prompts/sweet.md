@@ -3,40 +3,40 @@
 [返回分类](../README.md)
 
 - [温柔怀抱小白犬](#nb_01684) · Nano Banana Pro
-- [派对亮片裙女神](#nb_04049) · Nano Banana Pro
-- [俏皮灵动肖像照](#nb_05962) · Nano Banana Pro
-- [奢华飞吻美人](#nb_08746) · Nano Banana Pro
+- [派对亮片裙女神](#nb_04049) · Nano Banana Pro · 清凉版
+- [俏皮灵动肖像照](#nb_05962) · Nano Banana Pro · 清凉版
+- [奢华飞吻美人](#nb_08746) · Nano Banana Pro · 清凉版
 - [橙色时尚肖像](#nb_12421) · Nano Banana Pro
 - [俏皮床铺自拍](#nb_13129) · Nano Banana Pro
-- [白金女神优雅肖像](#nb_16995) · Nano Banana Pro
+- [白金女神优雅肖像](#nb_16995) · Nano Banana Pro · 清凉版
 - [马背上的优雅时光](#nb_21166) · Nano Banana Pro
-- [超写实女子肖像](#gi2_03145) · GPT Image 2
+- [超写实女子肖像](#gi2_03145) · GPT Image 2 · 清凉版
 - [黄金时段唯美肖像](#gi2_03628) · GPT Image 2
-- [巴黎街头飞吻时尚大片](#gi2_04006) · GPT Image 2
+- [巴黎街头飞吻时尚大片](#gi2_04006) · GPT Image 2 · 清凉版
 - [俏皮比心自拍](#gi2_20753) · GPT Image 2
 - [金发佳人飞吻特写](#nb_00533) · Nano Banana Pro
-- [森系甜妹自拍瞬间](#nb_00741) · Nano Banana Pro
+- [森系甜妹自拍瞬间](#nb_00741) · Nano Banana Pro · 清凉版
 - [混血甜心咬唇自拍](#nb_04127) · Nano Banana Pro
-- [车内俏皮甜心](#nb_05277) · Nano Banana Pro
+- [车内俏皮甜心](#nb_05277) · Nano Banana Pro · 清凉版
 - [菠萝精华光泽肌](#nb_07806) · Nano Banana Pro
-- [棚拍温柔人像写真](#nb_15211) · Nano Banana Pro
-- [俏皮金发女郎写真](#nb_19356) · Nano Banana Pro
+- [棚拍温柔人像写真](#nb_15211) · Nano Banana Pro · 清凉版
+- [俏皮金发女郎写真](#nb_19356) · Nano Banana Pro · 清凉版
 - [都市甜妹咖啡街拍](#nb_21224) · Nano Banana Pro
 - [开心美女吃大汉堡](#gi2_05317) · GPT Image 2
 - [甜萌足球宝贝撒娇瞬间](#gi2_14584) · GPT Image 2
 - [游艇回眸一笑](#gi2_21508) · GPT Image 2
-- [吃披萨的漂亮女孩](#nb_00540) · Nano Banana Pro
-- [洛杉矶好莱坞健身美女](#nb_00790) · Nano Banana Pro
-- [阳光街头的微笑漫步](#nb_05556) · Nano Banana Pro
+- [吃披萨的漂亮女孩](#nb_00540) · Nano Banana Pro · 清凉版
+- [洛杉矶好莱坞健身美女](#nb_00790) · Nano Banana Pro · 清凉版
+- [阳光街头的微笑漫步](#nb_05556) · Nano Banana Pro · 清凉版
 - [回眸甜笑街头抓拍](#nb_12030) · Nano Banana Pro
-- [金发佳人回眸一笑](#nb_13026) · Nano Banana Pro
+- [金发佳人回眸一笑](#nb_13026) · Nano Banana Pro · 清凉版
 - [红唇甜心时尚大片](#nb_13715) · Nano Banana Pro
-- [金发女子古象园笑靥如花](#nb_17082) · Nano Banana Pro
+- [金发女子古象园笑靥如花](#nb_17082) · Nano Banana Pro · 清凉版
 - [世界杯甜妹应援时刻](#gi2_12614) · GPT Image 2
 - [鸟羽高定秀](#gi2_15481) · GPT Image 2
 - [咖啡馆微笑女子](#nb_03098) · Nano Banana Pro
 - [温柔相拥的猫](#nb_03330) · Nano Banana Pro
-- [闪耀时尚肖像](#nb_08143) · Nano Banana Pro
+- [闪耀时尚肖像](#nb_08143) · Nano Banana Pro · 清凉版
 - [温柔微笑美女肖像](#nb_08179) · Nano Banana Pro
 - [南非悬崖时尚写真](#nb_11158) · Nano Banana Pro
 - [金发美人窗边飞吻](#nb_17169) · Nano Banana Pro
@@ -107,7 +107,7 @@ Nano Banana Pro · @FilmHub00 · [原帖](https://x.com/FilmHub00/status/2010737
 Nano Banana Pro · @craftian_keskin · [原帖](https://x.com/craftian_keskin/status/2006106009945993269) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04049_0.jpg) · NB_04049
 
 ```text
-Young woman with fair complexion and vibrant copper red hair in long voluminous loose waves past shoulders. She has visible freckles on face and chest, defined eyebrows, bold matte red lipstick, mascara, and subtle eyeliner. Her expression is smiley, flirty, she has beautiful green eyes,  playful candid demeanor. She wears a form-fitting sleeveless mini dress made of full sequin fabric with bright red base, white sequin stripes intersecting like a ribbon pattern, and a large green sequin bow at the waist. She has a small silver rectangular pendant necklace and thin black bracelet on left wrist. Medium shot framing showing thighs up, standing slightly leaned back against a door frame with arms relaxed by sides and hands near thighs. Indoor hallway setting with dark gray door behind, silver lever door handle visible, patterned dark curtain with orange and white details on left edge, dark doorway glimpse on right side. Direct indoor lighting creating sharp highlights on sequins and hair with holiday party aesthetic and sharp realistic texture rendering. Output images only, no text.
+Young adult woman with fair complexion and vibrant copper red hair in long voluminous loose waves past shoulders. She has a pronounced hourglass silhouette with a full J-cup bust, a defined waist, generous hips and full, rounded buttocks. She has visible freckles on face and chest, defined eyebrows, bold matte red lipstick, mascara, and subtle eyeliner. Her expression is smiley, flirty, she has beautiful green eyes,  playful candid demeanor. She wears a form-fitting sleeveless low-cut mini dress made of full sequin fabric with bright red base, white sequin stripes intersecting like a ribbon pattern, and a large green sequin bow at the waist. She has a small silver rectangular pendant necklace and thin black bracelet on left wrist. Medium shot framing showing thighs up, standing slightly leaned back against a door frame with arms relaxed by sides and hands near thighs. Indoor hallway setting with dark gray door behind, silver lever door handle visible, patterned dark curtain with orange and white details on left edge, dark doorway glimpse on right side. Direct indoor lighting creating sharp highlights on sequins and hair with holiday party aesthetic and sharp realistic texture rendering. Output images only, no text.
 ```
 
 <details><summary>原始模板</summary>
@@ -123,6 +123,32 @@ Young woman with fair complexion and vibrant {argument name="hair color" default
 ## 俏皮灵动肖像照
 
 Nano Banana Pro · @sumiturkude007 · [原帖](https://x.com/sumiturkude007/status/2036497089832894666) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05962_0.jpg) · NB_05962
+
+```text
+Ultra-realistic 3:4 vertical portrait photograph, mid-shot slightly cropped below the chest. Camera positioned slightly above eye level with a subtle downward tilt. The subject is centered and leaning slightly forward toward the camera, with sharp focus on the face and a shallow depth of field.
+
+A woman in her mid-20s with light to medium warm beige skin and subtle peach undertones, smooth natural texture with a soft glow. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has an oval face with a softly defined jawline, almond-shaped medium-sized greenish-hazel eyes, one eye open and the other winking. Eyelashes are medium length and slightly curled, eyebrows are natural, medium thickness, softly arched and brown.
+
+She has a straight nose with a slightly rounded tip and full lips (especially the lower lip) in a natural warm pink tone. Her expression is playful, flirty, and casual, with her tongue slightly sticking out to one side. Cheeks are softly contoured with natural fullness and a light rosy blush.
+
+Her hair is medium brown with warm undertones, long past the shoulders, slightly wavy, side-parted, and loosely draped over one shoulder with a natural flow.
+
+She is wearing a fitted black off-shoulder dress with a sweetheart neckline made of soft stretchy fabric, tight and body-hugging, with a wide neckline exposing collarbones and shoulders.
+
+Accessories include long thin gold dangling earrings and layered gold necklaces: one short thin chain and one slightly longer chain with a small heart-shaped pendant.
+
+Lighting is soft studio lighting, frontal with slight side emphasis, evenly diffused with minimal soft shadows enhancing facial contours.
+
+Background is a plain light beige/off-white smooth seamless studio backdrop with no objects or distractions.
+
+Color palette includes black, warm beige, gold, and brown, with moderate contrast between dark clothing and light background, maintaining a warm natural tone.
+
+Style is modern fashion/editorial portrait photography with a playful, confident, intimate mood. Light retouching only, preserving natural skin texture.
+
+Shot with a portrait lens (50mm–85mm look), shallow depth of field, high facial detail, minimal noise.
+```
+
+<details><summary>原始提示词</summary>
 
 ```text
 Ultra-realistic 3:4 vertical portrait photograph, mid-shot slightly cropped below the chest. Camera positioned slightly above eye level with a subtle downward tilt. The subject is centered and leaning slightly forward toward the camera, with sharp focus on the face and a shallow depth of field.
@@ -148,6 +174,8 @@ Style is modern fashion/editorial portrait photography with a playful, confident
 Shot with a portrait lens (50mm–85mm look), shallow depth of field, high facial detail, minimal noise.
 ```
 
+</details>
+
 <a id="nb_08746"></a>
 
 ## 奢华飞吻美人
@@ -155,7 +183,7 @@ Shot with a portrait lens (50mm–85mm look), shallow depth of field, high facia
 Nano Banana Pro · @mizq06 · [原帖](https://x.com/mizq06/status/2061782327626465656) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08746_0.jpg) · NB_08746
 
 ```text
-Ultra-realistic lifestyle portrait of a young woman with long straight copper-red hair and soft bangs, standing in an elegant luxury lounge with rich dark walnut wood-paneled walls. She wears a form-fitting strapless black evening dress and delicate gold jewelry. The subject is leaning slightly forward while blowing a kiss toward the camera with eyes gently closed, creating a playful, flirtatious, and confident expression. Warm ambient hotel lighting combined with direct smartphone flash photography creates crisp shadows, natural skin highlights, and a high-end social media aesthetic. Behind her is a framed artwork featuring lipstick kiss prints and romantic typography. Plush velvet chairs, polished dark furniture, and sophisticated interior décor enhance the upscale atmosphere. Shot at eye level with a 35mm lens, shallow depth of field, sharp focus on the subject, realistic skin texture, natural makeup, glossy hair, editorial fashion photography, luxury lifestyle aesthetic, photorealistic, HDR, ultra-detailed, 8K.
+Ultra-realistic lifestyle portrait of a young adult woman with long straight copper-red hair and soft bangs, standing in an elegant luxury lounge with rich dark walnut wood-paneled walls. She has a pronounced hourglass silhouette with a full J-cup bust, a defined waist, generous hips and full, rounded buttocks. She wears a form-fitting strapless black evening dress with a low neckline and delicate gold jewelry. The subject is leaning slightly forward while blowing a kiss toward the camera with eyes gently closed, creating a playful, flirtatious, and confident expression. Warm ambient hotel lighting combined with direct smartphone flash photography creates crisp shadows, natural skin highlights, and a high-end social media aesthetic. Behind her is a framed artwork featuring lipstick kiss prints and romantic typography. Plush velvet chairs, polished dark furniture, and sophisticated interior décor enhance the upscale atmosphere. Shot at eye level with a 35mm lens, shallow depth of field, sharp focus on the subject, realistic skin texture, natural makeup, glossy hair, editorial fashion photography, luxury lifestyle aesthetic, photorealistic, HDR, ultra-detailed, 8K.
 ```
 
 <details><summary>原始模板</summary>
@@ -225,8 +253,16 @@ Nano Banana Pro · @spicyysuccess · [原帖](https://x.com/spicyysuccess/status
 Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/2020162044469637308) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_16995_0.jpg) · NB_16995
 
 ```json
+{ "image_type": "写实肖像", "resolution": "4K 超高清, 超锐利, 高动态范围", "camera": { "lens": "85mm 人像镜头", "aperture": "f/1.8", "focus": "主体锐利, 背景柔和模糊", "angle": "与视线齐平, 居中构图" }, "lighting": { "type": "室内暖色环境光", "key_light": "柔和正面光", "fill_light": "微妙侧补光", "background_lighting": "暖色天花板吊灯", "mood": "柔和, 优雅, 讨人喜欢" }, "subject": { "gender": "女性", "age": "成年", "skin_tone": "白皙, 光滑肤色", "face": { "shape": "椭圆形", "features": "丰满双唇, 精致眉毛, 浅色眼睛, 淡妆", "expression": "放松, 自信, 微笑", "hair": { "color": "铂金色", "style": "长直发, 中分, 披散在肩上" } }, "body": { "build": "S 形沙漏身材", "posture": "站立挺拔, 双肩放松, 面向镜头", "proportions": "胸型饱满（J 罩杯），腰线清晰，胯部丰盈，臀部圆润挺翘" } }, "outfit": { "main_clothing": { "type": "白色挂脖式紧身衣", "neckline": "深 V 领", "fit": "修身, 面料光滑", "waist": "系有细金腰带细节" }, "bottom_layer": { "type": "白色透明裹身裙", "style": "低腰叠层, 半透明面料" }, "accessories": { "headpiece": "金叶头冠", "necklace": "金币项圈", "arm_jewelry": "金色臂环", "waist_chain": "金币腰链" }, "color_palette": "白色和金色主题" }, "environment": { "location": "现代室内公寓", "flooring": "木地板配浅色地毯", "background_elements": [ "中性窗帘", "白色墙板", "圆形吊灯", "远处的餐桌和椅子" ], "depth_of_field": "柔和背景模糊" }, "style": { "aesthetic": "奢华, 优雅, 女神风格", "realism": "超逼真皮肤纹理和织物细节", "color_grading": "暖中性色调", "sharpness": "超精细面部和服装纹理" }, "render_quality": [ "8K 纹理细节", "电影级灯光", "影棚级皮肤渲染", "自然阴影", "照片级织物物理效果" ], "composition": { "framing": "大腿中部到头部肖像", "centered_subject": true, "symmetry": "平衡的垂直构图" } }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "image_type": "写实肖像", "resolution": "4K 超高清, 超锐利, 高动态范围", "camera": { "lens": "85mm 人像镜头", "aperture": "f/1.8", "focus": "主体锐利, 背景柔和模糊", "angle": "与视线齐平, 居中构图" }, "lighting": { "type": "室内暖色环境光", "key_light": "柔和正面光", "fill_light": "微妙侧补光", "background_lighting": "暖色天花板吊灯", "mood": "柔和, 优雅, 讨人喜欢" }, "subject": { "gender": "女性", "age": "青年", "skin_tone": "白皙, 光滑肤色", "face": { "shape": "椭圆形", "features": "丰满双唇, 精致眉毛, 浅色眼睛, 淡妆", "expression": "放松, 自信, 微笑", "hair": { "color": "铂金色", "style": "长直发, 中分, 披散在肩上" } }, "body": { "build": "S 形沙漏身材", "posture": "站立挺拔, 双肩放松, 面向镜头", "proportions": "上半身丰满, 腰部纤细, 比例匀称" } }, "outfit": { "main_clothing": { "type": "白色挂脖式紧身衣", "neckline": "深 V 领", "fit": "修身, 面料光滑", "waist": "系有细金腰带细节" }, "bottom_layer": { "type": "白色透明裹身裙", "style": "低腰叠层, 半透明面料" }, "accessories": { "headpiece": "金叶头冠", "necklace": "金币项圈", "arm_jewelry": "金色臂环", "waist_chain": "金币腰链" }, "color_palette": "白色和金色主题" }, "environment": { "location": "现代室内公寓", "flooring": "木地板配浅色地毯", "background_elements": [ "中性窗帘", "白色墙板", "圆形吊灯", "远处的餐桌和椅子" ], "depth_of_field": "柔和背景模糊" }, "style": { "aesthetic": "奢华, 优雅, 女神风格", "realism": "超逼真皮肤纹理和织物细节", "color_grading": "暖中性色调", "sharpness": "超精细面部和服装纹理" }, "render_quality": [ "8K 纹理细节", "电影级灯光", "影棚级皮肤渲染", "自然阴影", "照片级织物物理效果" ], "composition": { "framing": "大腿中部到头部肖像", "centered_subject": true, "symmetry": "平衡的垂直构图" } }
 ```
+
+</details>
 
 <a id="nb_21166"></a>
 
@@ -245,8 +281,17 @@ Nano Banana Pro · @ZaraIrahh · [原帖](https://x.com/ZaraIrahh/status/2007612
 GPT Image 2 · @HaniaAi12 · [原帖](https://x.com/HaniaAi12/status/2064136984529158209) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_03145_0.jpg) · GI2_03145
 
 ```text
+Figure: a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
+A hyper-realistic AI-generated portrait of a beautiful young adult woman with long straight black hair with subtle warm golden-brown highlights, fair porcelain skin, soft expressive dark brown eyes with natural makeup, soft rosy lips with a gentle smile, small nose piercing, silver hoop earrings, layered silver chain necklaces with a pendant, wearing a black low scoop-neck camisole, dramatic dark studio background with warm rim lighting illuminating the hair and face, cinematic lighting, photorealistic, 8K quality, shallow depth of field, professional portrait photography style
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 A hyper-realistic AI-generated portrait of a beautiful young woman with long straight black hair with subtle warm golden-brown highlights, fair porcelain skin, soft expressive dark brown eyes with natural makeup, soft rosy lips with a gentle smile, small nose piercing, silver hoop earrings, layered silver chain necklaces with a pendant, wearing a black scoop-neck top, dramatic dark studio background with warm rim lighting illuminating the hair and face, cinematic lighting, photorealistic, 8K quality, shallow depth of field, professional portrait photography style
 ```
+
+</details>
 
 <a id="gi2_03628"></a>
 
@@ -273,7 +318,7 @@ Ultra-realistic lifestyle portrait of a beautiful young {argument name="ethnicit
 GPT Image 2 · @jzaib4269 · [原帖](https://x.com/jzaib4269/status/2062847797737800082) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_04006_0.jpg) · GI2_04006
 
 ```text
-Ultra-realistic lifestyle fashion photography featuring a stylish young woman leaning forward and blowing a kiss toward the camera in a charming Parisian-style street setting. A hand in the foreground holds a smartphone displaying the live camera view, creating a creative frame-within-a-frame composition. The woman has long flowing dark hair, natural makeup, expressive eyes, and a warm playful expression. She wears a dark burgundy leather jacket, a fitted charcoal suede mini skirt, and elegant brown leather knee-high boots. The smartphone screen includes subtle handwritten fashion annotations pointing to the suede skirt and leather boots, giving the image a trendy editorial and social-media-inspired aesthetic. Background features a classic green park bench with the words "Le Silencio" visible, scattered autumn leaves across the pavement, and a softly blurred urban environment. Shallow depth of field, cinematic bokeh, natural overcast daylight, realistic skin texture, premium fashion campaign quality, high-end street style photography, cozy autumn atmosphere, Instagram-worthy composition, luxury lifestyle aesthetic, ultra-detailed, DSLR quality, 85mm lens, f/1.8 aperture, photorealistic, warm muted color grading, Vogue-inspired fashion editorial, viral social media content.
+Ultra-realistic lifestyle fashion photography featuring a stylish young adult woman leaning forward and blowing a kiss toward the camera in a charming Parisian-style street setting. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. A hand in the foreground holds a smartphone displaying the live camera view, creating a creative frame-within-a-frame composition. The woman has long flowing dark hair, natural makeup, expressive eyes, and a warm playful expression. She wears a dark burgundy leather jacket open over a black sweetheart-neck camisole, a fitted charcoal suede mini skirt, and elegant brown leather knee-high boots. The smartphone screen includes subtle handwritten fashion annotations pointing to the suede skirt and leather boots, giving the image a trendy editorial and social-media-inspired aesthetic. Background features a classic green park bench with the words "Le Silencio" visible, scattered autumn leaves across the pavement, and a softly blurred urban environment. Shallow depth of field, cinematic bokeh, natural overcast daylight, realistic skin texture, premium fashion campaign quality, high-end street style photography, cozy autumn atmosphere, Instagram-worthy composition, luxury lifestyle aesthetic, ultra-detailed, DSLR quality, 85mm lens, f/1.8 aperture, photorealistic, warm muted color grading, Vogue-inspired fashion editorial, viral social media content.
 ```
 
 <details><summary>原始模板</summary>
@@ -331,6 +376,47 @@ Nano Banana Pro · @2abhisheknaks · [原帖](https://x.com/2abhisheknaks/status
 ```json
 {
   "subject": {
+    "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+    "type": "young woman",
+    "ethnicity": "East Asian",
+    "expression": "subtle, sweet smile with a gentle, playful gaze",
+    "pose": "taking a selfie, holding a black smartphone with both hands in front of her chest",
+    "eyes": "light brown, looking directly into the lens",
+    "glasses": "thin, black-rimmed oval frames"
+  },
+  "hair_and_makeup": {
+    "hair_style": "loose messy bun (dango style) with stray hairs caught in the wind",
+    "hair_accessories": "two dark blue/black hair clips on both sides of the forehead",
+    "makeup_style": "Douyin-inspired / Korean glass skin",
+    "facial_details": [
+      "prominent pink blush on the cheeks",
+      "glossy, muted rose lip color",
+      "dewy skin texture"
+    ]
+  },
+  "clothing_and_accessories": {
+    "top": "black ribbed camisole with a low scoop neckline and narrow straps",
+    "nails": "clean, natural manicure"
+  },
+  "environment": {
+    "background": "vibrant green foliage and trees out of focus",
+    "lighting": "bright, natural outdoor daylight",
+    "furniture": "sitting in a black ergonomic mesh office chair with a headrest"
+  },
+  "photography_style": {
+    "camera_angle": "front-facing selfie perspective",
+    "depth_of_field": "shallow (bokeh effect on background)",
+    "color_palette": "vibrant, high-contrast colors with warm skin tones",
+    "aesthetic": "clean, modern, social-media lifestyle photography"
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
+  "subject": {
     "type": "young woman",
     "ethnicity": "East Asian",
     "expression": "subtle, sweet smile with a gentle, playful gaze",
@@ -366,6 +452,8 @@ Nano Banana Pro · @2abhisheknaks · [原帖](https://x.com/2abhisheknaks/status
 }
 ```
 
+</details>
+
 <a id="nb_04127"></a>
 
 ## 混血甜心咬唇自拍
@@ -389,6 +477,45 @@ A photorealistic close-up selfie portrait of a young mixed-ethnicity woman in he
 ## 车内俏皮甜心
 
 Nano Banana Pro · @Just_sharon7 · [原帖](https://x.com/Just_sharon7/status/2001323826844725321) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05277_0.jpg) · NB_05277
+
+```json
+{
+  "subject": {
+    "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+    "description": "A beautiful young woman with olive skin and symmetrical facial features, winking playfully and making a 'finger heart' gesture with her hand.",
+    "appearance": {
+      "eyes": "Deep brown, one eye closed in a wink, defined eyelashes, warm terracotta eyeshadow with a soft wing",
+      "lips": "Matte cocoa-brown lipstick, perfectly lined and full",
+      "skin": "Flawless, dewy finish with prominent dimples and soft peach blush",
+      "details": "Small nose stud, gold hoop earrings, delicate gold necklace"
+    },
+    "attire": {
+      "headwear": "Deep chocolate brown jersey hijab, wrapped elegantly around the head and neck",
+      "clothing": "Matching dark brown ribbed sleeveless knit top with a scooped neckline, tucked into black high-waisted denim jeans"
+    }
+  },
+  "setting": {
+    "location": "Interior of a luxury vehicle at night",
+    "details": "Red quilted leather car seats, dark interior trim, blurred city lights visible through the window indicating motion"
+  },
+  "composition": {
+    "shot_type": "Medium portrait shot",
+    "lighting": "Soft, warm interior cabin lighting, high-key facial illumination, cinematic shadows",
+    "color_palette": "Monochromatic browns, rich reds from the car seats, and deep blacks",
+    "style": "High-resolution digital photography, social media influencer aesthetic, sharp focus on the subject with soft background bokeh"
+  },
+  "technical_tags": [
+    "8k resolution",
+    "photorealistic",
+    "cinematic lighting",
+    "shot on 35mm lens",
+    "vibrant tones",
+    "fashion photography"
+  ]
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -426,6 +553,8 @@ Nano Banana Pro · @Just_sharon7 · [原帖](https://x.com/Just_sharon7/status/2
 }
 ```
 
+</details>
+
 <a id="nb_07806"></a>
 
 ## 菠萝精华光泽肌
@@ -441,6 +570,51 @@ Ultra-realistic beauty product photography of a woman with flawless glowing skin
 ## 棚拍温柔人像写真
 
 Nano Banana Pro · @xIrissy · [原帖](https://x.com/xIrissy/status/2027443425164071174) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_15211_0.jpeg) · NB_15211
+
+```json
+{
+  "image_prompt": {
+    "subject": {
+      "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘",
+      "appearance": "一位年轻女性，拥有迷人的棕色眼睛、清澈的肤色和温柔自然的微笑。她留着经过造型设计的长卷发。露出的左侧锁骨上可见一个带刺藤蔓花朵的精细纹身。",
+      "makeup_and_styling": "自然魅惑妆容，眼部轮廓轻描，双唇呈柔和粉色，发型蓬松且随性。",
+      "pose": "舒适地坐在木凳上，直面镜头。身体微侧，肩膀放松，毛衣时尚地露出了她的左肩。"
+    },
+    "clothing": {
+      "top": "一件灰玫红色的短款露肩针织衫，带有罗纹纹理和袖口。",
+      "bottom": "经典的深色水洗蓝色牛仔裤，腰部可见一颗黄铜纽扣。"
+    },
+    "environment": {
+      "setting": "具有“幕后”美感的室内摄影棚。",
+      "background_elements": "安装在支架上的米色无缝纸背景布、金属 C 型支架以及位于背景边缘的大型黑色柔光箱灯光修饰器。",
+      "flooring": "抛光、有纹理的工业混凝土地板，带有自然的磨损痕迹。"
+    },
+    "lighting": {
+      "style": "柔和、漫射的摄影棚灯光。",
+      "effect": "主体面部光线讨喜且均匀，营造出柔和自然的阴影，并在眼中形成明亮的 catchlights（眼神光）。背景略暗，将焦点引向主体。"
+    },
+    "mood": {
+      "atmosphere": "轻松、亲切、休闲，但又不失迷人魅力和专业感。"
+    },
+    "camera_details": {
+      "shot_type": "中景肖像，从大腿以上开始构图。",
+      "lens_and_camera": "使用中画幅相机（如哈苏）或带有 85mm 人像镜头的全画幅单反相机拍摄。",
+      "settings": "光圈 f/2.8 以获得浅景深，保持主体清晰对焦，同时为背景中的摄影棚设备创造柔和自然的焦外虚化。"
+    },
+    "ultra_photorealistic_modifiers": [
+      "超写实",
+      "8k 分辨率",
+      "超精细的皮肤纹理和毛孔",
+      "可见单根发丝",
+      "针织毛衣和牛仔布的逼真织物纹理",
+      "电影级布光",
+      "杰作"
+    ]
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -484,6 +658,8 @@ Nano Banana Pro · @xIrissy · [原帖](https://x.com/xIrissy/status/20274434251
 }
 ```
 
+</details>
+
 <a id="nb_19356"></a>
 
 ## 俏皮金发女郎写真
@@ -491,8 +667,16 @@ Nano Banana Pro · @xIrissy · [原帖](https://x.com/xIrissy/status/20274434251
 Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/2011913223964852336) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_19356_0.jpg) · NB_19356
 
 ```json
+{ "style": "超写实影棚肖像", "subject": { "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘", "gender": "女性", "age": "成年", "pose": "身体略微前倾，面向镜头", "expression": "俏皮、妩媚", "facial_details": { "wink": true, "tongue_out": true, "freckles": "白皙皮肤上自然的雀斑", "makeup": { "blush": "柔和的粉色腮红", "lips": "有光泽的唇部" } }, "hair": { "color": "金色", "length": "长发", "part": "偏分", "style": "自然垂落在双肩" }, "outfit": { "dress": "露肩低心形领黑色修身短裙", "jewelry": { "earrings": "长款金色耳坠", "necklaces": "叠戴金色项链，带小爱心吊坠" } } }, "environment": { "setting": "影棚", "background": "干净、简约、浅色中性调" }, "lighting": { "type": "柔和漫射影棚灯光", "shadows": "平滑自然的阴影" }, "camera": { "lens": "50mm", "aperture": "f/1.8", "depth_of_field": "浅景深" }, "quality": { "resolution": "高分辨率", "detail": "超精细", "skin_texture": "照片级真实感皮肤纹理", "focus": "锐利对焦", "photography_style": "高端时尚生活摄影" } }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "style": "超写实影棚肖像", "subject": { "gender": "女性", "age": "青年", "pose": "身体略微前倾，面向镜头", "expression": "俏皮、妩媚", "facial_details": { "wink": true, "tongue_out": true, "freckles": "白皙皮肤上自然的雀斑", "makeup": { "blush": "柔和的粉色腮红", "lips": "有光泽的唇部" } }, "hair": { "color": "金色", "length": "长发", "part": "偏分", "style": "自然垂落在双肩" }, "outfit": { "dress": "露肩修身黑色连衣裙", "jewelry": { "earrings": "长款金色耳坠", "necklaces": "叠戴金色项链，带小爱心吊坠" } } }, "environment": { "setting": "影棚", "background": "干净、简约、浅色中性调" }, "lighting": { "type": "柔和漫射影棚灯光", "shadows": "平滑自然的阴影" }, "camera": { "lens": "50mm", "aperture": "f/1.8", "depth_of_field": "浅景深" }, "quality": { "resolution": "高分辨率", "detail": "超精细", "skin_texture": "照片级真实感皮肤纹理", "focus": "锐利对焦", "photography_style": "高端时尚生活摄影" } }
 ```
+
+</details>
 
 <a id="nb_21224"></a>
 
@@ -564,6 +748,65 @@ Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/20058763692
 {
   "scene_description": "A candid, energetic lifestyle shot of a young blonde woman posing playfully indoors while eating a slice of pizza, captured with direct flash lighting.",
   "subject": {
+    "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+    "type": "Young woman",
+    "age": "Early 20s",
+    "features": {
+      "hair": "Long, wavy platinum blonde hair, loose and flowing",
+      "expression": "Playful, happy smile, looking directly at the camera while taking a bite",
+      "skin": "Fair complexion, smooth texture, rosy blush, soft glow",
+      "other": "Blue eyes, light makeup, belly button piercing, heart-shaped drop earrings"
+    },
+    "attire": "Fitted white scoop-neck crop top exposing midriff, dark blue sweatpants/track pants with dual white vertical stripes on the sides",
+    "pose_position": "Standing facing forward with torso twisted slightly, right hand holding a slice of pizza to the mouth, left arm raised high in a celebratory gesture"
+  },
+  "objects_and_props": {
+    "main": ["Slice of cheese pizza with slightly browned crust"],
+    "secondary": ["Delicate silver necklace", "Simple bracelet on left wrist", "Belly ring"]
+  },
+  "environment": {
+    "setting": "Indoor rustic restaurant or cafe interior",
+    "foreground_elements": ["Subject"],
+    "background": "Dimly lit interior with wooden paneling on ceiling/walls, a service counter with kitchen equipment, and a window revealing a blue-hour evening city view",
+    "atmosphere": "Casual, fun, spontaneous, evening social gathering"
+  },
+  "lighting": {
+    "style": "Direct on-camera flash",
+    "key_light": {
+      "type": "Frontal flash",
+      "direction": "Directly from camera",
+      "color": "Cool white",
+      "effects": ["Bright illumination on subject", "Hard cast shadows behind the raised arm", "High contrast against dimmer background"]
+    },
+    "shadows_contrast": "High contrast characteristic of flash photography, sharp defined shadows"
+  },
+  "photography_style": {
+    "medium": "Smartphone photography / Digital camera with flash",
+    "aesthetic": "Gen Z lifestyle, candid influencer snapshot, flash trend",
+    "mood": "Playful, carefree, yummy",
+    "color_grading": "Vibrant skin tones against a cooler, darker background"
+  },
+  "camera_and_lens": {
+    "angle_view": "Eye-level",
+    "framing_composition": "Vertical medium shot (knees or thighs up), centered subject",
+    "depth_of_field": "Moderate, subject is sharp while background details are visible but slightly soft",
+    "focal_length_feel": "Wide-standard (approx 28-35mm smartphone lens)",
+    "bokeh_style": "N/A"
+  },
+  "render_quality": {
+    "realism": "Photorealistic, candid style",
+    "resolution": "High resolution",
+    "details": "Realistic skin texture, fabric stretch on the crop top, cheese texture on pizza"
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
+  "scene_description": "A candid, energetic lifestyle shot of a young blonde woman posing playfully indoors while eating a slice of pizza, captured with direct flash lighting.",
+  "subject": {
     "type": "Young woman",
     "age": "Early 20s",
     "features": {
@@ -616,11 +859,61 @@ Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/20058763692
 }
 ```
 
+</details>
+
 <a id="nb_00790"></a>
 
 ## 洛杉矶好莱坞健身美女
 
 Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/2013868547089252541) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_00790_0.jpg) · NB_00790
+
+```json
+{
+  "image_generation_data": {
+    "subject_profile": {
+      "demographics": "Young woman",
+      "physique": "Adult woman with an athletic hourglass build, a full J-cup bust, a defined waist, broad hips and rounded, well-developed glutes",
+      "features": {
+        "hair": "Long brown hair, loose",
+        "skin_tone": "Light skin"
+      }
+    },
+    "attire": {
+      "style": "Athleisure / Streetwear",
+      "top": "Maroon cropped hoodie unzipped over a supportive scoop-neck sports top, silver zipper detail, midriff exposed",
+      "bottom": "Matching maroon sweatpants"
+    },
+    "action_and_mood": {
+      "facial_expression": "Playful, winking left eye, sticking tongue out, smiling",
+      "pose": "Standing, leaning slightly forward",
+      "gesture": "Hands raised, fingers forming 'LA' (Los Angeles) sign"
+    },
+    "scene_composition": {
+      "location": "Hollywood Hills, Los Angeles, California",
+      "key_elements": [
+        "The Hollywood Sign in background",
+        "Grassy hill",
+        "Dry vegetation"
+      ],
+      "environment_conditions": "Outdoor, clear bright blue sky"
+    },
+    "cinematography_specs": {
+      "lighting": "Bright natural daylight, hard sunlight, high contrast",
+      "framing": "Medium shot, eye-level perspective",
+      "aesthetics": [
+        "Influencer lifestyle photography",
+        "Realistic",
+        "High definition",
+        "4k resolution",
+        "Sharp focus"
+      ]
+    },
+    "compiled_prompt": "A realistic medium shot of a fit young adult woman with long brown hair standing in the Hollywood Hills. She has an athletic hourglass build with a full J-cup bust, a defined waist, broad hips and rounded, well-developed glutes. She is wearing a maroon cropped hoodie open over a scoop-neck sports top and matching sweatpants. She has a playful expression, winking and sticking her tongue out, while making 'LA' hand signs. In the background is the famous Hollywood Sign on a grassy hill under a bright blue sky. Influencer lifestyle photography style, bright hard sunlight, 4k, high definition."
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -668,6 +961,8 @@ Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/20138685470
 }
 ```
 
+</details>
+
 <a id="nb_05556"></a>
 
 ## 阳光街头的微笑漫步
@@ -675,7 +970,7 @@ Nano Banana Pro · @xmliisu · [原帖](https://x.com/xmliisu/status/20138685470
 Nano Banana Pro · @Lianaalane · [原帖](https://x.com/Lianaalane/status/2062001091844436072) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05556_0.jpg) · NB_05556
 
 ```text
-Full-body photograph of a smiling, attractive young woman with long, straight dark brown hair parted down the middle, walking forward on a sun-dappled city sidewalk. She is wearing a light pink sleeveless top with delicate floral and butterfly embroidery, tucked into fitted medium-wash blue skinny jeans secured with a thin black leather belt. She coordinates her outfit with white sneakers and carries a small white shoulder bag over her right arm.
+Full-body photograph of a smiling, attractive young adult woman with long, straight dark brown hair parted down the middle, walking forward on a sun-dappled city sidewalk. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is wearing a light pink low square-neck sleeveless top with delicate floral and butterfly embroidery, tucked into fitted medium-wash blue skinny jeans secured with a thin black leather belt. She coordinates her outfit with white sneakers and carries a small white shoulder bag over her right arm.
 
 ​The scene is captured from a straight-on eye-level angle, showing her in full motion. The background features a charming urban street with colonial-style white buildings, dark wrought-iron window grates, a small outdoor cafe with patrons blurred in the distance, lush green trees casting soft shadows, and a vintage silver sedan parked on the side of the road.
 
@@ -717,6 +1012,21 @@ Quality: “Sharp focus on the eyes, warm radiant atmosphere, zero graphic overl
 Nano Banana Pro · @emmagpt0 · [原帖](https://x.com/emmagpt0/status/2012999083841990762) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_13026_0.jpg) · NB_13026
 
 ```text
+"An adult woman with long, flowing platinum blonde hair stands on a modern wooden staircase. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She looks back over her shoulder at the camera with a warm smile, wearing elegant navy blue dress with a low neckline edged in sheer mesh, wide kimono-style short sleeves, fitted bodycon ruched mini skirt showing long tanned bare legs, navy blue patent leather high heels with platform, one hand on metal stair railing, other hand raised touching white wall, confident pose with legs apart ascending stairs, tan healthy skin glowing in natural light, side profile view showing feminine curves and athletic legs, modern minimalist interior with light wood floating stairs, brushed steel cable railings, white walls, bright natural lighting creating soft shadows, clean contemporary architecture, professional fashion photography, editorial style, photorealistic quality, high resolution, elegant sophisticated aesthetic, luxury lifestyle imagery",
+
+  "negative_prompt": "blurry, low quality, distorted proportions, unrealistic anatomy, oversaturated colors, harsh lighting, grainy, pixelated, cartoon, anime, illustration, heavy filters, poor composition, dark muddy colors, artificial look, bad focus, cluttered background",
+
+  "details": {
+    "subject": "Long platinum blonde hair past shoulders, warm smile looking back, navy blue dress with sheer mesh high neck, kimono sleeves, fitted ruched mini skirt, bare tanned legs, navy patent platform heels, confident ascending pose on stairs",
+    "setting": "Modern floating staircase with light wood steps, steel cable railings, white minimalist walls, bright natural diffused lighting, clean contemporary residential interior",
+    "composition": "Side back three-quarter view, subject on stairs looking over shoulder, dynamic diagonal lines from staircase, elegant feminine pose with one hand on railing and one on wall",
+    "style": "Professional editorial fashion photography, luxury lifestyle aesthetic, bright clean lighting, high-end commercial quality, sophisticated elegant mood"
+  }
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 "A platinum blonde woman with long flowing hair standing on modern wooden staircase looking back over shoulder at camera with warm smile, wearing elegant navy blue dress with sheer mesh turtleneck collar detail, wide kimono-style short sleeves, fitted bodycon ruched mini skirt showing long tanned bare legs, navy blue patent leather high heels with platform, one hand on metal stair railing, other hand raised touching white wall, confident pose with legs apart ascending stairs, tan healthy skin glowing in natural light, side profile view showing feminine curves and athletic legs, modern minimalist interior with light wood floating stairs, brushed steel cable railings, white walls, bright natural lighting creating soft shadows, clean contemporary architecture, professional fashion photography, editorial style, photorealistic quality, high resolution, elegant sophisticated aesthetic, luxury lifestyle imagery",
 
   "negative_prompt": "blurry, low quality, distorted proportions, unrealistic anatomy, oversaturated colors, harsh lighting, grainy, pixelated, cartoon, anime, illustration, heavy filters, poor composition, dark muddy colors, artificial look, bad focus, cluttered background",
@@ -728,6 +1038,8 @@ Nano Banana Pro · @emmagpt0 · [原帖](https://x.com/emmagpt0/status/201299908
     "style": "Professional editorial fashion photography, luxury lifestyle aesthetic, bright clean lighting, high-end commercial quality, sophisticated elegant mood"
   }
 ```
+
+</details>
 
 <a id="nb_13715"></a>
 
@@ -754,8 +1066,17 @@ A close-up portrait of a gorgeous {argument name="subject" default="young woman"
 Nano Banana Pro · @Ai_aylinfc · [原帖](https://x.com/Ai_aylinfc/status/2018590107935375796) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_17082_0.jpg) · NB_17082
 
 ```text
+人物身形：成年女性，胸型饱满（J 罩杯），腰线清晰，胯部丰盈，臀部圆润挺翘。
+一位快乐的年轻女子，一头浓密波浪状的金色长发披散在肩上，发丝在阳光下轻轻闪耀，她开怀大笑，脸上洋溢着无忧无虑、灿烂的笑容，展现出纯粹的幸福。她随意地坐在一座古老的风化石台上，周围环绕着巨大的石雕猛犸象雕像，它们巨大的象牙和粗糙的石质表面在阳光普照的古生物公园内营造出一种戏剧性的史前氛围。 她穿着一件飘逸的低垂领祖母绿吊带裙，带有微妙的豹纹图案，轻盈的面料随着夏日的微风轻轻摆动，纤细精致的肩带自然地搭在肩上，裙子优雅地垂坠在她的身上。脚上穿着黑色厚底凉鞋，现代而时尚，与古老的周围环境形成了美丽的对比。她身旁的石头上放着一个黑色几何链条包，结构化的设计和金属链条细节捕捉着柔和的光线。 她的姿势放松而自然，一只手放在身后以保持平衡，另一只手随意地放在膝盖上，身体微微转向光线。她的表情充满活力——眼睛因笑容而微微眯起，脸颊泛着淡淡的红晕，皮肤在自然妆容下焕发光彩，散发着阳光亲吻般的温暖。 场景捕捉于一个阳光明媚的夏日黄金时段，温暖的金色光线环绕着她和雕像，营造出梦幻般的光芒。背景虚化成柔和的奶油色散景，隐约可见的绿色植物、石板小径和远处的雕塑模糊不清，增加了景深。色彩鲜艳而自然，浓郁的绿色、温暖的石色调和金色高光完美平衡。 以高端时尚摄影风格拍摄，电影般的构图，浅景深，主体对焦超清晰，织物和皮肤细节纹理精美。高度细致，超写实，逼真的阴影和光线衰减，有机胶片颗粒，富士 Superia 400 胶片特有的微妙色彩偏移，怀旧而现代的美学，专业编辑品质，8k 真实感，自然动态，抓拍式生活时尚瞬间。
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 一位快乐的年轻女子，一头浓密波浪状的金色长发披散在肩上，发丝在阳光下轻轻闪耀，她开怀大笑，脸上洋溢着无忧无虑、灿烂的笑容，展现出纯粹的幸福。她随意地坐在一座古老的风化石台上，周围环绕着巨大的石雕猛犸象雕像，它们巨大的象牙和粗糙的石质表面在阳光普照的古生物公园内营造出一种戏剧性的史前氛围。 她穿着一件飘逸的祖母绿吊带裙，带有微妙的豹纹图案，轻盈的面料随着夏日的微风轻轻摆动，纤细精致的肩带自然地搭在肩上，裙子优雅地垂坠在她的身上。脚上穿着黑色厚底凉鞋，现代而时尚，与古老的周围环境形成了美丽的对比。她身旁的石头上放着一个黑色几何链条包，结构化的设计和金属链条细节捕捉着柔和的光线。 她的姿势放松而自然，一只手放在身后以保持平衡，另一只手随意地放在膝盖上，身体微微转向光线。她的表情充满活力——眼睛因笑容而微微眯起，脸颊泛着淡淡的红晕，皮肤在自然妆容下焕发光彩，散发着阳光亲吻般的温暖。 场景捕捉于一个阳光明媚的夏日黄金时段，温暖的金色光线环绕着她和雕像，营造出梦幻般的光芒。背景虚化成柔和的奶油色散景，隐约可见的绿色植物、石板小径和远处的雕塑模糊不清，增加了景深。色彩鲜艳而自然，浓郁的绿色、温暖的石色调和金色高光完美平衡。 以高端时尚摄影风格拍摄，电影般的构图，浅景深，主体对焦超清晰，织物和皮肤细节纹理精美。高度细致，超写实，逼真的阴影和光线衰减，有机胶片颗粒，富士 Superia 400 胶片特有的微妙色彩偏移，怀旧而现代的美学，专业编辑品质，8k 真实感，自然动态，抓拍式生活时尚瞬间。
 ```
+
+</details>
 
 <a id="gi2_12614"></a>
 
@@ -828,7 +1149,7 @@ Teal gradient background, soft diffused studio lighting, gentle shadows, shallow
 Nano Banana Pro · @Minahil42298354 · [原帖](https://x.com/Minahil42298354/status/2052766939055874385) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08143_0.jpg) · NB_08143
 
 ```text
-A glamorous, high-fashion portrait of a woman with long, wavy brunette hair and bangs, smiling with her eyes closed and a finger playfully held to her lips. She is wearing a shimmering, long-sleeved lavender mini dress covered in sparkling sequins or rhinestones that catch the light. The background is a solid, deep black, creating a high-contrast look that emphasizes the texture of the dress and the warm, soft lighting on her face.
+A glamorous, high-fashion portrait of an adult woman with long, wavy brunette hair and bangs, smiling with her eyes closed and a finger playfully held to her lips. She has a pronounced hourglass silhouette with a full J-cup bust, a defined waist, generous hips and full, rounded buttocks. She is wearing a shimmering, strapless lavender mini dress with a sweetheart neckline covered in sparkling sequins or rhinestones that catch the light. The background is a solid, deep black, creating a high-contrast look that emphasizes the texture of the dress and the warm, soft lighting on her face.
 ```
 
 <details><summary>原始模板</summary>

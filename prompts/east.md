@@ -9,7 +9,7 @@
 - [新中式旗袍美人](#nb_18948) · Nano Banana Pro
 - [奢华汉服光影](#gi2_00581) · GPT Image 2
 - [新中式古风美人](#gi2_11781) · GPT Image 2
-- [红发纱丽优雅坐姿](#nb_00374) · Nano Banana Pro
+- [红发纱丽优雅坐姿](#nb_00374) · Nano Banana Pro · 清凉版
 - [印度美人华丽肖像](#nb_08102) · Nano Banana Pro
 - [光影纱丽绝美肖像](#nb_11983) · Nano Banana Pro
 
@@ -279,7 +279,7 @@ GPT Image 2 · @MrLarus · [原帖](https://x.com/MrLarus/status/205992819649826
 Nano Banana Pro · @Jodie_Noraa · [原帖](https://x.com/Jodie_Noraa/status/2052672803699318819) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_00374_0.jpg) · NB_00374
 
 ```text
-A beautiful young woman with fair skin, striking blue eyes, and long, voluminous wavy red hair cascading down her back and over one shoulder, is seated gracefully on a light-colored tiled floor indoors. She is wearing a traditional saree in vibrant red with blue, yellow, and golden border patterns, draped elegantly around her body with a matching red sleeveless blouse. She has a delicate necklace, colorful bangles on both wrists, and dark nail polish on her fingers and toes. Her pose is relaxed and artistic, with one leg extended and the other bent, one hand resting on her knee and the other supporting her on the floor beside her. She is looking thoughtfully to the side with a serene expression. The background features plain white walls and a tall white cabinet with handles. The lighting is bright and even, creating a clean, modern indoor setting with soft shadows. High detail, realistic photography style.
+A beautiful young adult woman with fair skin, striking blue eyes, and long, voluminous wavy red hair cascading down her back and over one shoulder, is seated gracefully on a light-colored tiled floor indoors. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is wearing a traditional saree in vibrant red with blue, yellow, and golden border patterns, draped elegantly around her body with a matching red sleeveless choli with a low scoop neckline. She has a delicate necklace, colorful bangles on both wrists, and dark nail polish on her fingers and toes. Her pose is relaxed and artistic, with one leg extended and the other bent, one hand resting on her knee and the other supporting her on the floor beside her. She is looking thoughtfully to the side with a serene expression. The background features plain white walls and a tall white cabinet with handles. The lighting is bright and even, creating a clean, modern indoor setting with soft shadows. High detail, realistic photography style.
 ```
 
 <details><summary>原始模板</summary>

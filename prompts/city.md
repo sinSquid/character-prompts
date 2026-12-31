@@ -3,43 +3,43 @@
 [返回分类](../README.md)
 
 - [银发优雅时尚街拍](#gi2_21362) · GPT Image 2
-- [夏日街头摄影](#gi2_04153) · GPT Image 2
+- [夏日街头摄影](#gi2_04153) · GPT Image 2 · 清凉版
 - [时尚街头美颜写真](#gi2_04729) · GPT Image 2
 - [街拍女神斑马线漫步](#gi2_14503) · GPT Image 2
 - [街头时尚肖像](#gi2_20953) · GPT Image 2
-- [黄金时刻牛仔美人](#nb_02399) · Nano Banana Pro
+- [黄金时刻牛仔美人](#nb_02399) · Nano Banana Pro · 清凉版
 - [都市自信时尚街拍](#nb_09651) · Nano Banana Pro
 - [都市时尚女枭雄](#nb_11237) · Nano Banana Pro
 - [黄昏街头的优雅倩影](#nb_16305) · Nano Banana Pro
-- [街头沉静女子肖像](#nb_16675) · Nano Banana Pro
-- [巴西街头时尚肖像](#gi2_02902) · GPT Image 2
+- [街头沉静女子肖像](#nb_16675) · Nano Banana Pro · 清凉版
+- [巴西街头时尚肖像](#gi2_02902) · GPT Image 2 · 清凉版
 - [街头写实肖像](#gi2_04073) · GPT Image 2
-- [牛仔酷女孩时尚大片](#gi2_04718) · GPT Image 2
+- [牛仔酷女孩时尚大片](#gi2_04718) · GPT Image 2 · 清凉版
 - [巴黎喷泉法式穿搭](#gi2_04745) · GPT Image 2
-- [都市黄昏时尚佳人](#gi2_20510) · GPT Image 2
-- [雀斑女孩室内街拍](#nb_02766) · Nano Banana Pro
+- [都市黄昏时尚佳人](#gi2_20510) · GPT Image 2 · 清凉版
+- [雀斑女孩室内街拍](#nb_02766) · Nano Banana Pro · 清凉版
 - [屋顶时尚佳人](#nb_03449) · Nano Banana Pro
-- [黄金时刻的都市肖像](#nb_05784) · Nano Banana Pro
-- [欧洲高端时尚街拍](#nb_06817) · Nano Banana Pro
-- [金属紫街头写真](#nb_06906) · Nano Banana Pro
-- [地铁时尚大片](#nb_06989) · Nano Banana Pro
+- [黄金时刻的都市肖像](#nb_05784) · Nano Banana Pro · 清凉版
+- [欧洲高端时尚街拍](#nb_06817) · Nano Banana Pro · 清凉版
+- [金属紫街头写真](#nb_06906) · Nano Banana Pro · 清凉版
+- [地铁时尚大片](#nb_06989) · Nano Banana Pro · 清凉版
 - [街头女摄影师肖像](#nb_08317) · Nano Banana Pro
-- [粉色都市时尚](#nb_09579) · Nano Banana Pro
-- [红发女孩骑行](#nb_11105) · Nano Banana Pro
-- [晨光地铁站台](#nb_17730) · Nano Banana Pro
+- [粉色都市时尚](#nb_09579) · Nano Banana Pro · 清凉版
+- [红发女孩骑行](#nb_11105) · Nano Banana Pro · 清凉版
+- [晨光地铁站台](#nb_17730) · Nano Banana Pro · 清凉版
 - [秋日巴黎优雅女性](#nb_19145) · Nano Banana Pro
-- [都市女孩时尚街拍](#gi2_04863) · GPT Image 2
+- [都市女孩时尚街拍](#gi2_04863) · GPT Image 2 · 清凉版
 - [蓝幕街头时尚人像](#gi2_13665) · GPT Image 2
-- [红发女子时尚街拍](#nb_01702) · Nano Banana Pro
+- [红发女子时尚街拍](#nb_01702) · Nano Banana Pro · 清凉版
 - [公路时尚大片](#nb_03704) · Nano Banana Pro
 - [街头静止的她](#nb_05534) · Nano Banana Pro
 - [都市时尚女性写真](#nb_06208) · Nano Banana Pro
-- [纹身女郎机车都市](#nb_07236) · Nano Banana Pro
+- [纹身女郎机车都市](#nb_07236) · Nano Banana Pro · 清凉版
 - [都市时尚写真](#nb_07566) · Nano Banana Pro
 - [秋日街头优雅瞬间](#nb_07672) · Nano Banana Pro
 - [巴黎芭蕾时尚写真](#nb_08993) · Nano Banana Pro
-- [地铁站台时尚大片](#nb_11390) · Nano Banana Pro
-- [街头优雅穿搭指南](#nb_14978) · Nano Banana Pro
+- [地铁站台时尚大片](#nb_11390) · Nano Banana Pro · 清凉版
+- [街头优雅穿搭指南](#nb_14978) · Nano Banana Pro · 清凉版
 
 <a id="gi2_21362"></a>
 
@@ -67,7 +67,7 @@ GPT Image 2 · @Taaruk_ · [原帖](https://x.com/Taaruk_/status/206392181476261
 
 ```text
 Candid summer street photography,
-beautiful young woman walking through a tree-lined city street, navy baseball cap, oversized light gray button-up shirt over a white tank top, blue denim jeans, brown leather belt, long wavy dark hair, natural makeup, soft smile, playful wink, peace sign gesture, holding iced coffee, vintage compact camera, relaxed lifestyle aesthetic.
+beautiful young adult woman walking through a tree-lined city street, navy baseball cap, oversized light gray button-up shirt over a white scoop-neck cropped tank top, blue denim jeans, brown leather belt, long wavy dark hair, natural makeup, soft smile, playful wink, peace sign gesture, holding iced coffee, vintage compact camera, relaxed lifestyle aesthetic. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
 
 Shot on instant film / Polaroid style with thick white border frame, bright midday sunlight filtering through trees, dappled shadows on sidewalk, cinematic urban background, shallow depth of field, parked cars, cafés, storefronts, authentic city atmosphere, natural candid moments, effortless fashion, travel diary vibes.
 
@@ -170,7 +170,7 @@ blurry, low quality, low resolution, overexposed, underexposed, distorted face, 
 Nano Banana Pro · @ayzalnooor24521 · [原帖](https://x.com/ayzalnooor24521/status/2053371622283976783) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02399_0.jpg) · NB_02399
 
 ```text
-A hyper-realistic, high-resolution portrait of a beautiful young woman with long, wavy chestnut brown hair styled with a soft middle part and face-framing layers. She has captivating hazel eyes, soft natural makeup, and a serene expression. She is wearing a denim corset top paired with a matching denim jacket draped casually over her shoulders. Accessories include a delicate gold necklace with a cursive "A" pendant, a silver wristwatch, and minimalist gold bangles. The setting is a soft-focus urban street during the golden hour, creating a warm, cinematic bokeh background. Lighting is soft and directional, highlighting the textures of the denim and the shimmer of the jewelry. 8k resolution, photorealistic, shot on 85mm lens, f/1.8, highly detailed skin texture.
+A hyper-realistic, high-resolution portrait of a beautiful young adult woman with long, wavy chestnut brown hair styled with a soft middle part and face-framing layers. She has a pronounced hourglass silhouette with a full J-cup bust, a defined waist, generous hips and full, rounded buttocks. She has captivating hazel eyes, soft natural makeup, and a serene expression. She is wearing a strapless denim corset top with a low sweetheart neckline paired with a matching denim jacket draped casually over her shoulders. Accessories include a delicate gold necklace with a cursive "A" pendant, a silver wristwatch, and minimalist gold bangles. The setting is a soft-focus urban street during the golden hour, creating a warm, cinematic bokeh background. Lighting is soft and directional, highlighting the textures of the denim and the shimmer of the jewelry. 8k resolution, photorealistic, shot on 85mm lens, f/1.8, highly detailed skin texture.
 ```
 
 <details><summary>原始模板</summary>
@@ -288,8 +288,16 @@ Nano Banana Pro · @kashmir_ki_lark · [原帖](https://x.com/kashmir_ki_lark/st
 Nano Banana Pro · @Maercihh · [原帖](https://x.com/Maercihh/status/2010582030669807956) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_16675_0.jpg) · NB_16675
 
 ```json
+{ "scene": "安静的城市人行道上的都市街头肖像", "subject": { "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘", "gender": "女性", "age_range": "20 岁末至 30 岁初", "expression": "中性、内省、沉着自信", "pose": "随意站立，身体略微倚靠砖墙，重心放在一条腿上，手臂放松", "gaze": "直视镜头，从容不迫，低调的存在感" }, "wardrobe": { "outerwear": "黑色皮夹克，带有自然磨损和柔软褶皱", "top": "深炭灰色低方领短款罗纹背心", "bottom": "高腰定制羊毛长裤，柔和的灰色调", "accessories": "小巧的深色皮革斜挎包，极简首饰", "styling_notes": "不费力、实用、有生活气息的时尚，没有过度追逐潮流" }, "hair_and_makeup": { "hair": "自然中长发，蓬松微乱，略带风吹痕迹，无造型产品光泽", "makeup": "极少或无妆，可见自然肤质，眼下有细微阴影，真实毛孔可见" }, "environment": { "location": "狭窄的城市街道，有砖墙和店面", "background": "远处自行车和行人柔和虚化", "era_feel": "永恒的当代感，日常写实主义" }, "lighting": { "type": "自然阴天日光", "direction": "柔和正面光，带有轻微侧面衰减", "contrast": "低至中等对比度", "notes": "无刺眼高光，无戏剧性轮廓光" }, "camera": { "lens": "50mm 全画幅效果", "framing": "全身肖像，平视视角", "depth_of_field": "适度浅景深，主体与背景微妙分离", "movement": "静态，纪录片般的静止" }, "color_and_texture": { "color_palette": "柔和的大地色系，柔和的灰色，自然肤色", "texture": "可见织物纹理、砖墙纹理、轻微胶片颗粒", "grading": "中性，略冷色调，电影感，无青橙色调" }, "aesthetic_constraints": [ "无塑料感皮肤", "无美颜修饰", "无电影化夸张", "无时尚杂志摆拍", "无人工光泽", "避免 AI 对称" ], "overall_vibe": "沉静自信，观察性，扎实的写实主义，现代街头肖像" }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "scene": "安静的城市人行道上的都市街头肖像", "subject": { "gender": "女性", "age_range": "20 岁末至 30 岁初", "expression": "中性、内省、沉着自信", "pose": "随意站立，身体略微倚靠砖墙，重心放在一条腿上，手臂放松", "gaze": "直视镜头，从容不迫，低调的存在感" }, "wardrobe": { "outerwear": "黑色皮夹克，带有自然磨损和柔软褶皱", "top": "深炭灰色罗纹背心", "bottom": "高腰定制羊毛长裤，柔和的灰色调", "accessories": "小巧的深色皮革斜挎包，极简首饰", "styling_notes": "不费力、实用、有生活气息的时尚，没有过度追逐潮流" }, "hair_and_makeup": { "hair": "自然中长发，蓬松微乱，略带风吹痕迹，无造型产品光泽", "makeup": "极少或无妆，可见自然肤质，眼下有细微阴影，真实毛孔可见" }, "environment": { "location": "狭窄的城市街道，有砖墙和店面", "background": "远处自行车和行人柔和虚化", "era_feel": "永恒的当代感，日常写实主义" }, "lighting": { "type": "自然阴天日光", "direction": "柔和正面光，带有轻微侧面衰减", "contrast": "低至中等对比度", "notes": "无刺眼高光，无戏剧性轮廓光" }, "camera": { "lens": "50mm 全画幅效果", "framing": "全身肖像，平视视角", "depth_of_field": "适度浅景深，主体与背景微妙分离", "movement": "静态，纪录片般的静止" }, "color_and_texture": { "color_palette": "柔和的大地色系，柔和的灰色，自然肤色", "texture": "可见织物纹理、砖墙纹理、轻微胶片颗粒", "grading": "中性，略冷色调，电影感，无青橙色调" }, "aesthetic_constraints": [ "无塑料感皮肤", "无美颜修饰", "无电影化夸张", "无时尚杂志摆拍", "无人工光泽", "避免 AI 对称" ], "overall_vibe": "沉静自信，观察性，扎实的写实主义，现代街头肖像" }
 ```
+
+</details>
 
 <a id="gi2_02902"></a>
 
@@ -298,7 +306,7 @@ Nano Banana Pro · @Maercihh · [原帖](https://x.com/Maercihh/status/201058203
 GPT Image 2 · @Sairah_0 · [原帖](https://x.com/Sairah_0/status/2067552397690630633) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_02902_0.jpg) · GI2_02902
 
 ```text
-Ultra-realistic street portrait of a young woman with shoulder-length wavy copper-red hair, wearing a bright yellow Brazil national football jersey with green trim, tucked into light blue high-waisted jeans with a brown leather belt. She stands casually with hands in pockets, looking confidently to the side with a soft smile. Background covered in vibrant vintage Brazilian football posters, graffiti, World Cup artwork, soccer ball graphics, and bold green-yellow-blue typography. Warm golden-hour lighting, rich colors, detailed skin texture, shallow depth of field, travel photography style, editorial fashion portrait, ultra-sharp focus, natural candid pose, vibrant Brazilian culture aesthetic, 35mm lens, photorealistic, high detail, cinematic color grading, 8K resolution.
+Ultra-realistic street portrait of a young adult woman with shoulder-length wavy copper-red hair, wearing a cropped, sleeveless bright yellow Brazil national football jersey with green trim, tucked into light blue high-waisted jeans with a brown leather belt. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She stands casually with hands in pockets, looking confidently to the side with a soft smile. Background covered in vibrant vintage Brazilian football posters, graffiti, World Cup artwork, soccer ball graphics, and bold green-yellow-blue typography. Warm golden-hour lighting, rich colors, detailed skin texture, shallow depth of field, travel photography style, editorial fashion portrait, ultra-sharp focus, natural candid pose, vibrant Brazilian culture aesthetic, 35mm lens, photorealistic, high detail, cinematic color grading, 8K resolution.
 ```
 
 <details><summary>原始模板</summary>
@@ -334,7 +342,7 @@ Ultra-realistic candid street portrait of a {argument name="subject" default="be
 GPT Image 2 · @linaa_ai · [原帖](https://x.com/linaa_ai/status/2069645040599916610) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_04718_0.jpg) · GI2_04718
 
 ```text
-Full-length vertical fashion portrait of a confident young woman seated on a simple stool against a deep blue studio backdrop, casual urban editorial vibe. She wears a distressed denim cap, long wavy ash-brown hair cascading over a slightly oversized denim jacket layered over a black cropped tee, high-waisted faded jeans with a large ripped knee, and classic black sneakers with white stripes. Accessories: delicate gold clover pendant, small hoop earrings, thin bracelet, a smartwatch, and a few rings. Relaxed pose with one leg propped, elbow resting on knee, hand tipping the cap, direct engaging gaze, slightly parted lips. Soft, even studio lighting with gentle shadows for dimensionality, shallow depth of field to keep her face and outfit razor-sharp while subtly blurring the background, natural skin tones, high-resolution crisp detail, moody yet approachable color grading, photorealistic, editorial fashion photography aesthetic.
+Full-length vertical fashion portrait of a confident young adult woman seated on a simple stool against a deep blue studio backdrop, casual urban editorial vibe. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She wears a distressed denim cap, long wavy ash-brown hair cascading over a slightly oversized denim jacket layered over a black scoop-neck cropped tee, high-waisted faded jeans with a large ripped knee, and classic black sneakers with white stripes. Accessories: delicate gold clover pendant, small hoop earrings, thin bracelet, a smartwatch, and a few rings. Relaxed pose with one leg propped, elbow resting on knee, hand tipping the cap, direct engaging gaze, slightly parted lips. Soft, even studio lighting with gentle shadows for dimensionality, shallow depth of field to keep her face and outfit razor-sharp while subtly blurring the background, natural skin tones, high-resolution crisp detail, moody yet approachable color grading, photorealistic, editorial fashion photography aesthetic.
 ```
 
 <details><summary>原始模板</summary>
@@ -370,7 +378,7 @@ Elegant {argument name="location" default="European street-style"} portrait of a
 GPT Image 2 · @noorlewisx · [原帖](https://x.com/noorlewisx/status/2087034955314712845) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/4/GI2_20510_0.jpg) · GI2_20510
 
 ```text
-A beautiful young adult woman with long wavy black hair and expressive brown eyes, wearing an elegant black outfit, standing in a luxurious modern city at golden hour. Soft cinematic lighting on her face, natural skin texture, subtle wind moving her hair, confident and graceful expression, realistic facial features, shallow depth of field, premium fashion photography, ultra-detailed, photorealistic, 85mm lens, cinematic color grading, 8K quality.
+A beautiful young adult woman with long wavy black hair and expressive brown eyes, wearing an elegant black off-shoulder fitted midi dress with a side slit, standing in a luxurious modern city at golden hour. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. Soft cinematic lighting on her face, natural skin texture, subtle wind moving her hair, confident and graceful expression, realistic facial features, shallow depth of field, premium fashion photography, ultra-detailed, photorealistic, 85mm lens, cinematic color grading, 8K quality.
 ```
 
 <details><summary>原始模板</summary>
@@ -388,7 +396,7 @@ A beautiful young adult woman with {argument name="hair" default="long wavy blac
 Nano Banana Pro · @KeorUnreal · [原帖](https://x.com/KeorUnreal/status/2058841236547547593) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_02766_0.jpg) · NB_02766
 
 ```text
-A young woman with long voluminous wavy black hair and fair skin covered in numerous freckles stands in a room with wooden flooring and beige walls with chains, posing for a photo while looking back over her shoulder toward the camera with a neutral expression. She has striking light blue-green eyes and small stud earrings. She wears a short-sleeved raglan-style crop top that is pink on the sleeves and collar with a yellow body, exposing her midriff, paired with bright white tight-fitting shorts. Her body is turned to show her side and back profile. In the large mirror to her left, her reflection clearly shows the back view of her outfit and long red hair. The setting includes a white door in the background with the written 'Keor' on it, and the lighting is soft indoor illumination. The overall style is a realistic casual photograph.
+A young adult woman with long voluminous wavy black hair and fair skin covered in numerous freckles stands in a room with wooden flooring and beige walls with chains, posing for a photo while looking back over her shoulder toward the camera with a neutral expression. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has striking light blue-green eyes and small stud earrings. She wears a short-sleeved raglan-style crop top with a wide scoop neck that is pink on the sleeves and collar with a yellow body, exposing her midriff, paired with bright white tight-fitting shorts. Her body is turned to show her side and back profile. In the large mirror to her left, her reflection clearly shows the back view of her outfit and long red hair. The setting includes a white door in the background with the written 'Keor' on it, and the lighting is soft indoor illumination. The overall style is a realistic casual photograph.
 ```
 
 <details><summary>原始模板</summary>
@@ -424,14 +432,63 @@ A beautiful young {argument name="subject" default="South Asian woman"} standing
 Nano Banana Pro · @ChillaiKalan__ · [原帖](https://x.com/ChillaiKalan__/status/2022894363135877237) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_05784_0.jpg) · NB_05784
 
 ```text
+Photorealistic portrait of a stylish young adult woman sitting at an outdoor European café during golden hour. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has short wavy platinum-blonde hair with soft texture and natural volume. She is wearing sleek black rectangular sunglasses and a loose white linen shirt unbuttoned to a low V and tied at the waist with rolled sleeves. One hand is gently touching the side of her sunglasses. Natural skin texture with visible pores and slight imperfections, soft neutral makeup, defined brows, natural lips. Warm sunset light casting a soft golden glow on her face, cinematic lighting, shallow depth of field, creamy background bokeh with blurred city street and café chairs. Elegant urban atmosphere, candid fashion photography, 85mm lens, f/1.8, high detail, realistic tones, professional editorial style.
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 Photorealistic portrait of a stylish young woman sitting at an outdoor European café during golden hour. She has short wavy platinum-blonde hair with soft texture and natural volume. She is wearing sleek black rectangular sunglasses and a loose white linen button-up shirt with rolled sleeves. One hand is gently touching the side of her sunglasses. Natural skin texture with visible pores and slight imperfections, soft neutral makeup, defined brows, natural lips. Warm sunset light casting a soft golden glow on her face, cinematic lighting, shallow depth of field, creamy background bokeh with blurred city street and café chairs. Elegant urban atmosphere, candid fashion photography, 85mm lens, f/1.8, high detail, realistic tones, professional editorial style.
 ```
+
+</details>
 
 <a id="nb_06817"></a>
 
 ## 欧洲高端时尚街拍
 
 Nano Banana Pro · @mehvishs25 · [原帖](https://x.com/mehvishs25/status/2031745045049798748) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06817_0.jpg) · NB_06817
+
+```json
+{
+  "scene": "high-fashion street portrait in a European city",
+  "subject": {
+    "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+    "type": "woman",
+    "age": "mid 20s",
+    "pose": "standing confidently on a cobblestone street with her body slightly angled, one hand resting lightly on her waist while the other holds a small handbag",
+    "expression": "calm, confident expression with a soft natural smile, looking slightly past the camera like a candid fashion editorial moment"
+  },
+  "outfit": {
+    "top": "elegant sleeveless silk blouse in deep burgundy with a draped low neckline",
+    "bottom": "high-waisted tailored beige trousers with a clean straight fit",
+    "layer": "light camel trench coat worn open, gently flowing with movement",
+    "footwear": "classic leather ankle boots in dark brown",
+    "accessories": "minimal gold jewelry and a small structured handbag"
+  },
+  "environment": {
+    "background": "charming European street with historic buildings, stone facades, café terraces, and soft architectural details",
+    "ground": "old cobblestone pavement with subtle reflections of daylight",
+    "setting": "outdoor fashion editorial shot in a quiet European city street"
+  },
+  "lighting": {
+    "type": "natural daylight",
+    "style": "soft diffused sunlight with gentle shadows, creating a natural cinematic street-fashion look"
+  },
+  "camera": {
+    "framing": "full-body street fashion shot",
+    "angle": "slightly low angle to emphasize confidence and presence",
+    "lens": "85mm portrait lens"
+  },
+  "style": {
+    "aesthetic": "luxury street fashion editorial",
+    "mood": "confident, elegant, modern",
+    "details": "realistic skin texture, natural hair movement, cinematic depth of field, sharp clothing detail, subtle film grain"
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -471,11 +528,45 @@ Nano Banana Pro · @mehvishs25 · [原帖](https://x.com/mehvishs25/status/20317
 }
 ```
 
+</details>
+
 <a id="nb_06906"></a>
 
 ## 金属紫街头写真
 
 Nano Banana Pro · @NameIsSudee · [原帖](https://x.com/NameIsSudee/status/2010023621851582818) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06906_0.jpg) · NB_06906
+
+```json
+{
+  "prompt_configuration": {
+    "subject": {
+      "figure": "Adult woman with a pronounced hourglass silhouette, a full J-cup bust, a defined waist, generous hips and full, rounded buttocks",
+      "demographics": "Young woman, early 20s",
+      "appearance": "Platinum blonde to silver long hair worn down, fair skin, dark eyes, soft natural smile, attractive features",
+      "pose": "Standing relaxed, one hand gently raised, facing camera, direct eye contact"
+    },
+    "apparel": {
+      "outfit_type": "Two-piece matching set",
+      "material": "Metallic, high-gloss, shiny purple fabric (lamé or spandex blend)",
+      "top": "Cropped top with off-shoulder puff sleeves, low sweetheart neckline, and a front tie-knot",
+      "bottom": "Ruched mini skirt in matching metallic purple",
+      "accessories": "Long pink manicured nails, minimal jewelry"
+    },
+    "environment": {
+      "location": "Outdoors",
+      "background": "Textured red brick wall",
+      "context": "Casual street fashion photoshoot"
+    },
+    "technical_details": {
+      "lighting": "Bright natural sunlight (golden hour), casting side shadows against the brick wall",
+      "camera": "Medium shot, eye-level, sharp focus",
+      "style": "Photorealistic, 8k resolution, influencer aesthetic, high definition, vibrant colors"
+    }
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -506,6 +597,8 @@ Nano Banana Pro · @NameIsSudee · [原帖](https://x.com/NameIsSudee/status/201
 }
 ```
 
+</details>
+
 <a id="nb_06989"></a>
 
 ## 地铁时尚大片
@@ -513,13 +606,13 @@ Nano Banana Pro · @NameIsSudee · [原帖](https://x.com/NameIsSudee/status/201
 Nano Banana Pro · @SimplyAnnisa · [原帖](https://x.com/SimplyAnnisa/status/2065838904062754910) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06989_0.jpg) · NB_06989
 
 ```text
-Ultra-cinematic full-body fashion portrait of a young elegant woman sitting gracefully on the upper section of an underground subway staircase. Her body leans naturally against the stairs, with both arms extended and resting elegantly on the stairs behind and beside her, creating a relaxed yet confident pose. She turns her head towards the camera with a captivating, confident, and soft gaze.
+Ultra-cinematic full-body fashion portrait of an elegant young adult woman sitting gracefully on the upper section of an underground subway staircase. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. Her body leans naturally against the stairs, with both arms extended and resting elegantly on the stairs behind and beside her, creating a relaxed yet confident pose. She turns her head towards the camera with a captivating, confident, and soft gaze.
 
 Camera angle: dramatic low-angle shot from the lower steps, positioned below eye level, looking upward towards the subject. Woman-on-top perspective, emphasizing presence, confidence, elegance, and elongated legs. Strong visual hierarchy with the subject dominating the composition.
 
 She has a short, sleek, thick mocha-brown bob haircut styled with soft luxurious waves that elegantly frame her face.
 
-Outfit: modern smart-casual quiet luxury fashion. A fitted cream tank top paired with high-waisted charcoal palazzo trousers featuring black suspenders. Black pointed-toe heels, amber-tinted glasses, and refined minimalist accessories. Sophisticated, chic, timeless, and effortlessly elegant.
+Outfit: modern smart-casual quiet luxury fashion. A fitted cream tank top with a low square neckline and slim straps paired with high-waisted charcoal palazzo trousers featuring black suspenders. Black pointed-toe heels, amber-tinted glasses, and refined minimalist accessories. Sophisticated, chic, timeless, and effortlessly elegant.
 
 Environment: contemporary underground subway station staircase. Commuters moving up and down the stairs around her, rendered as soft motion blur and creamy bokeh, creating a sense of urban energy while keeping the woman as the focal point.
 
@@ -579,6 +672,80 @@ A cinematic black-and-white street portrait of a young woman photographer standi
 ## 粉色都市时尚
 
 Nano Banana Pro · @Zainabfat2728 · [原帖](https://x.com/Zainabfat2728/status/2027170589157589142) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_09579_0.jpg) · NB_09579
+
+```json
+{
+  "id": "pink_chic_urban_look_001",
+  "title": "Elegant Pink Urban Glow",
+  "category": "Fashion Portrait Photography",
+  "theme": "Modern Street Style",
+  "style": "Casual Glam with Soft Feminine Touch",
+  "mood": "Confident, Classy, and Effortlessly Stylish",
+  "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+  "expression": "Soft smile with a poised and self-assured attitude",
+  "pose": "Standing beside a car with a relaxed yet confident posture",
+  "outfit": {
+    "inner_top": {
+      "type": "Cropped scoop-neck tank top",
+      "color": "Light Pink",
+      "fabric": "Soft Cotton Blend",
+      "fit": "Body-fitted"
+    },
+    "outerwear": {
+      "type": "Knitted Cardigan",
+      "color": "Pink with White Patterns",
+      "details": "Red buttons and textured knit design",
+      "style": "Cropped casual cardigan worn open"
+    },
+    "bottom": {
+      "type": "High-Waisted Trousers",
+      "color": "Dark Brown",
+      "fit": "Tailored fit"
+    }
+  },
+  "accessories": {
+    "sunglasses": {
+      "type": "Oversized Gradient Sunglasses",
+      "frame_color": "Dark Brown",
+      "lens_style": "Gradient tinted"
+    },
+    "earrings": {
+      "type": "Round Stud Earrings",
+      "material": "Gold"
+    },
+    "bracelet": {
+      "type": "Beaded Bracelet",
+      "color": "Pink"
+    },
+    "handbag": {
+      "type": "Structured Handbag",
+      "color": "Brown"
+    },
+    "phone": {
+      "type": "Smartphone",
+      "color": "Orange"
+    }
+  },
+  "hair": {
+    "color": "Dark Brown",
+    "style": "Long, wavy, side-parted",
+    "texture": "Soft and voluminous"
+  },
+  "makeup": {
+    "look": "Natural glam",
+    "lip_color": "Soft pink",
+    "finish": "Smooth and radiant"
+  },
+  "location": {
+    "environment": "Outdoor urban area",
+    "background": "Car and blurred city surroundings",
+    "lighting": "Natural daylight with soft shadows"
+  },
+  "overall_vibe": "A fashionable urban woman showcasing confidence and elegance in a soft pink street-style look."
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -651,11 +818,65 @@ Nano Banana Pro · @Zainabfat2728 · [原帖](https://x.com/Zainabfat2728/status
 }
 ```
 
+</details>
+
 <a id="nb_11105"></a>
 
 ## 红发女孩骑行
 
 Nano Banana Pro · @Zainabfat2728 · [原帖](https://x.com/Zainabfat2728/status/2027640948025336011) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_11105_0.jpg) · NB_11105
+
+```json
+{
+  "id": "img_78421",
+  "title": "Scarlet Street Serenity",
+  "category": "Outdoor Lifestyle Photography",
+  "description": "A young red-haired woman with light freckles confidently riding a bright yellow bicycle along a quiet suburban street. She is wearing a red sleeveless one-piece outfit with a scooped neckline and shorts-length legs that contrasts beautifully with the greenery around her. Her hair is tied back casually, and she looks directly at the camera with a calm yet strong expression. The peaceful residential background includes a light-colored house, trimmed bushes, trees, a stone boundary wall, and a smooth paved road, creating a fresh and natural atmosphere.",
+  "subject_details": {
+    "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+    "gender": "Female",
+    "hair_color": "Red",
+    "hair_style": "Tied back",
+    "skin_tone": "Fair with freckles",
+    "expression": "Calm and confident",
+    "pose": "Sitting upright on bicycle, hands on handlebars, facing forward"
+  },
+  "outfit_details": {
+    "type": "Sleeveless one-piece outfit",
+    "color": "Red",
+    "style": "Simple, fitted, minimalistic"
+  },
+  "activity": {
+    "action": "Cycling",
+    "environment": "Residential suburban street",
+    "time_of_day": "Daytime"
+  },
+  "background_elements": [
+    "Single-story residential house",
+    "Green bushes",
+    "Tall trees",
+    "Stone wall boundary",
+    "Concrete pavement",
+    "Asphalt road"
+  ],
+  "objects": [
+    {
+      "item": "Bicycle",
+      "color": "Yellow",
+      "type": "Classic city bike"
+    }
+  ],
+  "color_palette": {
+    "primary_colors": ["Red", "Yellow"],
+    "secondary_colors": ["Green", "Blue", "Gray", "White"]
+  },
+  "mood": ["Peaceful", "Confident", "Natural", "Fresh"],
+  "lighting": "Natural daylight",
+  "composition": "Centered subject, symmetrical framing, eye-level perspective"
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -706,11 +927,64 @@ Nano Banana Pro · @Zainabfat2728 · [原帖](https://x.com/Zainabfat2728/status
 }
 ```
 
+</details>
+
 <a id="nb_17730"></a>
 
 ## 晨光地铁站台
 
 Nano Banana Pro · @aytacaltintepe · [原帖](https://x.com/aytacaltintepe/status/2028349546137334091) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_17730_0.jpeg) · NB_17730
+
+```text
+Ultra high resolution vertical composition (9:16).
+Full body in frame.
+Early morning subway platform scene.
+Soft natural daylight filtering from one side.
+
+A beautiful Korean woman in her early 20s standing on a metro platform. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
+Long straight black hair, natural shine.
+She is wearing:
+
+Light gray tailored coat (open)
+White fitted camisole with a draped neckline
+
+High-waisted straight-leg trousers
+
+Clean minimalist sneakers
+
+Crossbody leather bag
+
+Pose:
+She is slightly shifting her weight to one leg.
+One hand holding the strap of her bag.
+Other hand relaxed by her side.
+Body posture natural and realistic.
+
+Environment:
+Modern subway platform.
+Blurred train lights in the distance.
+Cool gray concrete textures.
+Subtle morning mist in the air.
+
+Lighting:
+Soft diffused morning light.
+Cool tones overall.
+Natural shadows under feet.
+No dramatic neon or heavy contrast.
+
+Makeup:
+Very natural Korean everyday makeup.
+Fresh skin glow, soft lips.
+Expression:
+Calm, thoughtful, slightly focused look — as if waiting for the train.
+Mood:
+Quiet city morning realism.
+Lifestyle photography style.
+Premium but believable.
+Sharp focus, realistic fabric folds, natural body proportions.
+```
+
+<details><summary>原始提示词</summary>
 
 ```text
 Ultra high resolution vertical composition (9:16).
@@ -761,6 +1035,8 @@ Premium but believable.
 Sharp focus, realistic fabric folds, natural body proportions.
 ```
 
+</details>
+
 <a id="nb_19145"></a>
 
 ## 秋日巴黎优雅女性
@@ -778,7 +1054,7 @@ Nano Banana Pro · @Vishnudxe · [原帖](https://x.com/Vishnudxe/status/2013906
 GPT Image 2 · @linaa_ai · [原帖](https://x.com/linaa_ai/status/2068994709863981399) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_04863_0.jpg) · GI2_04863
 
 ```text
-Full-body fashion portrait of a young woman in a sunlit urban plaza during golden hour, casual-chic outfit: beige ribbed short-sleeve polo sweater with subtle V-neck and cropped hem, high-waisted cream wide-leg jeans with visible button and pockets, white chunky sneakers, canvas tote bag with bold black graphic print, beige baseball cap, long wavy dark brown hair, minimal jewelry (watch and bracelet) and optional sunglasses, holding an iced coffee as a prop; relaxed confident poses — hands in pockets, walking, seated on steps, three-quarter front and back views, gentle natural smile and candid gaze. Warm directional soft sunlight creating long soft shadows and flattering highlights, shallow depth of field with gentle bokeh, high-resolution photorealistic rendering, neutral beige/cream/white color palette, emphasis on knit and denim textures, modern concrete steps, metal railing and greenery in the background, clean editorial lifestyle aesthetic, cinematic film tones, soft contrast and natural skin tones, crisp detail, authentic street-style mood.
+Full-body fashion portrait of a young adult woman in a sunlit urban plaza during golden hour, casual-chic outfit: beige ribbed short-sleeve polo sweater with deep V-neck and cropped hem, high-waisted cream wide-leg jeans with visible button and pockets, white chunky sneakers, canvas tote bag with bold black graphic print, beige baseball cap, long wavy dark brown hair, minimal jewelry (watch and bracelet) and optional sunglasses, holding an iced coffee as a prop; relaxed confident poses — hands in pockets, walking, seated on steps, three-quarter front and back views, gentle natural smile and candid gaze. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. Warm directional soft sunlight creating long soft shadows and flattering highlights, shallow depth of field with gentle bokeh, high-resolution photorealistic rendering, neutral beige/cream/white color palette, emphasis on knit and denim textures, modern concrete steps, metal railing and greenery in the background, clean editorial lifestyle aesthetic, cinematic film tones, soft contrast and natural skin tones, crisp detail, authentic street-style mood.
 ```
 
 <details><summary>原始模板</summary>
@@ -806,7 +1082,7 @@ GPT Image 2 · @jzaib4269 · [原帖](https://x.com/jzaib4269/status/20652557331
 Nano Banana Pro · @Jodie_Noraa · [原帖](https://x.com/Jodie_Noraa/status/2053038406784131425) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_01702_0.jpg) · NB_01702
 
 ```text
-A young woman with fair skin, striking blue eyes, and long wavy vibrant red hair stands confidently in an indoor setting, with a pair of dark sunglasses resting on top of her head. She has a gentle smile and is looking directly at the viewer. She wears a loose-fitting, crinkled brown long-sleeve button-up shirt with rolled sleeves, tucked slightly into matching brown wide-leg trousers, creating a coordinated casual outfit. A delicate gold necklace with a small circular pendant adorns her neck. Her right hand holds a black smartphone while her left hand carries a large dark patterned handbag. She has white manicured nails, a thin ring on one finger, a gold bracelet on her wrist, and a visible intricate tattoo on her left forearm. The background features a large window with natural light coming through, a potted green plant, striped architectural elements, and dark framing, suggesting a modern interior space near an entrance. The overall style is realistic photography with soft natural lighting.
+A young adult woman with fair skin, striking blue eyes, and long wavy vibrant red hair stands confidently in an indoor setting, with a pair of dark sunglasses resting on top of her head. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has a gentle smile and is looking directly at the viewer. She wears a lightweight, crinkled brown button-up shirt open to a low V with rolled sleeves, tucked slightly into matching brown wide-leg trousers, creating a coordinated casual outfit. A delicate gold necklace with a small circular pendant adorns her neck. Her right hand holds a black smartphone while her left hand carries a large dark patterned handbag. She has white manicured nails, a thin ring on one finger, a gold bracelet on her wrist, and a visible intricate tattoo on her left forearm. The background features a large window with natural light coming through, a potted green plant, striped architectural elements, and dark framing, suggesting a modern interior space near an entrance. The overall style is realistic photography with soft natural lighting.
 ```
 
 <details><summary>原始模板</summary>
@@ -879,6 +1155,21 @@ Nano Banana Pro · @NattyWindstorm · [原帖](https://x.com/NattyWindstorm/stat
 
 ```json
 {
+  "prompt": "A stylish tattooed blonde adult woman sitting sideways on a red motorcycle in a sunny urban street. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is wearing a striped sweetheart-cut bandeau top and yellow shorts, with detailed floral tattoos covering her arms and legs. Her hair is tied in a messy high ponytail, and she is posing confidently while looking at the camera. The motorcycle rider in front of her is wearing a black helmet and black outfit, checking a phone. Background features European-style apartment buildings, parked cars, and warm golden hour lighting. Street photography, realistic, high detail, cinematic lighting, 85mm lens, shallow depth of field.",
+  "negative_prompt": "blurry, low resolution, distorted anatomy, extra limbs, poorly drawn hands, overexposed, underexposed, watermark, text",
+  "settings": {
+    "resolution": "1024x1024",
+    "style": "photorealistic",
+    "lighting": "golden hour",
+    "camera": "DSLR, 85mm lens"
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
   "prompt": "A stylish tattooed blonde woman sitting sideways on a red motorcycle in a sunny urban street. She is wearing a striped tube top and yellow shorts, with detailed floral tattoos covering her arms and legs. Her hair is tied in a messy high ponytail, and she is posing confidently while looking at the camera. The motorcycle rider in front of her is wearing a black helmet and black outfit, checking a phone. Background features European-style apartment buildings, parked cars, and warm golden hour lighting. Street photography, realistic, high detail, cinematic lighting, 85mm lens, shallow depth of field.",
   "negative_prompt": "blurry, low resolution, distorted anatomy, extra limbs, poorly drawn hands, overexposed, underexposed, watermark, text",
   "settings": {
@@ -889,6 +1180,8 @@ Nano Banana Pro · @NattyWindstorm · [原帖](https://x.com/NattyWindstorm/stat
   }
 }
 ```
+
+</details>
 
 <a id="nb_07566"></a>
 
@@ -993,8 +1286,17 @@ Ultra-realistic editorial portrait of a {argument name="subject" default="young 
 Nano Banana Pro · @Laz252 · [原帖](https://x.com/Laz252/status/2007545096036855869) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_11390_0.jpg) · NB_11390
 
 ```text
+Figure: a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
+photorealistic professional fashion photograph masterpiece, elegant young adult woman seated at small metal cafe table on urban subway platform, wearing black tweed boucle jacket with gold buttons, low-cut black camisole and a midi skirt with a thigh slit, multi-strand pearl necklace, silver pointed high heels, legs crossed hands in lap neutral serene expression sleek low bun hair, black Gucci leather drawstring bucket bag with gold chain and logo on table next to white espresso cup and saucer, blurred high-speed metro train passing in background with motion blur, cool diffused natural daylight even soft lighting specular highlights on metals and pearls, surreal luxurious contrast in public transit setting, centered composition medium shot eye-level, shallow depth of field sharp focus on subject, high detail 8K UHD, editorial vogue style, trending on artstation –ar 2:3 –stylize 500 –v 6
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 photorealistic professional fashion photograph masterpiece, elegant young woman seated at small metal cafe table on urban subway platform, wearing black tweed boucle jacket with gold buttons, black top and long midi skirt, multi-strand pearl necklace, silver pointed high heels, legs crossed hands in lap neutral serene expression sleek low bun hair, black Gucci leather drawstring bucket bag with gold chain and logo on table next to white espresso cup and saucer, blurred high-speed metro train passing in background with motion blur, cool diffused natural daylight even soft lighting specular highlights on metals and pearls, surreal luxurious contrast in public transit setting, centered composition medium shot eye-level, shallow depth of field sharp focus on subject, high detail 8K UHD, editorial vogue style, trending on artstation –ar 2:3 –stylize 500 –v 6
 ```
+
+</details>
 
 <a id="nb_14978"></a>
 
@@ -1003,5 +1305,13 @@ photorealistic professional fashion photograph masterpiece, elegant young woman 
 Nano Banana Pro · @SimplyAnnisa · [原帖](https://x.com/SimplyAnnisa/status/2016732563021451504) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_14978_0.jpg) · NB_14978
 
 ```json
+{ "scene_type": "户外都市街头肖像", "composition": { "framing": "垂直肖像构图", "shot_type": "中景，从头部到大腿中部", "camera_angle": "平视", "subject_position": "居中，略微偏右", "leading_lines": "人行道和建筑立面营造线性深度", "depth_of_field": "适中景深，背景细节柔和但不模糊", "balance": "主体与左侧的建筑体量和右侧的绿植形成平衡" }, "subject": { "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘", "gender_presentation": "女性化呈现", "pose": "放松站姿，一只手插在口袋里，另一只手臂自然下垂", "expression": "中性至自信，略带微笑", "gaze": "直视镜头", "hair": { "style": "长而蓬松的波浪卷发", "part": "侧分", "color": "深棕色，带暖色调", "texture": "柔软，丰盈" }, "accessories": [ "圆形金属框墨镜，深色镜片", "小耳圈", "金属表带腕表", "棕色皮质单肩包" ] }, "clothing": { "top": { "type": "细肩带低方领修身短背心", "color": "暖米色", "pattern": "细横向白色条纹", "fit": "修身" }, "bottom": { "type": "宽松长裤", "color": "米白 / 奶油色", "fabric_appearance": "结构感棉麻混纺" }, "belt": { "color": "浅棕色", "buckle": "金色简约搭扣" } }, "environment": { "location_type": "历史悠久的城市街道", "architecture": { "style": "古典或殖民时期石材立面", "features": "拱形窗户，华丽石雕细节，阳台" }, "natural_elements": "人行道两旁的树木和灌木", "ground": "混凝土人行道及相邻的景观土壤区域", "background_activity": "部分可见的停放车辆，宁静的街道氛围" }, "lighting": { "source": "自然阳光", "time_of_day": "上午晚些时候或下午", "quality": "柔和定向光", "shadows": "树木和建筑物投下的柔和阴影", "skin_tone_rendering": "温暖均匀" }, "color_palette": { "dominant_colors": ["米色", "奶油色", "棕色", "石灰色", "绿色"], "overall_tone": "温暖，自然，生活方式美学", "contrast": "主体与背景之间对比适中" }, "camera_characteristics": { "lens_look": "标准至短焦远摄视角", "distortion": "最小畸变", "sharpness": "主体对焦清晰，纹理细节分明", "noise": "低噪点，画面干净" }, "artistic_style": { "genre": "时尚生活摄影", "mood": "休闲优雅，自信，放松", "styling_influence": "现代简约与经典元素结合", "social_media_aesthetic": "Instagram 风格街头时尚肖像" }, "post_processing": { "color_grading": "暖色调，自然饱和度", "contrast_adjustment": "略微增强", "retouching": "最小化，保留自然皮肤纹理", "overall_finish": "干净精致" }, "typography": { "present": false } }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "scene_type": "户外都市街头肖像", "composition": { "framing": "垂直肖像构图", "shot_type": "中景，从头部到大腿中部", "camera_angle": "平视", "subject_position": "居中，略微偏右", "leading_lines": "人行道和建筑立面营造线性深度", "depth_of_field": "适中景深，背景细节柔和但不模糊", "balance": "主体与左侧的建筑体量和右侧的绿植形成平衡" }, "subject": { "gender_presentation": "女性化呈现", "pose": "放松站姿，一只手插在口袋里，另一只手臂自然下垂", "expression": "中性至自信，略带微笑", "gaze": "直视镜头", "hair": { "style": "长而蓬松的波浪卷发", "part": "侧分", "color": "深棕色，带暖色调", "texture": "柔软，丰盈" }, "accessories": [ "圆形金属框墨镜，深色镜片", "小耳圈", "金属表带腕表", "棕色皮质单肩包" ] }, "clothing": { "top": { "type": "无袖修身背心", "color": "暖米色", "pattern": "细横向白色条纹", "fit": "修身" }, "bottom": { "type": "宽松长裤", "color": "米白 / 奶油色", "fabric_appearance": "结构感棉麻混纺" }, "belt": { "color": "浅棕色", "buckle": "金色简约搭扣" } }, "environment": { "location_type": "历史悠久的城市街道", "architecture": { "style": "古典或殖民时期石材立面", "features": "拱形窗户，华丽石雕细节，阳台" }, "natural_elements": "人行道两旁的树木和灌木", "ground": "混凝土人行道及相邻的景观土壤区域", "background_activity": "部分可见的停放车辆，宁静的街道氛围" }, "lighting": { "source": "自然阳光", "time_of_day": "上午晚些时候或下午", "quality": "柔和定向光", "shadows": "树木和建筑物投下的柔和阴影", "skin_tone_rendering": "温暖均匀" }, "color_palette": { "dominant_colors": ["米色", "奶油色", "棕色", "石灰色", "绿色"], "overall_tone": "温暖，自然，生活方式美学", "contrast": "主体与背景之间对比适中" }, "camera_characteristics": { "lens_look": "标准至短焦远摄视角", "distortion": "最小畸变", "sharpness": "主体对焦清晰，纹理细节分明", "noise": "低噪点，画面干净" }, "artistic_style": { "genre": "时尚生活摄影", "mood": "休闲优雅，自信，放松", "styling_influence": "现代简约与经典元素结合", "social_media_aesthetic": "Instagram 风格街头时尚肖像" }, "post_processing": { "color_grading": "暖色调，自然饱和度", "contrast_adjustment": "略微增强", "retouching": "最小化，保留自然皮肤纹理", "overall_finish": "干净精致" }, "typography": { "present": false } }
 ```
+
+</details>

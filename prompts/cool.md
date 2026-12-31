@@ -2,18 +2,18 @@
 
 [返回分类](../README.md)
 
-- [冷艳金发超模奢华写真](#gi2_02930) · GPT Image 2
-- [窗畔冷眸](#gi2_06800) · GPT Image 2
-- [网球场清冷时尚写真](#gi2_11947) · GPT Image 2
-- [红发雀斑冷感美人](#nb_03525) · Nano Banana Pro
-- [暗调卧室写真](#nb_13045) · Nano Banana Pro
-- [霓虹酒吧忧郁肖像](#gi2_02256) · GPT Image 2
+- [冷艳金发超模奢华写真](#gi2_02930) · GPT Image 2 · 清凉版
+- [窗畔冷眸](#gi2_06800) · GPT Image 2 · 清凉版
+- [网球场清冷时尚写真](#gi2_11947) · GPT Image 2 · 清凉版
+- [红发雀斑冷感美人](#nb_03525) · Nano Banana Pro · 清凉版
+- [暗调卧室写真](#nb_13045) · Nano Banana Pro · 清凉版
+- [霓虹酒吧忧郁肖像](#gi2_02256) · GPT Image 2 · 清凉版
 - [忧郁电影感肖像](#gi2_20480) · GPT Image 2
 - [暗调书房肖像](#gi2_21470) · GPT Image 2
 - [清冷黑毛衣肖像](#nb_02643) · Nano Banana Pro
-- [空灵梦境：脆弱光晕](#nb_04320) · Nano Banana Pro
+- [空灵梦境：脆弱光晕](#nb_04320) · Nano Banana Pro · 清凉版
 - [忧郁独立卧室女孩](#nb_05476) · Nano Banana Pro
-- [窗边忧郁光影人像](#nb_03016) · Nano Banana Pro
+- [窗边忧郁光影人像](#nb_03016) · Nano Banana Pro · 清凉版
 - [忧郁的金发特写](#nb_06816) · Nano Banana Pro
 - [冬日冰霜女神](#nb_09714) · Nano Banana Pro
 - [暗黑时尚女郎](#nb_10624) · Nano Banana Pro
@@ -25,7 +25,7 @@
 GPT Image 2 · @BubbleBrain · [原帖](https://x.com/BubbleBrain/status/2051181895992631383) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_02930_0.jpg) · GI2_02930
 
 ```text
-Realistic fashion editorial portrait, close medium shot of a beautiful adult Asian young woman with refined facial features, long straight light-blonde hair falling over her shoulders, soft airy bangs framing her face, pale porcelain skin, slim figure, cold and elegant expression, deep captivating eyes with slightly winged eyeliner, bold red lips. She is seated sideways in a relaxed, slightly lazy pose on a black leather sofa, with a soft white faux-fur blanket beneath her. Her right hand elegantly holds the rim of a wine glass. She wears a fitted black glossy mini dress or sleek patent-finish short dress, subtly contouring her body line, with a metallic zipper detail at the chest. Around her neck are layered sparkling rhinestone necklaces. A silver ring is worn on the ring finger of her left hand, and her fingernails are painted black. Framing focuses on her face and upper body, intimate editorial composition, eye-level with a slight high-angle perspective. The background is dark and moody, minimal, luxurious, and mysterious, creating a premium cinematic atmosphere. Lighting is soft but directional, sculpting the contours of her face and body while emphasizing the glossy texture of the dress, the shine of the jewelry, and the rich material of the black leather sofa. Style: high-end fashion magazine photography, cinematic realism, Korean-style luxury editorial portrait, slightly moody indoor atmosphere, elegant sensuality, premium visual language, realistic skin texture, soft diffusion, subtle film grain, muted dark tones, low-saturation luxury palette, shallow depth of field, polished but natural, detailed, sophisticated, visually striking. Add a small handwritten signature text “BubbleBrain” in the bottom-right corner.
+Realistic fashion editorial portrait, close medium shot of a beautiful young adult Asian woman with refined facial features, long straight light-blonde hair falling over her shoulders, soft airy bangs framing her face, pale porcelain skin, a full J-cup bust, a defined waist, wide hips and full, rounded buttocks, cold and elegant expression, deep captivating eyes with slightly winged eyeliner, bold red lips. She is seated sideways in a relaxed, slightly lazy pose on a black leather sofa, with a soft white faux-fur blanket beneath her. Her right hand elegantly holds the rim of a wine glass. She wears a fitted black glossy low-cut mini dress with slim straps, subtly contouring her body line, with a metallic zipper detail at the chest. Around her neck are layered sparkling rhinestone necklaces. A silver ring is worn on the ring finger of her left hand, and her fingernails are painted black. Framing focuses on her face and upper body, intimate editorial composition, eye-level with a slight high-angle perspective. The background is dark and moody, minimal, luxurious, and mysterious, creating a premium cinematic atmosphere. Lighting is soft but directional, sculpting the contours of her face and body while emphasizing the glossy texture of the dress, the shine of the jewelry, and the rich material of the black leather sofa. Style: high-end fashion magazine photography, cinematic realism, Korean-style luxury editorial portrait, slightly moody indoor atmosphere, elegant sensuality, premium visual language, realistic skin texture, soft diffusion, subtle film grain, muted dark tones, low-saturation luxury palette, shallow depth of field, polished but natural, detailed, sophisticated, visually striking. Add a small handwritten signature text “BubbleBrain” in the bottom-right corner.
 ```
 
 <details><summary>原始模板</summary>
@@ -43,7 +43,7 @@ Realistic fashion editorial portrait, close medium shot of a beautiful adult {ar
 GPT Image 2 · @ToroJushiAi · [原帖](https://x.com/ToroJushiAi/status/2062224409725718753) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/1/GI2_06800_0.jpg) · GI2_06800
 
 ```text
-Authentic daily life photography, natural candid moment. A medium-close portrait of a young woman leaning with one shoulder against the deep dark-redwood surround of a large carved wooden lattice window in the interior wall of a classical Suzhou garden hall. The window's geometric diamond pattern is behind and to her left, its carved redwood frame very dark and ornate. Through the window panes, the bright exterior garden is visible — white plaster, green plantings, a glimpse of sky — in sharp overexposed contrast to the dim interior. She is looking sideways through the window, chin slightly tilted, expression unreadable and cool. East Asian young woman in her early 20s. Eyes directed sideways through the window with a distant, cool quality — not performing for camera. Straight refined nose. Skin fair, and in the dim interior ambient light the skin takes on a softer, lower-contrast rendering than in outdoor scenes — quiet and slightly shadowed, with definition coming from the lateral window light rather than direct illumination. Hair down, straight, tucked behind one ear, the other side falling forward. Light elegant makeup: softly defined brows, lips in a muted cool rose, minimal coverage overall. Skin subsurface scattering visible in the lateral window light catching her near cheek and temple, specular micro-highlight on the cheekbone facing the window, fine foundation powder grain perceptible. She wears an oversized light grey linen button-down shirt — worn open over a white cropped inner tank, the shirt sleeves rolled to the elbow, hem loose and untucked over high-waisted black wide-leg trousers with a clean, structured waistband. White leather low-top sneakers. The shirt carries the soft wrinkled texture of washed linen — lived-in, deliberately casual. The carved dark redwood lattice window surround beside and behind her is enormously detailed: repetitive geometric diamond-coin patterns, old dark wood, a form of craftsmanship that belongs to a different century. The grey linen and black trouser against the dark carved wood creates a tonal field that is textured, cool, modern-meets-ancient. Two or three fine hairs have drifted forward across the shoulder from the tucked side. Light enters through the ornate window from the bright garden exterior, creating a strongly directional lateral beam inside the dim hall — warm exterior garden light crossing to illuminate the near side of the subject's face, the far side falling into the cool interior shade. The window's geometric pattern projects no shadow on the subject directly (she is beside it, not in front), but the light quality is shaped by the window's proximity: directional, architectural, intimate. The old carved wood is in near-shadow. Subtle ISO 400 film grain in the dark redwood frame's deeper tones and in the cool shadow side of the subject's face, photographic noise texture not CG
+Authentic daily life photography, natural candid moment. A medium-close portrait of a young adult woman leaning with one shoulder against the deep dark-redwood surround of a large carved wooden lattice window in the interior wall of a classical Suzhou garden hall. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. The window's geometric diamond pattern is behind and to her left, its carved redwood frame very dark and ornate. Through the window panes, the bright exterior garden is visible — white plaster, green plantings, a glimpse of sky — in sharp overexposed contrast to the dim interior. She is looking sideways through the window, chin slightly tilted, expression unreadable and cool. Young adult East Asian woman in her early 20s. Eyes directed sideways through the window with a distant, cool quality — not performing for camera. Straight refined nose. Skin fair, and in the dim interior ambient light the skin takes on a softer, lower-contrast rendering than in outdoor scenes — quiet and slightly shadowed, with definition coming from the lateral window light rather than direct illumination. Hair down, straight, tucked behind one ear, the other side falling forward. Light elegant makeup: softly defined brows, lips in a muted cool rose, minimal coverage overall. Skin subsurface scattering visible in the lateral window light catching her near cheek and temple, specular micro-highlight on the cheekbone facing the window, fine foundation powder grain perceptible. She wears an oversized light grey linen button-down shirt — worn open over a white cropped scoop-neck tank, the shirt sleeves rolled to the elbow, hem loose and untucked over high-waisted black wide-leg trousers with a clean, structured waistband. White leather low-top sneakers. The shirt carries the soft wrinkled texture of washed linen — lived-in, deliberately casual. The carved dark redwood lattice window surround beside and behind her is enormously detailed: repetitive geometric diamond-coin patterns, old dark wood, a form of craftsmanship that belongs to a different century. The grey linen and black trouser against the dark carved wood creates a tonal field that is textured, cool, modern-meets-ancient. Two or three fine hairs have drifted forward across the shoulder from the tucked side. Light enters through the ornate window from the bright garden exterior, creating a strongly directional lateral beam inside the dim hall — warm exterior garden light crossing to illuminate the near side of the subject's face, the far side falling into the cool interior shade. The window's geometric pattern projects no shadow on the subject directly (she is beside it, not in front), but the light quality is shaped by the window's proximity: directional, architectural, intimate. The old carved wood is in near-shadow. Subtle ISO 400 film grain in the dark redwood frame's deeper tones and in the cool shadow side of the subject's face, photographic noise texture not CG
 ```
 
 <details><summary>原始模板</summary>
@@ -61,14 +61,57 @@ Authentic daily life photography, natural candid moment. A medium-close portrait
 GPT Image 2 · @MissDelulu9 · [原帖](https://x.com/MissDelulu9/status/2069971292225434022) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/2/GI2_11947_0.jpg) · GI2_11947
 
 ```text
+人物身形：成年女性，胸型饱满（J 罩杯），腰线清晰，胯部丰盈，臀部圆润挺翘。
+一位美丽的年轻亚洲女性的原始照片，留着长直黑色分层发型，无瑕的玻璃肌，珊瑚色腮红，粉色亮泽嘴唇，极简妆容。穿着白色低方领细肩带短背心，宽松的白色阔腿运动裤，大号露肩白色针织开衫，蓝黄相间的低帮运动鞋，银色项链和小型耳环。不对称地坐在堆叠的白色储物箱上，右手抚摸头发，左手支撑身体重量，一条腿弯曲在箱子上，另一条腿向前伸展。直接的眼神交流，宁静的表情，微张的双唇。室内体育设施，背景是蓝色网球场和金属架。柔和的自然窗光，微妙的轮廓光，85mm镜头，f/1.8，浅景深，奶油色虚化，冷调清爽色彩分级，明亮的高调曝光，超写实，精细的皮肤和织物纹理，电影感时尚社论摄影，超精细，8K。
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 一位美丽的年轻亚洲女性的原始照片，留着长直黑色分层发型，无瑕的玻璃肌，珊瑚色腮红，粉色亮泽嘴唇，极简妆容。穿着白色短款背心，宽松的白色阔腿运动裤，大号露肩白色针织开衫，蓝黄相间的低帮运动鞋，银色项链和小型耳环。不对称地坐在堆叠的白色储物箱上，右手抚摸头发，左手支撑身体重量，一条腿弯曲在箱子上，另一条腿向前伸展。直接的眼神交流，宁静的表情，微张的双唇。室内体育设施，背景是蓝色网球场和金属架。柔和的自然窗光，微妙的轮廓光，85mm镜头，f/1.8，浅景深，奶油色虚化，冷调清爽色彩分级，明亮的高调曝光，超写实，精细的皮肤和织物纹理，电影感时尚社论摄影，超精细，8K。
 ```
+
+</details>
 
 <a id="nb_03525"></a>
 
 ## 红发雀斑冷感美人
 
 Nano Banana Pro · @NameIsSudee · [原帖](https://x.com/NameIsSudee/status/2050745199341801832) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03525_0.jpg) · NB_03525
+
+```json
+{
+  "image_prompt": {
+    "subject": {
+      "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+      "description": "Young woman in her early 20s",
+      "facial_features": "Pale skin, prominent freckles, blue eyes, neutral but intense expression",
+      "hair": "Long, wavy, copper red hair parted in the middle"
+    },
+    "styling": {
+      "clothing": "Fitted, deep green sleeveless dress with a plunging v-neckline",
+      "accessories": "Thin red string bracelet on the right wrist",
+      "makeup_and_nails": "Minimal natural makeup, glowing skin, metallic silver nail polish"
+    },
+    "composition": {
+      "camera_angle": "High-angle shot, looking slightly down at the subject while she looks directly up into the lens",
+      "pose": "Standing with shoulders slightly forward, hands gently clasped together in front of her lower torso",
+      "framing": "Medium-close portrait, top-down perspective"
+    },
+    "environment_and_lighting": {
+      "background": "Brutalist interior, textured grey concrete walls and uneven stone floor",
+      "lighting": "Cool-toned natural lighting, diffused shadows, highlighting the texture of the skin and concrete"
+    },
+    "aesthetic_and_style": {
+      "vibe": "High-fashion editorial, raw lifestyle photography, candid realism",
+      "technical_details": "Photorealistic, highly detailed, sharp focus on the face with a subtle shallow depth of field slightly blurring the background and hands, 35mm lens effect"
+    },
+    "full_combined_prompt": "A photorealistic, high-fashion editorial portrait of a young adult woman with long wavy red hair, pale skin, prominent freckles, and striking blue eyes. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is looking directly up into the camera with a neutral, intense expression. She is wearing a fitted, deep green sleeveless dress with a deep v-neckline and has a delicate red string bracelet on her wrist. Her hands are clasped together in front of her. The shot is taken from a high angle. The background is a cool-toned, brutalist interior with textured concrete walls and stone flooring. Raw lifestyle photography, candid realism, sharp focus on the face with dramatic, diffused natural lighting."
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -101,11 +144,29 @@ Nano Banana Pro · @NameIsSudee · [原帖](https://x.com/NameIsSudee/status/205
 }
 ```
 
+</details>
+
 <a id="nb_13045"></a>
 
 ## 暗调卧室写真
 
 Nano Banana Pro · @Vishnudxe · [原帖](https://x.com/Vishnudxe/status/2015683432538669093) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/2/NB_13045_0.jpg) · NB_13045
+
+```json
+{
+  "subject": "A young adult woman with fair skin and an oval-shaped face, captured in a side profile pose while kneeling on a carpeted floor. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is looking back toward the camera over her shoulder with a soft, gentle smile.",
+  "clothing": "A white ribbed scoop-neck cropped tank top paired with high-waisted beige tailored shorts.",
+  "hair": "Long, silky, straight blonde hair that is left open, falling gracefully down her back and over her shoulder.",
+  "face": "Defined cheekbones, narrow eyes with sharp black winged eyeliner, thin groomed eyebrows, and natural-toned lips. The skin has a smooth texture with a subtle glow.",
+  "pose": "Side-angle view, kneeling, leaning slightly forward with one hand resting near her collarbone/shoulder area, creating an elegant and candid silhouette.",
+  "environment": "A dimly lit indoor bedroom. In the background, there is a bed with a floral patterned duvet, a white door to the left, and a dark-framed mirror reflecting the soft room lighting.",
+  "lighting": "Low-key, moody lighting that creates soft highlights on her hair and shoulders while leaving gentle shadows in the background.",
+  "camera": "Close-up/medium shot from a slightly elevated angle, focusing on her facial expression and upper body.",
+  "style": "Realistic photographic style, high detail, 9:16 aspect ratio, vertical orientation."
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -121,6 +182,8 @@ Nano Banana Pro · @Vishnudxe · [原帖](https://x.com/Vishnudxe/status/2015683
 }
 ```
 
+</details>
+
 <a id="gi2_02256"></a>
 
 ## 霓虹酒吧忧郁肖像
@@ -128,7 +191,7 @@ Nano Banana Pro · @Vishnudxe · [原帖](https://x.com/Vishnudxe/status/2015683
 GPT Image 2 · @MissDelulu9 · [原帖](https://x.com/MissDelulu9/status/2064188404427022412) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_02256_0.jpg) · GI2_02256
 
 ```text
-Ultra-realistic cinematic portrait of a beautiful young woman with long black hair, wearing an elegant black off-shoulder dress, sitting alone in a dimly lit luxury bar at night, holding a cocktail glass. Soft warm candlelight, red neon Chinese signs glowing in the background, moody atmosphere, shallow depth of field, creamy bokeh lights, detailed skin texture, natural makeup, delicate jewelry, melancholic expression, high-end fashion photography, dramatic shadows, professional lighting, 85mm lens, f/1.4, ultra detailed, photorealistic, 8K, masterpiece.
+Ultra-realistic cinematic portrait of a beautiful young adult woman with long black hair, wearing an elegant black off-shoulder dress with a low sweetheart neckline, sitting alone in a dimly lit luxury bar at night, holding a cocktail glass. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. Soft warm candlelight, red neon Chinese signs glowing in the background, moody atmosphere, shallow depth of field, creamy bokeh lights, detailed skin texture, natural makeup, delicate jewelry, melancholic expression, high-end fashion photography, dramatic shadows, professional lighting, 85mm lens, f/1.4, ultra detailed, photorealistic, 8K, masterpiece.
 
 Negative Prompt:
 low quality, blurry, extra fingers, bad anatomy, distorted face, overexposed, oversaturated, cartoon, anime, watermark, text, logo, duplicate, cropped, ugly, noisy background.
@@ -218,7 +281,7 @@ Moody cinematic portrait of a young woman with clear fair skin and barely-there 
 Nano Banana Pro · @kingofdairyque · [原帖](https://x.com/kingofdairyque/status/2007709021734936930) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_04320_0.jpg) · NB_04320
 
 ```text
-Create an ethereal, atmospheric portrait of a young Asian woman (age 20-25) in a dreamlike, melancholic, C-drama/Douyin aesthetic. She has porcelain-smooth skin, soft focus, and a romanticized, otherworldly presence, styled in a black corset top. The lighting is dramatic yet soft, with a strong cool-white light hitting her from the front and side, creating high contrast against a pure deep black background. Add a faint glow around her hair and shoulders for an angelic halo effect, softened with a misty, hazy highlight. Her makeup is soft-glam minimalist. Pose 1: head tilted upward and slightly to the side, one hand resting gently on her collarbone or neck, fingers relaxed, eyes looking away, wind-swept hair partially covering her face, lips slightly parted, conveying introspection and vulnerability. Pose 2: back-to-camera turn, looking over her shoulder, head slightly tilted down, eyes large and expressive, emphasizing jawline and shoulder curve, maintaining the wind-swept hair effect. The overall composition is intimate, cinematic, and moody, capturing delicate vulnerability, soft tactile elegance, and a frozen moment of reflective thought.
+Create an ethereal, atmospheric portrait of a young Asian woman (age 20-25) in a dreamlike, melancholic, C-drama/Douyin aesthetic. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has porcelain-smooth skin, soft focus, and a romanticized, otherworldly presence, styled in a strapless black corset top with a sculpted sweetheart neckline. The lighting is dramatic yet soft, with a strong cool-white light hitting her from the front and side, creating high contrast against a pure deep black background. Add a faint glow around her hair and shoulders for an angelic halo effect, softened with a misty, hazy highlight. Her makeup is soft-glam minimalist. Pose 1: head tilted upward and slightly to the side, one hand resting gently on her collarbone or neck, fingers relaxed, eyes looking away, wind-swept hair partially covering her face, lips slightly parted, conveying introspection and vulnerability. Pose 2: back-to-camera turn, looking over her shoulder, head slightly tilted down, eyes large and expressive, emphasizing jawline and shoulder curve, maintaining the wind-swept hair effect. The overall composition is intimate, cinematic, and moody, capturing delicate vulnerability, soft tactile elegance, and a frozen moment of reflective thought.
 ```
 
 <details><summary>原始模板</summary>
@@ -262,7 +325,7 @@ The room has a warm but emotionally distant atmosphere, with soft dim lighting, 
 Nano Banana Pro · @Minahil42298354 · [原帖](https://x.com/Minahil42298354/status/2061764045410062501) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_03016_0.jpg) · NB_03016
 
 ```text
-A cinematic, moody portrait of a young woman with captivating light green eyes and dark, wavy shoulder-length hair, leaning her head gently against a rustic, weathered wooden window frame. She gazes directly into the camera with a soulful, melancholic, and serene expression. Warm, soft sunlight streams through the window, creating a beautiful play of light and shadow across her face and the folds of her simple, sleeveless linen sundress, which can be envisioned in various solid colors such as warm mustard yellow, earthy sage green, muted terracotta red, or a soft off-white. The background is a dimly lit, textured wall inside an old, rustic room, casting the scene in a dramatic chiaroscuro style with a shallow depth of field, focusing entirely on her gentle features and evocative gaze.
+A cinematic, moody portrait of a young adult woman with captivating light green eyes and dark, wavy shoulder-length hair, leaning her head gently against a rustic, weathered wooden window frame. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She gazes directly into the camera with a soulful, melancholic, and serene expression. Warm, soft sunlight streams through the window, creating a beautiful play of light and shadow across her face and the folds of her simple, linen sundress with a low square neckline and narrow straps, which can be envisioned in various solid colors such as warm mustard yellow, earthy sage green, muted terracotta red, or a soft off-white. The background is a dimly lit, textured wall inside an old, rustic room, casting the scene in a dramatic chiaroscuro style with a shallow depth of field, focusing entirely on her gentle features and evocative gaze.
 ```
 
 <details><summary>原始模板</summary>

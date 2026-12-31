@@ -2,13 +2,13 @@
 
 [返回分类](../README.md)
 
-- [复古咖啡馆肖像](#gi2_01017) · GPT Image 2
-- [黄花田复古时尚大片](#gi2_01785) · GPT Image 2
+- [复古咖啡馆肖像](#gi2_01017) · GPT Image 2 · 清凉版
+- [黄花田复古时尚大片](#gi2_01785) · GPT Image 2 · 清凉版
 - [复古优雅人像](#gi2_05345) · GPT Image 2
-- [高角度复古户外自拍](#gi2_08695) · GPT Image 2
+- [高角度复古户外自拍](#gi2_08695) · GPT Image 2 · 清凉版
 - [黑白时尚人像](#gi2_21012) · GPT Image 2
 - [巴黎夜河胶片人像](#gi2_21639) · GPT Image 2
-- [红裙白裘复古魅影](#nb_07586) · Nano Banana Pro
+- [红裙白裘复古魅影](#nb_07586) · Nano Banana Pro · 清凉版
 - [复古镜前自拍](#nb_09595) · Nano Banana Pro
 - [秋日野花草甸肖像](#gi2_21076) · GPT Image 2
 - [黑白时尚肖像](#gi2_21140) · GPT Image 2
@@ -17,32 +17,32 @@
 - [窗边黑白人像](#nb_04842) · Nano Banana Pro
 - [复古秋日肖像美学](#nb_05058) · Nano Banana Pro
 - [极简黑白人像](#nb_06905) · Nano Banana Pro
-- [复古车影时尚](#nb_09397) · Nano Banana Pro
+- [复古车影时尚](#nb_09397) · Nano Banana Pro · 清凉版
 - [复古奢华公路旅拍](#nb_10154) · Nano Banana Pro
 - [复古敞篷车时尚肖像](#nb_12547) · Nano Banana Pro
-- [简约现代室内写真](#nb_14263) · Nano Banana Pro
+- [简约现代室内写真](#nb_14263) · Nano Banana Pro · 清凉版
 - [圣诞甜妹复古咖啡馆](#nb_20573) · Nano Banana Pro
-- [北欧风 platinum 发女子静思](#nb_20702) · Nano Banana Pro
+- [北欧风 platinum 发女子静思](#nb_20702) · Nano Banana Pro · 清凉版
 - [复古门廊阅读时光](#ci_319) · fasciumzImageTurbo_lastMERGE
-- [夏日屋顶胶片美人](#gi2_02150) · GPT Image 2
+- [夏日屋顶胶片美人](#gi2_02150) · GPT Image 2 · 清凉版
 - [复古车旁忧郁美人](#gi2_04538) · GPT Image 2
 - [复古秋日时尚](#gi2_07131) · GPT Image 2
 - [温馨复古圣诞派对](#nb_00440) · Nano Banana Pro
 - [黑白光影下的优雅女性](#nb_03685) · Nano Banana Pro
 - [复古幻梦时尚大片](#nb_04376) · Nano Banana Pro
-- [复古红发女郎肖像](#nb_05017) · Nano Banana Pro
-- [复古棕调俏皮肖像](#nb_06327) · Nano Banana Pro
-- [魅力生日肖像](#nb_08611) · Nano Banana Pro
+- [复古红发女郎肖像](#nb_05017) · Nano Banana Pro · 清凉版
+- [复古棕调俏皮肖像](#nb_06327) · Nano Banana Pro · 清凉版
+- [魅力生日肖像](#nb_08611) · Nano Banana Pro · 清凉版
 - [极简黑白时尚肖像](#nb_09273) · Nano Banana Pro
 - [胶片肖像：冰蓝眼眸](#nb_14558) · Nano Banana Pro
-- [复古光影美人](#nb_20547) · Nano Banana Pro
-- [闪光灯下的摩卡棕发女神](#nb_21783) · Nano Banana Pro
+- [复古光影美人](#nb_20547) · Nano Banana Pro · 清凉版
+- [闪光灯下的摩卡棕发女神](#nb_21783) · Nano Banana Pro · 清凉版
 - [深夜酒店复古自拍](#gi2_07099) · GPT Image 2
-- [意式复古佳人](#gi2_21719) · GPT Image 2
+- [意式复古佳人](#gi2_21719) · GPT Image 2 · 清凉版
 - [高对比黑白肖像](#nb_02732) · Nano Banana Pro
-- [复古工作室的凝视](#nb_03390) · Nano Banana Pro
+- [复古工作室的凝视](#nb_03390) · Nano Banana Pro · 清凉版
 - [欧洲海岸复古写真](#nb_06287) · Nano Banana Pro
-- [雨夜复古车美人](#nb_08153) · Nano Banana Pro
+- [雨夜复古车美人](#nb_08153) · Nano Banana Pro · 清凉版
 - [纯白极简时尚大片](#nb_18545) · Nano Banana Pro
 
 <a id="gi2_01017"></a>
@@ -52,7 +52,7 @@
 GPT Image 2 · @john_my07 · [原帖](https://x.com/john_my07/status/2072362189953159388) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_01017_0.jpg) · GI2_01017
 
 ```text
-Create an ultra-realistic nostalgic café portrait captured on a premium early-2000s compact digital camera, blending direct flash with soft afternoon daylight. The image has a dreamy, imperfect snapshot quality with gentle motion softness caused by natural handheld camera movement, subtle subject motion, and shifting strands of hair. The atmosphere feels candid, intimate, and effortlessly authentic.\nA young woman sits alone at a cozy café table beside a large sunlit window. Instead of facing outward, she is turned slightly toward the camera while lowering her gaze with a quiet, thoughtful expression. One hand loosely holds a ceramic coffee cup near her lips while the other rests against the edge of the table. Her posture is relaxed and natural, conveying a calm afternoon moment rather than a posed portrait.\nShe wears an oversized cream-colored knit cardigan layered over a soft sage-green top, loose charcoal trousers, a slim vintage wristwatch, and understated jewelry. On the table are a cappuccino with delicate foam art, a small notebook, and a bundle of pale peach roses wrapped in kraft paper. Warm wooden furniture, softly blurred indoor plants, scattered reflections, and muted café décor create a peaceful everyday setting.\nShot through thick vintage optics with pronounced spherical aberration, reduced edge sharpness, soft focus drift, blooming highlights, subtle lens haze, gentle veiling flare, lifted blacks, low micro-contrast, and characteristic CCD digital-camera color rendering. Fine JPEG softness and natural optical imperfections contribute to the nostalgic aesthetic.\nSmall naturally clipped highlights appear on hair strands, glossy lips, watch crystal, coffee cup edges, flower petals, table surfaces, window reflections, and bright outdoor areas beyond the glass. Light softly blooms into surrounding tones without artificial sparkle effects or exaggerated glow.\nSkin appears naturally healthy and luminous with realistic texture and faintly visible pores beneath the dreamy softness. Gentle warmth is concentrated in the cheeks and lips, while the complexion retains realistic tonal variation and depth.\nMakeup features refined glass-skin beauty styling: softly lifted brows, subtle grey-blue eyes, delicately separated lashes, muted taupe eyeshadow, and luminous reflective highlighter on the cheekbones, nose bridge, inner eye corners, cupid’s bow, and chin. The highlights remain bright and elegant while preserving believable skin texture.\nColors remain rich and distinct despite the soft contrast: cream knitwear, sage-green fabric, warm wood tones, peach roses, coffee browns, indoor greenery, and natural skin tones maintain depth, vibrancy, and separation without oversaturation.\nLighting combines soft window daylight with gentle flash fill. Daylight creates a subtle rim light around the hair and shoulders, while flash softly illuminates facial features. Hair carries elongated reflections, lips show natural moisture
+Create an ultra-realistic nostalgic café portrait captured on a premium early-2000s compact digital camera, blending direct flash with soft afternoon daylight. The image has a dreamy, imperfect snapshot quality with gentle motion softness caused by natural handheld camera movement, subtle subject motion, and shifting strands of hair. The atmosphere feels candid, intimate, and effortlessly authentic.\nA young adult woman sits alone at a cozy café table beside a large sunlit window. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. Instead of facing outward, she is turned slightly toward the camera while lowering her gaze with a quiet, thoughtful expression. One hand loosely holds a ceramic coffee cup near her lips while the other rests against the edge of the table. Her posture is relaxed and natural, conveying a calm afternoon moment rather than a posed portrait.\nShe wears an oversized cream-colored knit cardigan layered over a sage-green low-cut camisole, loose charcoal trousers, a slim vintage wristwatch, and understated jewelry. On the table are a cappuccino with delicate foam art, a small notebook, and a bundle of pale peach roses wrapped in kraft paper. Warm wooden furniture, softly blurred indoor plants, scattered reflections, and muted café décor create a peaceful everyday setting.\nShot through thick vintage optics with pronounced spherical aberration, reduced edge sharpness, soft focus drift, blooming highlights, subtle lens haze, gentle veiling flare, lifted blacks, low micro-contrast, and characteristic CCD digital-camera color rendering. Fine JPEG softness and natural optical imperfections contribute to the nostalgic aesthetic.\nSmall naturally clipped highlights appear on hair strands, glossy lips, watch crystal, coffee cup edges, flower petals, table surfaces, window reflections, and bright outdoor areas beyond the glass. Light softly blooms into surrounding tones without artificial sparkle effects or exaggerated glow.\nSkin appears naturally healthy and luminous with realistic texture and faintly visible pores beneath the dreamy softness. Gentle warmth is concentrated in the cheeks and lips, while the complexion retains realistic tonal variation and depth.\nMakeup features refined glass-skin beauty styling: softly lifted brows, subtle grey-blue eyes, delicately separated lashes, muted taupe eyeshadow, and luminous reflective highlighter on the cheekbones, nose bridge, inner eye corners, cupid’s bow, and chin. The highlights remain bright and elegant while preserving believable skin texture.\nColors remain rich and distinct despite the soft contrast: cream knitwear, sage-green fabric, warm wood tones, peach roses, coffee browns, indoor greenery, and natural skin tones maintain depth, vibrancy, and separation without oversaturation.\nLighting combines soft window daylight with gentle flash fill. Daylight creates a subtle rim light around the hair and shoulders, while flash softly illuminates facial features. Hair carries elongated reflections, lips show natural moisture
 ```
 
 <details><summary>原始模板</summary>
@@ -70,7 +70,7 @@ Create an ultra-realistic nostalgic café portrait captured on a {argument name=
 GPT Image 2 · @AIwithkhan · [原帖](https://x.com/AIwithkhan/status/2053688756180533666) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_01785_0.jpg) · GI2_01785
 
 ```text
-Ultra-realistic cinematic fashion editorial photograph of a stunning young woman standing in the middle of an endless yellow wildflower field beside a vintage yellow convertible car. She has a sharp jawline, pale porcelain skin, short sleek black bob hair with a side part, piercing blue-grey eyes, bold matte red lips, soft glowing skin texture, and elegant facial features inspired by high-fashion European beauty editorials. She wears an extravagant mustard-yellow couture tulle gown with dramatic layered ruffles, flowing fabric trails, fitted strapless corset bodice, luxurious textured details, and a sophisticated haute couture silhouette. The dress spreads elegantly across the flowers and grass, moving softly in the wind. The woman poses confidently in a calm editorial stance, body slightly turned while looking directly into the camera with a dreamy, powerful expression. One hand gently touches her face while the other lightly holds the flowing gown. Minimal gold jewelry, long glossy black nails, luxury vogue-inspired styling, soft glamorous makeup with warm tones and defined eyes. Behind her is a vintage yellow convertible parked naturally in the countryside landscape, roof down, blending perfectly with the warm yellow flower scenery. Golden hour sunlight, cinematic depth of field, soft breeze, highly detailed flowers and fabric texture, realistic shadows and highlights, photorealistic skin detail, DSLR quality, retro 1970s luxury campaign aesthetic, sophisticated cinematic color grading, ultra-sharp focus, magazine cover composition, elegant storytelling, Vogue editorial photography style, 85mm lens, shallow depth of field, masterpiece quality.
+Ultra-realistic cinematic fashion editorial photograph of a stunning young adult woman standing in the middle of an endless yellow wildflower field beside a vintage yellow convertible car. She has a pronounced hourglass silhouette with a full J-cup bust, a defined waist, generous hips and full, rounded buttocks. She has a sharp jawline, pale porcelain skin, short sleek black bob hair with a side part, piercing blue-grey eyes, bold matte red lips, soft glowing skin texture, and elegant facial features inspired by high-fashion European beauty editorials. She wears an extravagant mustard-yellow couture tulle gown with dramatic layered ruffles, flowing fabric trails, low-cut strapless corset bodice, luxurious textured details, and a sophisticated haute couture silhouette. The dress spreads elegantly across the flowers and grass, moving softly in the wind. The woman poses confidently in a calm editorial stance, body slightly turned while looking directly into the camera with a dreamy, powerful expression. One hand gently touches her face while the other lightly holds the flowing gown. Minimal gold jewelry, long glossy black nails, luxury vogue-inspired styling, soft glamorous makeup with warm tones and defined eyes. Behind her is a vintage yellow convertible parked naturally in the countryside landscape, roof down, blending perfectly with the warm yellow flower scenery. Golden hour sunlight, cinematic depth of field, soft breeze, highly detailed flowers and fabric texture, realistic shadows and highlights, photorealistic skin detail, DSLR quality, retro 1970s luxury campaign aesthetic, sophisticated cinematic color grading, ultra-sharp focus, magazine cover composition, elegant storytelling, Vogue editorial photography style, 85mm lens, shallow depth of field, masterpiece quality.
 ```
 
 <details><summary>原始模板</summary>
@@ -130,14 +130,14 @@ Extreme highlights and deep shadows create powerful visual impact. Unconventiona
 GPT Image 2 · @iamaiistudio · [原帖](https://x.com/iamaiistudio/status/2068048321500028964) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/1/GI2_08695_0.jpg) · GI2_08695
 
 ```text
-Generate a photorealistic 8K selfie portrait taken from a high angle. The subject is a stunning young woman with waist-length, healthy dark brown hair styled in a large loose braid draped over one shoulder to the front, tied with a cream ribbon. A few strands and small wisps drift across her face in the breeze.
+Generate a photorealistic 8K selfie portrait taken from a high angle. The subject is a stunning young adult woman with waist-length, healthy dark brown hair styled in a large loose braid draped over one shoulder to the front, tied with a cream ribbon. A few strands and small wisps drift across her face in the breeze.
 
 Facial features: Large almond-shaped eyes with a warm light brown iris and long naturally curled lashes. Dewy makeup with soft pink blush on cheeks and nose tip. Lips finished with a gradient pink lip gloss for a full, moisturized look. Skin is radiant and luminous with soft light reflecting across the face.
-She has an hourglass figure with a full bust.
+She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
 
 Pose: Standing upright, holding the camera slightly above eye level as if taking a selfie. A classic black bag hangs from her belt. Expression is warm and sweet, gazing directly into the lens.
 
-Outfit: Traditional-inspired ensemble consisting of a cream-colored textured dress, a black embroidered vest featuring intricate floral metal embellishments, and a wide gold belt with circular decorative details. Accessories include gold drop earrings and a delicate gold necklace catching the sunlight.
+Outfit: Traditional-inspired ensemble consisting of a cream-colored sleeveless dress with a scooped neckline, a black embroidered vest featuring intricate floral metal embellishments, and a wide gold belt with circular decorative details. Accessories include gold drop earrings and a delicate gold necklace catching the sunlight.
 
 Setting: Natural outdoor environment. Stone pathway in the foreground, lush green grass and trees in the background, open sky with soft clouds. No artificial bokeh or depth blur, realistic depth and crisp environmental detail throughout.
 
@@ -252,6 +252,76 @@ Nano Banana Pro · @astronomerozge1 · [原帖](https://x.com/astronomerozge1/st
       "mood": "sensual, luxurious, old-Hollywood, dreamy"
     },
     "subject": {
+      "figure": "Adult woman with a pronounced hourglass silhouette, a full J-cup bust, a defined waist, generous hips and full, rounded buttocks",
+      "person": "adult woman",
+      "pose": "standing with shoulders angled, head tilted slightly back, chin lifted, hands gently resting near waist holding a small clutch",
+      "expression": "sultry soft gaze, glossy lips, relaxed eyelids",
+      "hair": "short to medium wavy bob, vintage-inspired waves, soft volume",
+      "makeup": "classic glam: glossy deep red lips, softly smoked eyeliner, luminous skin with highlight",
+      "wardrobe": {
+        "dress": "deep red satin or velvet slip gown, thin straps, low sweetheart neckline, fitted bodice, smooth drape, rich red texture",
+        "stole": "white faux-fur stole/shrug with long fluffy fibers, oversized sleeves draping from shoulders"
+      },
+      "accessories": "delicate necklace with small pendant, subtle earrings",
+      "props": "small dark clutch bag held low"
+    },
+    "camera": {
+      "shot_type": "glamour portrait",
+      "lens": "85mm",
+      "aperture": "f/1.6",
+      "focus": "eyes and lips sharp; fur texture detailed; edges softly bloom with halation",
+      "framing": "4:5 vertical"
+    },
+    "lighting": {
+      "setup": "soft key light from upper left with diffusion, subtle rim light to separate fur from background, practical light streaks",
+      "look": "dreamy bloom/halation, gentle specular highlights on satin, controlled shadows",
+      "skin_tone": "warm, cinematic, natural texture preserved (no plastic smoothing)"
+    },
+    "color_grading": {
+      "palette": "deep reds + creamy whites + warm skin tones",
+      "look": "analog film, soft glow, slight chromatic aberration, gentle vignette",
+      "contrast": "medium",
+      "saturation": "rich but controlled"
+    },
+    "effects": {
+      "halation": "strong but tasteful, especially around highlights and fur",
+      "lens_flare": "subtle streaks and bloom in upper left, not covering face",
+      "vignette": "soft dark vignette around edges"
+    },
+    "quality_rules": {
+      "anatomy_accuracy": "strict",
+      "hands": "correct fingers, natural joints, no extra digits",
+      "face_integrity": "no warping, no asymmetry ar"
+    }
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
+  "generation_request": {
+    "meta_data": {
+      "task_type": "cinematic_vintage_glam_red_gown_white_fur_halo",
+      "language": "en",
+      "priority": "highest",
+      "version": "v1.0_RED_GOWN_WHITE_FUR_SOFT_HALO_FILM"
+    },
+    "output": {
+      "aspect_ratio": "4:5",
+      "resolution": "ultra_high",
+      "num_images": 4,
+      "sharpness": "soft_film_crisp_faces",
+      "grain": "fine_film_grain"
+    },
+    "scene": {
+      "concept": "vintage Hollywood glamour portrait with dreamy soft-focus halation",
+      "environment": "dark studio with a deep red backdrop gradient, subtle light streaks/lens flares, minimal set, cinematic negative space",
+      "composition": "3/4 body fashion portrait, subject slightly off-center, strong S-curve pose, generous negative space to the right",
+      "mood": "sensual, luxurious, old-Hollywood, dreamy"
+    },
+    "subject": {
       "person": "adult woman",
       "pose": "standing with shoulders angled, head tilted slightly back, chin lifted, hands gently resting near waist holding a small clutch",
       "expression": "sultry soft gaze, glossy lips, relaxed eyelids",
@@ -295,6 +365,8 @@ Nano Banana Pro · @astronomerozge1 · [原帖](https://x.com/astronomerozge1/st
   }
 }
 ```
+
+</details>
 
 <a id="nb_09595"></a>
 
@@ -488,12 +560,24 @@ A cinematic, ultra-realistic monochrome portrait of a young woman with expressiv
 Nano Banana Pro · @john_my07 · [原帖](https://x.com/john_my07/status/2016530820731928854) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_09397_0.jpg) · NB_09397
 
 ```text
+A cinematic fashion photograph of a confident young adult woman standing still while vintage cars move rapidly around her, creating strong motion blur streaks. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. The subject is sharply in focus, hands casually in her pockets, with a calm, introspective expression.
+She is wearing a loose, sleeveless button-down blouse with a low open collar in a soft muted blue or warm beige tone, tucked into high-waisted tailored trousers in a deep charcoal or dark brown shade. The outfit feels timeless, minimal, and elegant, inspired by classic editorial fashion.
+Her hair is styled naturally with a few loose strands framing her face, subtle makeup with natural skin tones and defined lips.
+The scene has a golden hour color grading, warm sunlight, soft shadows, and a nostalgic cinematic look. The background features vintage cars in motion, blurred with long-exposure photography, creating a sense of speed and contrast against the still subject.
+Shallow depth of field, film grain texture, editorial photography style, high realism, dramatic lighting, atmospheric mood, 35mm lens look, fashion magazine aesthetic.
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 A cinematic fashion photograph of a confident young woman standing still while vintage cars move rapidly around her, creating strong motion blur streaks. The subject is sharply in focus, hands casually in her pockets, with a calm, introspective expression.
 She is wearing a loose, slightly oversized button-down shirt in a soft muted blue or warm beige tone, tucked into high-waisted tailored trousers in a deep charcoal or dark brown shade. The outfit feels timeless, minimal, and elegant, inspired by classic editorial fashion.
 Her hair is styled naturally with a few loose strands framing her face, subtle makeup with natural skin tones and defined lips.
 The scene has a golden hour color grading, warm sunlight, soft shadows, and a nostalgic cinematic look. The background features vintage cars in motion, blurred with long-exposure photography, creating a sense of speed and contrast against the still subject.
 Shallow depth of field, film grain texture, editorial photography style, high realism, dramatic lighting, atmospheric mood, 35mm lens look, fashion magazine aesthetic.
 ```
+
+</details>
 
 <a id="nb_10154"></a>
 
@@ -531,6 +615,26 @@ Nano Banana Pro · @kaila3535 · [原帖](https://x.com/kaila3535/status/2019654
 
 ```json
 {
+  "prompt": "Figure: a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.\na young adult woman with long straight dark hair, green eyes sitting on white indoor stairs, soft natural daylight from a large window, minimal modern interior with white bookshelves in the background, calm and confident expression, slightly parted lips, one hand touching her face, beige fitted wide-neck crop top with subtle text, black and white plaid pants, casual yet elegant aesthetic, Scandinavian interior style, clean composition, shallow depth of field, ultra realistic, high detail, soft skin texture, natural makeup, editorial photography",
+  "negative_prompt": "overexposed, harsh shadows, exaggerated makeup, distorted face, extra fingers, bad anatomy, low resolution, blurry, artificial lighting, heavy retouching",
+  "style": "photorealistic",
+  "lighting": "soft natural window light",
+  "camera": {
+    "type": "DSLR",
+    "lens": "35mm",
+    "aperture": "f/2.8",
+    "angle": "slightly low angle"
+  },
+  "resolution": "1024x1024",
+  "quality": "high",
+  "seed": 42
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
   "prompt": "a young woman with long straight dark hair, green eyes sitting on white indoor stairs, soft natural daylight from a large window, minimal modern interior with white bookshelves in the background, calm and confident expression, slightly parted lips, one hand touching her face, beige fitted t-shirt with subtle text, black and white plaid pants, casual yet elegant aesthetic, Scandinavian interior style, clean composition, shallow depth of field, ultra realistic, high detail, soft skin texture, natural makeup, editorial photography",
   "negative_prompt": "overexposed, harsh shadows, exaggerated makeup, distorted face, extra fingers, bad anatomy, low resolution, blurry, artificial lighting, heavy retouching",
   "style": "photorealistic",
@@ -546,6 +650,8 @@ Nano Banana Pro · @kaila3535 · [原帖](https://x.com/kaila3535/status/2019654
   "seed": 42
 }
 ```
+
+</details>
 
 <a id="nb_20573"></a>
 
@@ -564,8 +670,16 @@ json { "image_prompt": { "subject": { "description": "一位可爱、娃娃脸�
 Nano Banana Pro · @gaucheai · [原帖](https://x.com/gaucheai/status/2017154054472728590) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_20702_0.jpg) · NB_20702
 
 ```json
+{ "prompt": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘。一位年轻女性，留着铂金色长直发，坐在室内白色楼梯上，大窗户透进柔和的自然日光，背景是极简现代风格的白色书架，表情平静自信，嘴唇微张，一只手轻触脸颊，身穿米色宽领修身短款 T 恤，带有不显眼的文字，黑白格纹长裤，休闲又不失优雅的审美，斯堪的纳维亚室内风格，构图简洁，浅景深，超现实主义，高细节，柔和的皮肤纹理，自然妆容，编辑摄影", "negative_prompt": "过度曝光，刺眼的阴影，夸张的妆容，扭曲的脸部，多余的手指，糟糕的解剖结构，低分辨率，模糊，人工照明，过度修饰", "style": "写实主义", "lighting": "柔和的自然窗光", "camera": { "type": "单反相机", "lens": "35mm", "aperture": "f/2.8", "angle": "略低角度" }, "resolution": "1024x1024", "quality": "高", "seed": 42 }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "prompt": "一位年轻女性，留着铂金色长直发，坐在室内白色楼梯上，大窗户透进柔和的自然日光，背景是极简现代风格的白色书架，表情平静自信，嘴唇微张，一只手轻触脸颊，身穿米色修身 T 恤，带有不显眼的文字，黑白格纹长裤，休闲又不失优雅的审美，斯堪的纳维亚室内风格，构图简洁，浅景深，超现实主义，高细节，柔和的皮肤纹理，自然妆容，编辑摄影", "negative_prompt": "过度曝光，刺眼的阴影，夸张的妆容，扭曲的脸部，多余的手指，糟糕的解剖结构，低分辨率，模糊，人工照明，过度修饰", "style": "写实主义", "lighting": "柔和的自然窗光", "camera": { "type": "单反相机", "lens": "35mm", "aperture": "f/2.8", "angle": "略低角度" }, "resolution": "1024x1024", "quality": "高", "seed": 42 }
 ```
+
+</details>
 
 <a id="ci_319"></a>
 
@@ -584,11 +698,12 @@ A highly detailed photorealistic photograph recreating a serene early 20th centu
 GPT Image 2 · @BubbleBrain · [原帖](https://x.com/BubbleBrain/status/2050449020645216532) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/0/GI2_02150_0.jpg) · GI2_02150
 
 ```text
+Figure: a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
 Japanese negative film aesthetic, rooftop summer scene, soft natural sunlight, slight overexposure highlights, low contrast, muted faded colors, subtle grain
 
-a stunning beautiful young woman with subtle sensual presence, natural body line, effortless charm
+a stunning beautiful young adult woman with subtle sensual presence, natural body line, effortless charm
 
-wearing a slightly oversized white shirt loosely unbuttoned at the collar, paired with high-waisted shorts; shirt softly moving in the wind, occasionally slipping off one shoulder
+wearing a slightly oversized white shirt open to a low V and tied at the waist, paired with high-waisted shorts; shirt softly moving in the wind, occasionally slipping off one shoulder
 
 holding a cold glass bottle drink with condensation, one hand lifting it near her neck or cheek, fingers lightly touching the surface
 
@@ -711,6 +826,19 @@ Nano Banana Pro · @mizq06 · [原帖](https://x.com/mizq06/status/2027420527564
 
 ```json
 {
+  "prompt": "A vintage-inspired portrait of a young adult red-haired woman with a short curly bob haircut and soft bangs, sitting elegantly in a plush red velvet armchair against rich red curtains. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is wearing a red polka dot dress with a low neckline, pearl necklace and earrings, and long white lace gloves. Her makeup is classic with rosy cheeks and red lipstick. She gazes at the camera with a soft, alluring expression. Cinematic lighting, high detail, sharp focus, classic Hollywood glamour style.",
+  "negative_prompt": "low resolution, blurry, distorted anatomy, extra fingers, poorly drawn hands, bad lighting, overexposed, underexposed",
+  "style": "vintage glamour, classic Hollywood portrait, editorial photography",
+  "lighting": "soft studio lighting, warm tones, subtle shadows",
+  "camera": "85mm lens, shallow depth of field, high clarity",
+  "resolution": "1024x1024"
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
   "prompt": "A vintage-inspired portrait of a young red-haired woman with a short curly bob haircut and soft bangs, sitting elegantly in a plush red velvet armchair against rich red curtains. She is wearing a red polka dot dress with a low neckline, pearl necklace and earrings, and long white lace gloves. Her makeup is classic with rosy cheeks and red lipstick. She gazes at the camera with a soft, alluring expression. Cinematic lighting, high detail, sharp focus, classic Hollywood glamour style.",
   "negative_prompt": "low resolution, blurry, distorted anatomy, extra fingers, poorly drawn hands, bad lighting, overexposed, underexposed",
   "style": "vintage glamour, classic Hollywood portrait, editorial photography",
@@ -720,6 +848,8 @@ Nano Banana Pro · @mizq06 · [原帖](https://x.com/mizq06/status/2027420527564
 }
 ```
 
+</details>
+
 <a id="nb_06327"></a>
 
 ## 复古棕调俏皮肖像
@@ -727,7 +857,7 @@ Nano Banana Pro · @mizq06 · [原帖](https://x.com/mizq06/status/2027420527564
 Nano Banana Pro · @Adam38363368936 · [原帖](https://x.com/Adam38363368936/status/2009147741990199582) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_06327_0.jpg) · NB_06327
 
 ```text
-A hyper-realistic portrait of a beautiful young woman with long, loose wavy hair, winking one eye playfully at the camera with a subtle smirk. She is wearing a fitted, beige ribbed sleeveless crop top with side drawstring ruching details. The lighting is soft and diffused studio lighting. The background is a blurred vertical wood grain texture. The image has a vintage sepia tone filter, warm monochrome photography style, highly detailed skin texture, shot on 35mm film, 85mm lens, depth of field, sharp focus on eyes --ar 2:3 --stylize 250
+A hyper-realistic portrait of a beautiful young adult woman with long, loose wavy hair, winking one eye playfully at the camera with a subtle smirk. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is wearing a fitted, beige ribbed low scoop-neck crop top with side drawstring ruching details. The lighting is soft and diffused studio lighting. The background is a blurred vertical wood grain texture. The image has a vintage sepia tone filter, warm monochrome photography style, highly detailed skin texture, shot on 35mm film, 85mm lens, depth of field, sharp focus on eyes --ar 2:3 --stylize 250
 ```
 
 <details><summary>原始模板</summary>
@@ -743,6 +873,54 @@ A hyper-realistic portrait of a beautiful young woman with long, loose wavy hair
 ## 魅力生日肖像
 
 Nano Banana Pro · @NattyWindstorm · [原帖](https://x.com/NattyWindstorm/status/2011068958200512984) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08611_0.jpg) · NB_08611
+
+```json
+{
+  "prompt": "A glamorous birthday-themed fashion portrait of a confident young adult woman posing in an elegant dressing room. She has a pronounced hourglass silhouette with a full J-cup bust, a defined waist, generous hips and full, rounded buttocks. She has long, wavy platinum-blonde hair cascading over her shoulders and detailed tattoos covering her arms and legs. She wears a black strapless sweetheart-neck sequined bodysuit with fringe detailing and sheer stockings, styled for a sultry, high-fashion look. She leans against a vintage wooden vanity with a large ornate gold-framed mirror behind her, reflecting soft studio lights. Her expression is calm, powerful, and self-assured. Lighting is warm and cinematic, with soft highlights and gentle shadows that accentuate skin texture, sequins, and hair. The atmosphere feels intimate, luxurious, and celebratory, like a private birthday photoshoot backstage.",
+  "style": [
+    "glamour photography",
+    "high-fashion editorial",
+    "luxury aesthetic",
+    "birthday celebration"
+  ],
+  "lighting": [
+    "warm studio lighting",
+    "cinematic shadows",
+    "soft highlights",
+    "vanity mirror lights"
+  ],
+  "camera": {
+    "shot_type": "three-quarter body portrait",
+    "angle": "eye-level",
+    "lens": "85mm",
+    "depth_of_field": "shallow",
+    "focus": "sharp subject, soft background"
+  },
+  "environment": {
+    "location": "vintage dressing room",
+    "background_elements": [
+      "ornate gold mirror",
+      "wooden vanity",
+      "studio light reflections"
+    ],
+    "atmosphere": "intimate, elegant, celebratory"
+  },
+  "quality": [
+    "ultra-high resolution",
+    "editorial magazine quality",
+    "photorealistic",
+    "fine detail"
+  ],
+  "mood": [
+    "confident",
+    "glamorous",
+    "sensual",
+    "celebratory"
+  ]
+}
+```
+
+<details><summary>原始提示词</summary>
 
 ```json
 {
@@ -789,6 +967,8 @@ Nano Banana Pro · @NattyWindstorm · [原帖](https://x.com/NattyWindstorm/stat
   ]
 }
 ```
+
+</details>
 
 <a id="nb_09273"></a>
 
@@ -906,6 +1086,48 @@ Nano Banana Pro · @lexx_aura · [原帖](https://x.com/lexx_aura/status/2027727
 {
   "image_prompt": {
     "subject": {
+      "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘",
+      "gender": "女性",
+      "age_appearance": "成年",
+      "hair": "波浪形，浅棕色或深金色，梳成松散、自然凌乱的盘发，几缕发丝修饰脸庞并捕捉光线。",
+      "expression": "柔和、自信的凝视，直视镜头，嘴部微妙且放松。",
+      "features": "白皙的皮肤带有自然的阳光亲吻般的光泽和红润的脸颊。"
+    },
+    "clothing": {
+      "top": "奶油色，有质感的针织长袖短款上衣。采用深 V 领，纽扣式风格，罗纹下摆露出腹部。",
+      "bottom": "高腰，飘逸的 A 字型中长裙，带有复古花卉图案，采用柔和的橙色、黄色、绿色和棕色等温暖的大地色调。"
+    },
+    "pose": {
+      "stance": "随意向后倚靠在一个巨大、有质感的石柱上。",
+      "arms": "右臂笔直向下伸展，手略微停在画框外的石架上。",
+      "body_angle": "躯干微微转向光源，脸部朝向镜头。"
+    },
+    "environment": {
+      "setting": "户外，可能是历史悠久的欧洲街道或古典建筑遗址。",
+      "background": "严重模糊（浅景深），以远处的石拱门和建筑立面为特色，营造出美丽柔和的焦外虚化效果。"
+    },
+    "lighting_and_atmosphere": {
+      "lighting_style": "戏剧性的定向自然光来自左侧（黄金时段或明亮的午后阳光）。",
+      "shadows": "高对比度明暗对比效果，左侧脸部和身体有强烈发光的高光，右侧则是深沉、情绪化的阴影。",
+      "mood": "电影感，浪漫，复古，怀旧。"
+    },
+    "quality_and_technical_details": {
+      "resolution": "4k 分辨率，超高清，8k。",
+      "style": "超写实，照片级真实感，高度详细的杰作，高级时尚编辑风格。",
+      "camera": "使用 85mm 人像镜头拍摄，f/1.4 光圈以获得最大的背景模糊，焦点清晰地锁定在拍摄对象的眼睛和脸上。",
+      "finishing": "电影级调色，微妙的复古胶片颗粒，暖色调色板。"
+    },
+    "master_generation_prompt": "一幅令人惊叹的 4k HD 照片级写实肖像，描绘了一位美丽的成年女性，J 罩杯，胸型饱满，腰线清晰，臀部丰盈圆翘，随意地倚靠在有质感的石柱上。她皮肤白皙，目光柔和自信，波浪形的浅棕色头发梳成松散凌乱的发髻，阳光照亮了修饰脸庞的几缕发丝。她身穿一件有质感的奶油色深 V 领针织短上衣，带有罗纹下摆，以及一条暖色调的高腰飘逸复古花卉半身裙。戏剧性的电影般阳光从左侧照射，营造出发光的高光和深沉、情绪化的阴影。背景是一个深度模糊、失焦的历史石拱门，有着美丽的焦外虚化效果。使用 85mm 镜头 f/1.4 拍摄，超精细，8k 分辨率，杰作，电影级调色，微妙的胶片颗粒。"
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
+  "image_prompt": {
+    "subject": {
       "gender": "女性",
       "age_appearance": "青年",
       "hair": "波浪形，浅棕色或深金色，梳成松散、自然凌乱的盘发，几缕发丝修饰脸庞并捕捉光线。",
@@ -941,6 +1163,8 @@ Nano Banana Pro · @lexx_aura · [原帖](https://x.com/lexx_aura/status/2027727
 }
 ```
 
+</details>
+
 <a id="nb_21783"></a>
 
 ## 闪光灯下的摩卡棕发女神
@@ -948,8 +1172,17 @@ Nano Banana Pro · @lexx_aura · [原帖](https://x.com/lexx_aura/status/2027727
 Nano Banana Pro · @kingofdairyque · [原帖](https://x.com/kingofdairyque/status/2064642065347092658) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/4/NB_21783_0.jpg) · NB_21783
 
 ```text
+人物身形：成年女性，胸型饱满（J 罩杯），腰线清晰，胯部丰盈，臀部圆润挺翘。
+超写实近景美女肖像，使用iPhone/数码相机美学，在黑暗的室内环境中使用直接机载闪光灯拍摄。富有魅力的随性美感照，带有柔和的光晕、细微的闪光晕染、亮泽的皮肤反光、梦幻的女性氛围、奢华社交媒体美妆社论色调、具有自然深度的真实皮肤纹理。发型：极长且厚实的头发垂至臀部，奢华浓郁的摩卡棕色，带有冷色调和细微的立体挑染。超光滑的沙龙级质感，带有健康的反射光泽和真实的丝滑质感。蓬松的蝴蝶分层发型，全发长带有柔和的羽毛状层次，营造出动感和丰盈感。无刘海。八字刘海柔和地修饰脸型，在颧骨和下颌线周围有精致的修颜碎发。颧骨、额头、鼻梁和人中处的柔和高光。眼睛与妆容：柔和华丽的IG网红风格结合细微的Y2K美妆影响。淡灰色软性隐形眼镜。戏剧性的猫眼接睫毛，外眼角上提。细柔的眼线。灰褐色和暖棕色混合眼影。深色自然眉毛，具有蓬松且柔和的结构纹理。粉红色腮红自然地晕染在脸颊和鼻梁上，带有细微的微醺腮红效果。颧骨和人中处精致的高光。饱满丰盈的水冻唇，涂抹厚厚的超亮泽玫瑰桃色唇釉，具有水润的反光质感。配饰：仅极简配饰。极简戒指。中等大小的金圆环耳环。服装与造型：极简主义低垂领细吊带短上衣，柔和的米色调，丝绸面料质感。配套的柔和米色短款荷叶边裤子。深酒红色亮面椭圆形指甲。摄影：直接闪光灯摄影，高光处有轻微的闪光过曝，真实的阴影，自然的景深，高级美妆社论构图，超精细的皮肤纹理，高度真实的五官比例，奢华Instagram美妆美学，细微的胶片颗粒感，照片级的真实质量。姿态与表情：头部微微侧转，肩膀优雅地斜向相机。
+```
+
+<details><summary>原始提示词</summary>
+
+```text
 超写实近景美女肖像，使用iPhone/数码相机美学，在黑暗的室内环境中使用直接机载闪光灯拍摄。富有魅力的随性美感照，带有柔和的光晕、细微的闪光晕染、亮泽的皮肤反光、梦幻的女性氛围、奢华社交媒体美妆社论色调、具有自然深度的真实皮肤纹理。发型：极长且厚实的头发垂至臀部，奢华浓郁的摩卡棕色，带有冷色调和细微的立体挑染。超光滑的沙龙级质感，带有健康的反射光泽和真实的丝滑质感。蓬松的蝴蝶分层发型，全发长带有柔和的羽毛状层次，营造出动感和丰盈感。无刘海。八字刘海柔和地修饰脸型，在颧骨和下颌线周围有精致的修颜碎发。颧骨、额头、鼻梁和人中处的柔和高光。眼睛与妆容：柔和华丽的IG网红风格结合细微的Y2K美妆影响。淡灰色软性隐形眼镜。戏剧性的猫眼接睫毛，外眼角上提。细柔的眼线。灰褐色和暖棕色混合眼影。深色自然眉毛，具有蓬松且柔和的结构纹理。粉红色腮红自然地晕染在脸颊和鼻梁上，带有细微的微醺腮红效果。颧骨和人中处精致的高光。饱满丰盈的水冻唇，涂抹厚厚的超亮泽玫瑰桃色唇釉，具有水润的反光质感。配饰：仅极简配饰。极简戒指。中等大小的金圆环耳环。服装与造型：极简主义细吊带上衣，柔和的米色调，丝绸面料质感。配套的柔和米色短款荷叶边裤子。深酒红色亮面椭圆形指甲。摄影：直接闪光灯摄影，高光处有轻微的闪光过曝，真实的阴影，自然的景深，高级美妆社论构图，超精细的皮肤纹理，高度真实的五官比例，奢华Instagram美妆美学，细微的胶片颗粒感，照片级的真实质量。姿态与表情：头部微微侧转，肩膀优雅地斜向相机。
 ```
+
+</details>
 
 <a id="gi2_07099"></a>
 
@@ -1014,9 +1247,9 @@ Accidental composition, believable realism, imperfect framing, documentary feeli
 GPT Image 2 · @hey_am_cherry · [原帖](https://x.com/hey_am_cherry/status/2081587013648846994) · [样图](https://huggingface.co/datasets/Goku-OpenLab/gpt-image-2-prompts-datasets/resolve/5d347be762f9c8dc5bd0eaffb05778e47551855f/gpt-image-2/images/4/GI2_21719_0.jpg) · GI2_21719
 
 ```text
-Create a beautiful young Italian woman with olive-fair skin, warm brown eyes, and curly dark bob hair.
+Create a beautiful young adult Italian woman with olive-fair skin, warm brown eyes, and curly dark bob hair. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks.
 
-She wears a luxurious terracotta linen dress with embroidered sleeves, vintage pearl earrings, and a cream head scarf.
+She wears a luxurious terracotta linen dress with embroidered off-shoulder sleeves, vintage pearl earrings, and a cream head scarf.
 
 She is laughing while holding an avocado green rotary telephone beside an old marble kitchen counter filled with fresh lemons, herbs, espresso cups, and handmade pasta.
 
@@ -1065,6 +1298,48 @@ Nano Banana Pro · @Just_sharon7 · [原帖](https://x.com/Just_sharon7/status/2
 {
   "image_generation_prompt": {
     "subject": {
+      "figure": "Adult woman with a full J-cup bust, a defined waist, wide hips and full, rounded buttocks",
+      "demographics": "Young woman, South Asian or Middle Eastern features",
+      "hair": "Long, voluminous, wavy dark brown hair with bangs (fringe)",
+      "expression": "Soft, confident smile, direct eye contact",
+      "pose": "Crouching or squatting low to the ground, knees bent",
+      "apparel": {
+        "dress": "Tight, red and pink leather, off-the-shoulder mini dress, low neckline and short sleeves",
+        "footwear": "Dark brown high-heeled boots with thick fur trim/cuffs around the ankles"
+      }
+    },
+    "action": "Holding a vintage silver and pink rangefinder camera in one hand and a gold-framed portrait of herself in the other hand",
+    "props_and_environment": {
+      "held_items": [
+        "Vintage film camera",
+        "Framed picture of the subject (picture-in-picture effect)"
+      ],
+      "surroundings": [
+        "Stacked vintage brown leather suitcases and satchels",
+        "Antique hardcover books stacked on the floor",
+        "Framed butterfly specimen art on the floor",
+        "Multiple vintage cameras scattered on the ground",
+        "Persian or oriental patterned rug in red and brown tones",
+        "Warm, textured brown studio backdrop"
+      ]
+    },
+    "technical_style": {
+      "lighting": "Cinematic studio lighting, soft key light on face, warm ambient tones, rim lighting on hair",
+      "color_palette": "Earth tones, warm browns, deep blacks, gold accents, vintage aesthetic",
+      "camera_angle": "Eye-level with the crouching subject",
+      "medium": "Photorealistic photography, 8k resolution, high definition"
+    },
+    "full_combined_prompt": "A stunning photorealistic portrait of a young adult woman with long wavy brown hair and bangs, wearing a tight red and pink off-the-shoulder leather mini dress and fur-trimmed boots. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She is crouching on a vintage Persian rug in a nostalgic studio setting. In one hand she holds a vintage silver film camera, and in the other, she holds a framed portrait of herself. She is surrounded by antique props including stacked leather suitcases, old books, a framed butterfly specimen, and scattered vintage cameras. Warm cinematic lighting, earth tones, highly detailed, 8k resolution, vintage photography aesthetic."
+  }
+}
+```
+
+<details><summary>原始提示词</summary>
+
+```json
+{
+  "image_generation_prompt": {
+    "subject": {
       "demographics": "Young woman, South Asian or Middle Eastern features",
       "hair": "Long, voluminous, wavy dark brown hair with bangs (fringe)",
       "expression": "Soft, confident smile, direct eye contact",
@@ -1100,6 +1375,8 @@ Nano Banana Pro · @Just_sharon7 · [原帖](https://x.com/Just_sharon7/status/2
 }
 ```
 
+</details>
+
 <a id="nb_06287"></a>
 
 ## 欧洲海岸复古写真
@@ -1125,7 +1402,7 @@ A hyper-realistic, cinematic portrait of a {argument name="subject" default="bea
 Nano Banana Pro · @heisturnx · [原帖](https://x.com/heisturnx/status/2060095658434977796) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/1/NB_08153_0.jpg) · NB_08153
 
 ```text
-Raw intimate portrait of a stunning young woman with realistic skin textures, visible pores, and fine hairs. **She is wearing a vintage, oversized brown leather bomber jacket over a simple white cotton t-shirt.** She is sitting inside a classic 1970s Porsche at dusk, looking out the window, with soft neon dashboard lights casting a subtle warm glow on her face. Rainy window glass with detailed water droplets creating a soft bokeh effect in the background. Shot on 50mm lens, f/2.0, cinematic color grading, moody atmosphere, photorealistic, ultra-high resolution --ar 4:5
+Raw intimate portrait of a stunning young adult woman with realistic skin textures, visible pores, and fine hairs. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. **She is wearing a vintage, oversized brown leather bomber jacket over a white cropped cotton tank with a scoop neckline.** She is sitting inside a classic 1970s Porsche at dusk, looking out the window, with soft neon dashboard lights casting a subtle warm glow on her face. Rainy window glass with detailed water droplets creating a soft bokeh effect in the background. Shot on 50mm lens, f/2.0, cinematic color grading, moody atmosphere, photorealistic, ultra-high resolution --ar 4:5
 ```
 
 <details><summary>原始模板</summary>

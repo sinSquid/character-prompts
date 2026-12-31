@@ -7,8 +7,8 @@
 - [极简优雅肖像](#gi2_20984) · GPT Image 2
 - [光影美人梦幻肖像](#nb_05598) · Nano Banana Pro
 - [金发女孩特写](#nb_08170) · Nano Banana Pro
-- [黑漆衣樱桃写真](#nb_15576) · Nano Banana Pro
-- [绯红之心魅影](#nb_15777) · Nano Banana Pro
+- [黑漆衣樱桃写真](#nb_15576) · Nano Banana Pro · 清凉版
+- [绯红之心魅影](#nb_15777) · Nano Banana Pro · 清凉版
 - [光影下的绝美肖像](#gi2_01694) · GPT Image 2
 - [光影中的优雅肖像](#gi2_03015) · GPT Image 2
 - [木墙美人特写](#gi2_21418) · GPT Image 2
@@ -27,7 +27,7 @@
 - [光影电影肖像](#gi2_05626) · GPT Image 2
 - [超现实时尚大片](#gi2_21119) · GPT Image 2
 - [光影时尚肖像](#gi2_21275) · GPT Image 2
-- [红发雀斑美人肖像](#nb_01597) · Nano Banana Pro
+- [红发雀斑美人肖像](#nb_01597) · Nano Banana Pro · 清凉版
 - [梦幻蓝眼特写](#nb_08035) · Nano Banana Pro
 - [极致微距美女肖像](#nb_12121) · Nano Banana Pro
 - [绝美红发肖像](#nb_14619) · Nano Banana Pro
@@ -198,8 +198,16 @@ Nano Banana Pro · @IqraSaifiii · [原帖](https://x.com/IqraSaifiii/status/200
 Nano Banana Pro · @Shreyayadav · [原帖](https://x.com/Shreyayadav/status/2027690369580994902) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_15576_0.jpg) · NB_15576
 
 ```json
+{ "image_prompt_data": { "metadata": { "format": "detailed_json", "style": "photorealistic studio photography", "intended_use": "text-to-image generation" }, "subject_details": { "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘", "demographics": "年轻成年女性", "hair": "浓密的长波浪金发，略微偏分，垂落在右肩和背部", "skin_tone": "白皙至中等肤色，带有温暖、发光的肤色", "facial_features": "柔和而分明的下颌线，丰满的嘴唇，突出的颧骨", "makeup": "迷人的影棚妆容；亮粉色唇彩，柔和的玫瑰色腮红，修容的脸颊，分明的眉毛，烟熏眼影配浓密睫毛", "expression": "诱人、自信，直视观者，嘴巴微张，姿态撩人" }, "wardrobe": { "main_garment": { "type": "紧身衣", "material": "闪亮、反光的材质，类似乳胶、PVC 或人造皮革", "color": "黑色", "details": "无袖，高领，正面有明显的拉链，带有环形拉手。拉链大幅拉下，露出深邃的乳沟。" }, "legwear": { "type": "连裤袜 / 紧身袜", "material": "透明尼龙", "color": "黑色", "details": "大腿处有清晰、精致的黑色手写草书垂直排列。可见的短语包括 &#x27;Te quiero&#x27;、&#x27;Ich liebe dich&#x27; 和 &#x27;love you&#x27;。" } }, "pose_and_composition": { "posture": "坐在地板上，身体向后动态倾斜", "right_arm": "向后伸直，手掌撑地以支撑身体重量", "left_arm": "抬起并弯曲肘部，手靠近嘴巴，拿着一个道具", "legs": "双腿交叉，侧身放在地板上", "framing": "中景全身照，从小腿中部到头部上方略微捕捉主体", "camera_angle": "与坐着的主体齐平，营造出亲密的视角" }, "props": { "prop_1": { "description": "一颗闪亮的深红色樱桃，通过细长的果柄，被左手的拇指和食指夹住，悬停在主体微张的嘴唇上方。" }, "prop_2": { "description": "一个小的、透明的、带棱纹的玻璃高脚杯或甜点碗，短柄，直接放在主体右臀附近的地板上。" }, "prop_3": { "description": "玻璃碗里有一小簇三颗深红色樱桃。" } }, "environment_and_lighting": { "setting": "室内摄影棚", "background": "无缝、纯色浅灰色或米白色背景，无干扰元素", "floor": "与背景颜色一致，光滑哑光", "lighting": "柔和、漫射的影棚灯光。明亮地照亮主体，同时投射出柔和的阴影。" } } }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "image_prompt_data": { "metadata": { "format": "detailed_json", "style": "photorealistic studio photography", "intended_use": "text-to-image generation" }, "subject_details": { "demographics": "年轻成年女性", "hair": "浓密的长波浪金发，略微偏分，垂落在右肩和背部", "skin_tone": "白皙至中等肤色，带有温暖、发光的肤色", "facial_features": "柔和而分明的下颌线，丰满的嘴唇，突出的颧骨", "makeup": "迷人的影棚妆容；亮粉色唇彩，柔和的玫瑰色腮红，修容的脸颊，分明的眉毛，烟熏眼影配浓密睫毛", "expression": "诱人、自信，直视观者，嘴巴微张，姿态撩人" }, "wardrobe": { "main_garment": { "type": "紧身衣", "material": "闪亮、反光的材质，类似乳胶、PVC 或人造皮革", "color": "黑色", "details": "无袖，高领，正面有明显的拉链，带有环形拉手。拉链大幅拉下，露出深邃的乳沟。" }, "legwear": { "type": "连裤袜 / 紧身袜", "material": "透明尼龙", "color": "黑色", "details": "大腿处有清晰、精致的黑色手写草书垂直排列。可见的短语包括 &#x27;Te quiero&#x27;、&#x27;Ich liebe dich&#x27; 和 &#x27;love you&#x27;。" } }, "pose_and_composition": { "posture": "坐在地板上，身体向后动态倾斜", "right_arm": "向后伸直，手掌撑地以支撑身体重量", "left_arm": "抬起并弯曲肘部，手靠近嘴巴，拿着一个道具", "legs": "双腿交叉，侧身放在地板上", "framing": "中景全身照，从小腿中部到头部上方略微捕捉主体", "camera_angle": "与坐着的主体齐平，营造出亲密的视角" }, "props": { "prop_1": { "description": "一颗闪亮的深红色樱桃，通过细长的果柄，被左手的拇指和食指夹住，悬停在主体微张的嘴唇上方。" }, "prop_2": { "description": "一个小的、透明的、带棱纹的玻璃高脚杯或甜点碗，短柄，直接放在主体右臀附近的地板上。" }, "prop_3": { "description": "玻璃碗里有一小簇三颗深红色樱桃。" } }, "environment_and_lighting": { "setting": "室内摄影棚", "background": "无缝、纯色浅灰色或米白色背景，无干扰元素", "floor": "与背景颜色一致，光滑哑光", "lighting": "柔和、漫射的影棚灯光。明亮地照亮主体，同时投射出柔和的阴影。" } } }
 ```
+
+</details>
 
 <a id="nb_15777"></a>
 
@@ -208,8 +216,16 @@ Nano Banana Pro · @Shreyayadav · [原帖](https://x.com/Shreyayadav/status/202
 Nano Banana Pro · @astronomerozge1 · [原帖](https://x.com/astronomerozge1/status/2022012454717231183) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/3/NB_15777_0.jpg) · NB_15777
 
 ```json
+{ "generation_request": { "meta_data": { "task_type": "classic_hollywood_valentines_studio_portrait_heart_backdrop", "language": "zh-Hans", "priority": "highest", "version": "v1.0_BLACK_GOWN_WHITE_HEART_RED_BACKDROP" }, "output": { "aspect_ratio": "9:16", "resolution": "ultra_high", "num_images": 4, "sharpness": "high", "grain": "fine_film_grain" }, "scene": { "concept": "经典好莱坞影棚肖像，背景是醒目的心形灯光", "environment": "影棚背景，深红色背景，主体后方有一个大型明亮白色心形（柔和边缘发光），简洁的极简布景", "composition": "垂直全身或 3/4 身，主体略微偏左居中，优雅的负空间，心形与头部/上半身对齐", "mood": "永恒、浪漫、迷人、电影感" }, "subject": { "figure": "成年女性，J 罩杯，胸型饱满，腰线清晰，胯部丰盈，臀部圆润挺翘", "person": "成年女性", "pose": "侧身站立（面向左侧），双手置于身后，肩膀放松，下巴微抬", "expression": "平静自信的侧脸，双唇轻闭，优雅从容", "hair": "深色头发，低位复古发髻，波浪柔顺，整洁经典造型", "makeup": "经典魅力妆容：大胆的红色唇膏，精致的飞翼眼线，柔和修饰的脸颊，光泽肌肤", "accessories": "珍珠项圈（多股），珍珠耳坠", "wardrobe": { "dress": "黑色无肩带晚礼服，低心形领口，修身廓形，一侧开高衩至大腿，哑光/柔和缎面质感" } }, "camera": { "shot_type": "影棚肖像", "lens": "85mm", "aperture": "f/2.8", "focus": "面部和珠宝清晰，裙子边缘锐利，心形背景略微柔化但干净", "framing": "9:16 垂直，全身/3-4 身" }, "lighting": { "setup": "经典影棚主光从相机左侧打来，柔和补光从右侧打来，微妙的轮廓光将主体与背景分离", "look": "好莱坞魅力灯光，颧骨和肩膀上有柔和的高光", "backdrop_light": "心形均匀照明，无条纹，无过曝剪切" }, "color_grading": { "palette": "深绯红色 + 明亮象牙色心形 + 黑色礼服 + 暖色调肤色", "look": "电影感魅力，微妙的光晕，干净的对比度", "contrast": "中高", "saturation": "受控（浓郁的红色而非霓虹色）" }, "quality_rules": { "anatomy_accuracy": "严格", "face_integrity": "无变形，无不对称伪影", "hands": "手指正确，关节自然，无多余指头", "fabric_realism": "裙子纹理和开衩边缘真实，无熔化褶皱", "heart_shape_geometry": "心形必须对称，边缘干净且带有柔和光晕", "no_ai_artifacts": true, "no_text": true }, "negative_prompt": [] } }
+```
+
+<details><summary>原始提示词</summary>
+
+```json
 { "generation_request": { "meta_data": { "task_type": "classic_hollywood_valentines_studio_portrait_heart_backdrop", "language": "zh-Hans", "priority": "highest", "version": "v1.0_BLACK_GOWN_WHITE_HEART_RED_BACKDROP" }, "output": { "aspect_ratio": "9:16", "resolution": "ultra_high", "num_images": 4, "sharpness": "high", "grain": "fine_film_grain" }, "scene": { "concept": "经典好莱坞影棚肖像，背景是醒目的心形灯光", "environment": "影棚背景，深红色背景，主体后方有一个大型明亮白色心形（柔和边缘发光），简洁的极简布景", "composition": "垂直全身或 3/4 身，主体略微偏左居中，优雅的负空间，心形与头部/上半身对齐", "mood": "永恒、浪漫、迷人、电影感" }, "subject": { "person": "成年女性", "pose": "侧身站立（面向左侧），双手置于身后，肩膀放松，下巴微抬", "expression": "平静自信的侧脸，双唇轻闭，优雅从容", "hair": "深色头发，低位复古发髻，波浪柔顺，整洁经典造型", "makeup": "经典魅力妆容：大胆的红色唇膏，精致的飞翼眼线，柔和修饰的脸颊，光泽肌肤", "accessories": "珍珠项圈（多股），珍珠耳坠", "wardrobe": { "dress": "黑色无肩带晚礼服，心形领口，修身廓形，一侧开高衩至大腿，哑光/柔和缎面质感" } }, "camera": { "shot_type": "影棚肖像", "lens": "85mm", "aperture": "f/2.8", "focus": "面部和珠宝清晰，裙子边缘锐利，心形背景略微柔化但干净", "framing": "9:16 垂直，全身/3-4 身" }, "lighting": { "setup": "经典影棚主光从相机左侧打来，柔和补光从右侧打来，微妙的轮廓光将主体与背景分离", "look": "好莱坞魅力灯光，颧骨和肩膀上有柔和的高光", "backdrop_light": "心形均匀照明，无条纹，无过曝剪切" }, "color_grading": { "palette": "深绯红色 + 明亮象牙色心形 + 黑色礼服 + 暖色调肤色", "look": "电影感魅力，微妙的光晕，干净的对比度", "contrast": "中高", "saturation": "受控（浓郁的红色而非霓虹色）" }, "quality_rules": { "anatomy_accuracy": "严格", "face_integrity": "无变形，无不对称伪影", "hands": "手指正确，关节自然，无多余指头", "fabric_realism": "裙子纹理和开衩边缘真实，无熔化褶皱", "heart_shape_geometry": "心形必须对称，边缘干净且带有柔和光晕", "no_ai_artifacts": true, "no_text": true }, "negative_prompt": [] } }
 ```
+
+</details>
 
 <a id="gi2_01694"></a>
 
@@ -587,7 +603,7 @@ A hyper-realistic fashion portrait of a striking {argument name="subject" defaul
 Nano Banana Pro · @Jodie_Noraa · [原帖](https://x.com/Jodie_Noraa/status/2053783738161709172) · [样图](https://huggingface.co/datasets/Goku-OpenLab/nano-banana-pro-prompts-datasets/resolve/e1ae20e69bdbfd8091d55dfa92aea052cda71712/nano-banana-pro/images/0/NB_01597_0.jpg) · NB_01597
 
 ```text
-A highly detailed portrait of a beautiful young woman with fair freckled skin, striking green eyes, and long voluminous wavy red hair cascading over her shoulders, wearing a traditional outfit consisting of a vibrant orange sleeveless choli blouse with intricate gold embroidery and small decorative studs, paired with green fabric accents on the shoulders and a matching green choker necklace. She has a small green bindi on her forehead, subtle makeup, and is adorned with elaborate gold and green bangles on both wrists, along with a delicate thin waist chain and an ornate embroidered belt featuring green, orange, and gold floral patterns around her waist. She stands confidently in front of a rich dark green draped curtain backdrop, with one hand placed on her thigh and the other near her waist, gazing directly at the viewer with a gentle expression. Soft studio lighting highlights the textures of the fabrics, jewelry, and her hair. Cinematic realistic photography style, sharp focus, high resolution.
+A highly detailed portrait of a beautiful young adult woman with fair freckled skin, striking green eyes, and long voluminous wavy red hair cascading over her shoulders, wearing a traditional outfit consisting of a vibrant orange sleeveless choli blouse with a low scooped neckline with intricate gold embroidery and small decorative studs, paired with green fabric accents on the shoulders and a matching green choker necklace. She has a full J-cup bust, a defined waist, wide hips and full, rounded buttocks. She has a small green bindi on her forehead, subtle makeup, and is adorned with elaborate gold and green bangles on both wrists, along with a delicate thin waist chain and an ornate embroidered belt featuring green, orange, and gold floral patterns around her waist. She stands confidently in front of a rich dark green draped curtain backdrop, with one hand placed on her thigh and the other near her waist, gazing directly at the viewer with a gentle expression. Soft studio lighting highlights the textures of the fabrics, jewelry, and her hair. Cinematic realistic photography style, sharp focus, high resolution.
 ```
 
 <details><summary>原始模板</summary>
