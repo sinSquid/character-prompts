@@ -714,6 +714,8 @@ Hyperrealistic intimate living room portrait of a stunning {argument name="subje
 
 </details>
 
+[韩式居家美女人像 · 本库生成记录](../images/jk/GI2_08755/prompt.md)
+
 <a id="gi2_14887"></a>
 
 ## 韩系高定写真

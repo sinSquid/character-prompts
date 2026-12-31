@@ -1349,6 +1349,8 @@ Ultra-realistic lifestyle portrait of a {argument name="subject" default="young 
 
 </details>
 
+[北欧风厨房慵懒午后 · 本库生成记录](../images/daily/NB_07832/prompt.md)
+
 <a id="nb_08913"></a>
 
 ## 极简卧室时尚肖像

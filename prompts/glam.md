@@ -2019,6 +2019,8 @@ A close-up, high-fashion portrait of a {argument name="subject" default="woman w
 
 </details>
 
+[雀斑红唇时尚肖像 · 本库生成记录](../images/glam/NB_08180/prompt.md)
+
 <a id="nb_09249"></a>
 
 ## 极简职场优雅时刻

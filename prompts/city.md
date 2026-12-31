@@ -1279,6 +1279,8 @@ Ultra-realistic editorial portrait of a {argument name="subject" default="young 
 
 </details>
 
+[巴黎芭蕾时尚写真 · 本库生成记录](../images/city/NB_08993/prompt.md)
+
 <a id="nb_11390"></a>
 
 ## 地铁站台时尚大片
