@@ -543,6 +543,8 @@ The background features an autumn café street with scattered fallen leaves, glo
 
 </details>
 
+[复古秋日肖像美学 · 本库生成记录](../images/retro/NB_05058/prompt.md)
+
 <a id="nb_06905"></a>
 
 ## 极简黑白人像

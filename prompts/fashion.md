@@ -188,6 +188,8 @@ Photorealistic full-body portrait of a young woman sitting on a {argument name="
 
 </details>
 
+[金色光影人像写真 · 本库生成记录](../images/fashion/GI2_06440/prompt.md)
+
 <a id="gi2_21497"></a>
 
 ## 黄金时刻时尚肖像

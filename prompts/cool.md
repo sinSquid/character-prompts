@@ -274,6 +274,8 @@ Nano Banana Pro · @Kashberg_0 · [原帖](https://x.com/Kashberg_0/status/20149
 Moody cinematic portrait of a young woman with clear fair skin and barely-there makeup, warm natural lips. Loose dark brown hair, softly textured. Calm, self-assured expression. She’s wearing a fitted black turtleneck sweater, clean lines, understated elegance. Dark minimal background fading into black. Gentle diffused front light, soft shadows, subtle film grain, organic color grading, shallow depth of field, high-end editorial feel.
 ```
 
+[清冷黑毛衣肖像 · 本库生成记录](../images/cool/NB_02643/prompt.md)
+
 <a id="nb_04320"></a>
 
 ## 空灵梦境：脆弱光晕

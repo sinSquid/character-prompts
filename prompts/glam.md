@@ -806,6 +806,8 @@ The setting is a bright, minimalist office with large glass windows on the left 
 
 </details>
 
+[职场女性自信肖像 · 本库生成记录](../images/glam/NB_06494/prompt.md)
+
 <a id="nb_06738"></a>
 
 ## 光影奢华肖像

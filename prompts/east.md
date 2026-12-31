@@ -41,6 +41,8 @@ A beautiful Indian woman with {argument name="hair" default="long black hair"} a
 
 </details>
 
+[孔雀新娘梦幻肖像 · 本库生成记录](../images/east/NB_06159/prompt.md)
+
 <a id="gi2_02513"></a>
 
 ## 红伞汉服古典美
