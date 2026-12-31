@@ -2,15 +2,15 @@
 
 [返回提示词库](../README.md)
 
-目前收录 **43 张**。仅收录已明确确认满意的成图，保留原文件、分辨率和格式，跳过废稿和中间版本。
+目前收录 **44 张**。仅收录已明确确认满意的成图，保留原文件、分辨率和格式，跳过废稿和中间版本。
 
 ## 分类与预览
 
-点击缩略图查看生成记录和原图。古风分类中的[仙侠与国风](../prompts/east.md#xianxia)按同一题名成对排列，左为原版，右为清凉版。
+点击缩略图查看生成记录和原图。古风分类中的[仙侠与国风双版本](../prompts/east.md#xianxia)按同一题名成对排列，左为原版，右为清凉版。
 
 | 风格 | 图片目录 | 已收录 | 预览与生成记录 |
 | --- | --- | ---: | --- |
-| [古风与传统服饰](../prompts/east.md) | [east](east/) | 9 | [<img src="east/NB_06159/001.png" width="96" alt="孔雀新娘梦幻肖像">](east/NB_06159/prompt.md)<br>[<img src="east/01-竹林水榭/001.png" width="96" alt="竹林水榭 · 原版">](east/01-竹林水榭/prompt.md#v001) [<img src="east/01-竹林水榭/002.png" width="96" alt="竹林水榭 · 清凉版">](east/01-竹林水榭/prompt.md#v002) [<img src="east/02-敦煌飞天/001.png" width="96" alt="敦煌飞天 · 原版">](east/02-敦煌飞天/prompt.md#v001) [<img src="east/02-敦煌飞天/002.png" width="96" alt="敦煌飞天 · 清凉版">](east/02-敦煌飞天/prompt.md#v002)<br>[<img src="east/03-月下寒潭/001.png" width="96" alt="月下寒潭 · 原版">](east/03-月下寒潭/prompt.md#v001) [<img src="east/03-月下寒潭/002.png" width="96" alt="月下寒潭 · 清凉版">](east/03-月下寒潭/prompt.md#v002) [<img src="east/04-桃溪花灯/001.png" width="96" alt="桃溪花灯 · 原版">](east/04-桃溪花灯/prompt.md#v001) [<img src="east/04-桃溪花灯/002.png" width="96" alt="桃溪花灯 · 清凉版">](east/04-桃溪花灯/prompt.md#v002) |
+| [古风与传统服饰](../prompts/east.md) | [east](east/) | 10 | [<img src="east/NB_06159/001.png" width="96" alt="孔雀新娘梦幻肖像">](east/NB_06159/prompt.md)<br>[<img src="east/01-竹林水榭/001.png" width="96" alt="竹林水榭 · 原版">](east/01-竹林水榭/prompt.md#v001) [<img src="east/01-竹林水榭/002.png" width="96" alt="竹林水榭 · 清凉版">](east/01-竹林水榭/prompt.md#v002) [<img src="east/02-敦煌飞天/001.png" width="96" alt="敦煌飞天 · 原版">](east/02-敦煌飞天/prompt.md#v001) [<img src="east/02-敦煌飞天/002.png" width="96" alt="敦煌飞天 · 清凉版">](east/02-敦煌飞天/prompt.md#v002)<br>[<img src="east/03-月下寒潭/001.png" width="96" alt="月下寒潭 · 原版">](east/03-月下寒潭/prompt.md#v001) [<img src="east/03-月下寒潭/002.png" width="96" alt="月下寒潭 · 清凉版">](east/03-月下寒潭/prompt.md#v002) [<img src="east/04-桃溪花灯/001.png" width="96" alt="桃溪花灯 · 原版">](east/04-桃溪花灯/prompt.md#v001) [<img src="east/04-桃溪花灯/002.png" width="96" alt="桃溪花灯 · 清凉版">](east/04-桃溪花灯/prompt.md#v002)<br>[<img src="east/05-紫莲仙子/001.png" width="96" alt="紫莲仙子 · A5 精修版">](east/05-紫莲仙子/prompt.md#v001) |
 | [日韩写真](../prompts/jk.md) | [jk](jk/) | 1 | [<img src="jk/GI2_08755/001.png" width="96" alt="韩式居家美女人像">](jk/GI2_08755/prompt.md) |
 | [复古与胶片](../prompts/retro.md) | [retro](retro/) | 3 | [<img src="retro/NB_04376/001.png" width="96" alt="复古幻梦时尚大片">](retro/NB_04376/prompt.md) [<img src="retro/NB_05058/001.png" width="96" alt="复古秋日肖像美学">](retro/NB_05058/prompt.md) [<img src="retro/NB_05017/001.png" width="96" alt="复古红发女郎肖像">](retro/NB_05017/prompt.md) |
 | [清冷与暗调](../prompts/cool.md) | [cool](cool/) | 4 | [<img src="cool/NB_09714/001.png" width="96" alt="冬日冰霜女神">](cool/NB_09714/prompt.md) [<img src="cool/NB_02643/001.png" width="96" alt="清冷黑毛衣肖像">](cool/NB_02643/prompt.md) [<img src="cool/GI2_02256/001.png" width="96" alt="霓虹酒吧忧郁肖像">](cool/GI2_02256/prompt.md) [<img src="cool/GI2_11947/001.png" width="96" alt="网球场清冷时尚写真">](cool/GI2_11947/prompt.md) |

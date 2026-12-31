@@ -1,6 +1,6 @@
 # 古风与传统服饰
 
-[返回分类](../README.md) · [仙侠与国风双版本](#xianxia)
+[返回分类](../README.md) · [仙侠与国风双版本](#xianxia) · [国风插画精修](#xianxia-05)
 
 - [粉色传统服饰人像](#nb_02488) · Nano Banana Pro
 - [孔雀新娘梦幻肖像](#nb_06159) · Nano Banana Pro
@@ -341,3 +341,9 @@ Create a cinematic, high-intensity portrait of a young woman with dark wavy hair
 <a id="xianxia-04"></a>
 
 - [桃溪花灯](../images/east/04-桃溪花灯/prompt.md) · [原版](../images/east/04-桃溪花灯/prompt.md#v001) · [清凉版](../images/east/04-桃溪花灯/prompt.md#v002)
+
+<a id="xianxia-05"></a>
+
+## 国风插画精修
+
+- [紫莲仙子 · A5 精修版](../images/east/05-紫莲仙子/prompt.md#v001)
